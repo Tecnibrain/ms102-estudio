@@ -1757,6 +1757,30 @@
    "c": 2,
    "tema": "Administración de dispositivos con Intune",
    "x": null
+  },
+  "4936402283492540717": {
+   "q": 284,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4936402283492540718": {
+   "q": 284,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4936402283492540719": {
+   "q": 270,
+   "c": 1,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4936402283492540720": {
+   "q": 325,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
   }
  },
  "stats": {
@@ -1953,8 +1977,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 1,
-  "last": "2026-12-01"
+  "count": 2,
+  "last": "2026-12-02"
  },
  "daily": 3
 }
