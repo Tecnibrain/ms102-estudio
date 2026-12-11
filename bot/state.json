@@ -1985,6 +1985,54 @@
    "c": 1,
    "tema": "Implementación de Windows",
    "x": null
+  },
+  "4961058273399669168": {
+   "q": 78,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4961058273399669169": {
+   "q": 78,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4961058273399669170": {
+   "q": 364,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4961058273399669171": {
+   "q": 364,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4961058273399669172": {
+   "q": 364,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4961058273399669173": {
+   "q": 204,
+   "c": 1,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4961058273399669174": {
+   "q": 204,
+   "c": 0,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4961058273399669175": {
+   "q": 204,
+   "c": 1,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
   }
  },
  "stats": {
@@ -2181,8 +2229,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 1,
-  "last": "2026-12-10"
+  "count": 2,
+  "last": "2026-12-11"
  },
  "daily": 3
 }
