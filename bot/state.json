@@ -2057,6 +2057,36 @@
    "c": 2,
    "tema": "Administración de dispositivos con Intune",
    "x": null
+  },
+  "4967519961502187876": {
+   "q": 199,
+   "c": 3,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4967519961502187877": {
+   "q": 52,
+   "c": 4,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4967519961502187878": {
+   "q": 123,
+   "c": 3,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4967519961502187879": {
+   "q": 123,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4967519961502187880": {
+   "q": 123,
+   "c": 3,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
   }
  },
  "stats": {
@@ -2253,8 +2283,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 3,
-  "last": "2026-12-12"
+  "count": 4,
+  "last": "2026-12-13"
  },
  "daily": 3
 }
