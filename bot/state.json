@@ -2087,6 +2087,60 @@
    "c": 3,
    "tema": "Administración de dispositivos con Intune",
    "x": null
+  },
+  "4969771761315873486": {
+   "q": 125,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4969771761315873487": {
+   "q": 125,
+   "c": 4,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4969771761315873488": {
+   "q": 125,
+   "c": 2,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4969771761315873489": {
+   "q": 17,
+   "c": 0,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4969771761315873490": {
+   "q": 17,
+   "c": 1,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4969771761315873491": {
+   "q": 17,
+   "c": 1,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "4969771761315873492": {
+   "q": 138,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4969771761315873493": {
+   "q": 138,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "4969771761315873494": {
+   "q": 138,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
   }
  },
  "stats": {
@@ -2283,8 +2337,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 4,
-  "last": "2026-12-13"
+  "count": 5,
+  "last": "2026-12-14"
  },
  "daily": 3
 }
