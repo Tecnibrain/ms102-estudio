@@ -38,7 +38,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "El acceso controlado a carpetas solo bloquea a las apps que no están en la lista de confianza, y las directivas solo afectan a los dispositivos de los grupos asignados."
  },
  {
   "id": 2,
@@ -285,7 +286,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Un dispositivo se marca como no conforme al expirar el plazo de gracia configurado; antes de esa fecha sigue como conforme."
  },
  {
   "id": 9,
@@ -320,7 +322,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Mientras dura el periodo de gracia el dispositivo aparece 'en periodo de gracia'; solo pasa a no conforme cuando ese plazo vence."
  },
  {
   "id": 10,
@@ -517,7 +520,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Cuando varias políticas afectan al mismo dispositivo, gana la más restrictiva, y el plazo de gracia decide la fecha exacta del cambio de estado."
  },
  {
   "id": 16,
@@ -583,7 +587,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "La inscripción automática solo ocurre al UNIR el dispositivo a Entra estando el usuario en el ámbito de usuario de MDM; registrarlo no inscribe."
  },
  {
   "id": 18,
@@ -648,7 +653,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "El modo de implementación define si es autodespliegue o controlado por el usuario, y la plantilla de nombre de dispositivo es la que incluye el número de serie."
  },
  {
   "id": 20,
@@ -747,7 +753,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Para conectarse por Escritorio remoto el usuario debe pertenecer al grupo Usuarios de escritorio remoto o ser administrador local del equipo destino."
  },
  {
   "id": 23,
@@ -1158,7 +1165,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "El fondo de escritorio se define en Personalización y la imagen de la pantalla de bloqueo en Experiencia de pantalla bloqueada."
  },
  {
   "id": 34,
@@ -1223,7 +1231,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "En el centro de administración de Aplicaciones Microsoft 365, Configuración de dispositivos y Gestión de directivas son las secciones que controlan la configuración de las apps."
  },
  {
   "id": 36,
@@ -1287,7 +1296,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Las directivas de seguridad de endpoints están separadas por área: el antivirus se gestiona en Antivirus y los grupos locales en Protección de cuentas."
  },
  {
   "id": 38,
@@ -1775,7 +1785,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "En un perfil de protección de endpoints, el firewall está en Microsoft Defender Firewall y la protección contra exploits en Microsoft Defender Exploit Guard."
  },
  {
   "id": 52,
@@ -1878,7 +1889,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Los perfiles asignados a grupos de USUARIOS se aplican al iniciar sesión, y los asignados a grupos de DISPOSITIVOS al propio equipo; hay que mirar a qué grupo pertenece cada uno."
  },
  {
   "id": 55,
@@ -1959,7 +1971,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Al unir un dispositivo a Entra solo se inscribe automáticamente si el usuario está dentro del ámbito de usuario de MDM configurado."
  },
  {
   "id": 57,
@@ -2987,7 +3000,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "El dispositivo se marca conforme solo si cumple TODOS los ajustes de la política asignada a su plataforma; basta con incumplir uno para que sea no conforme."
  },
  {
   "id": 85,
@@ -3123,7 +3137,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Si a un dispositivo no se le asigna ninguna política de cumplimiento, su estado depende del ajuste del inquilino que marca esos equipos como conformes o no."
  },
  {
   "id": 89,
@@ -3160,7 +3175,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "El acceso solo se concede si el dispositivo cumple las condiciones de la directiva de acceso condicional (estado de cumplimiento y plataforma)."
  },
  {
   "id": 90,
@@ -10391,7 +10407,8 @@
    ],
    "pool": "Settings",
    "manual": true
-  }
+  },
+  "explicacion": "En una política de cumplimiento, BitLocker está en Estado del dispositivo (Device Health) y la versión mínima del sistema en Propiedades del dispositivo."
  },
  {
   "id": 291,
@@ -10470,7 +10487,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "La acción depende del rol: solo quien tenga el permiso adecuado puede realizarla, y las credenciales usadas son las de la cuenta con ese rol."
  },
  {
   "id": 293,
@@ -10569,7 +10587,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Marcar una app como No autorizada (Unsanctioned) en Defender for Cloud Apps permite bloquear su acceso mediante Defender for Endpoint."
  },
  {
   "id": 296,
@@ -10673,7 +10692,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Get-MgSubscribedSku consulta las licencias disponibles del inquilino y Set-MgUserLicense es el cmdlet que las asigna al usuario."
  },
  {
   "id": 299,
@@ -10712,7 +10732,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Para proteger la CLI de Azure se crea una directiva sobre el recurso Windows Azure Service Management API exigiendo una intensidad de autenticación concreta."
  },
  {
   "id": 300,
@@ -10831,7 +10852,8 @@
    ],
    "pool": "Settings",
    "manual": true
-  }
+  },
+  "explicacion": "Cada plataforma tiene su ajuste: Arranque seguro en Windows, detección de jailbreak en iOS y detección de root en Android."
  },
  {
   "id": 303,
@@ -10904,7 +10926,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "El cumplimiento personalizado se hace así: crear el script de detección con su archivo JSON, subirlo a Intune, crear y asignar la política y revisar el panel."
  },
  {
   "id": 304,
@@ -10985,7 +11008,8 @@
     }
    ],
    "pool": "Groups"
-  }
+  },
+  "explicacion": "Mínimo privilegio: Usuarios avanzados para tareas limitadas del sistema y Usuarios del registro de rendimiento para consultar contadores de rendimiento."
  },
  {
   "id": 306,
@@ -11029,7 +11053,8 @@
      "correct": 4
     }
    ]
-  }
+  },
+  "explicacion": "La capacidad depende del tipo de unión y del estado de inscripción: los dispositivos solo registrados no admiten las mismas acciones que los unidos."
  },
  {
   "id": 307,
@@ -11134,7 +11159,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Con una cuenta de usuario estándar solo se pueden cambiar los ajustes propios, y durante el OOBE los ajustes ocultos no se pueden configurar."
  },
  {
   "id": 310,
@@ -11174,7 +11200,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "MDT necesita el Windows ADK instalado en el servidor, y al recurso compartido se añaden la imagen del sistema operativo y su secuencia de tareas."
  },
  {
   "id": 311,
@@ -11228,7 +11255,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Para ocultar la pantalla de bienvenida se edita CustomSettings.ini (SkipBDDWelcome), se ajusta la secuencia de tareas y se actualiza el recurso compartido."
  },
  {
   "id": 312,
@@ -11368,7 +11396,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "El tiempo de inactividad vuelve a pedir el PIN de la aplicación, y superar los intentos fallidos permitidos obliga a restablecer ese PIN."
  },
  {
   "id": 316,
@@ -11410,7 +11439,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Solo los dispositivos Windows unidos a Entra se inscriben automáticamente; los de grupo de trabajo o de otras plataformas quedan fuera."
  },
  {
   "id": 317,
@@ -11470,7 +11500,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Con USMT el orden es: capturar el estado con scanstate, implementar Windows 11 y restaurar el estado con loadstate."
  },
  {
   "id": 318,
@@ -11611,7 +11642,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Para equipos nuevos de fábrica conviene Autopilot con registro OEM; para equipos ya gestionados en local, Configuration Manager."
  },
  {
   "id": 322,
@@ -11947,7 +11979,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "El límite de dispositivos por usuario lo fija la restricción de inscripción asignada a ese usuario en Intune."
  },
  {
   "id": 333,
@@ -11999,7 +12032,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Una política solo afecta a los dispositivos del grupo al que está asignada y que cumplen su plataforma."
  },
  {
   "id": 334,
@@ -12445,7 +12479,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Para registrar en Autopilot un equipo existente: generar el CSV con la información de hardware, subirlo a Intune y restablecer el equipo para que aplique el perfil."
  },
  {
   "id": 347,
@@ -12508,7 +12543,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Para proteger datos corporativos en dispositivos no inscritos se usa una política de protección de aplicaciones (MAM)."
  },
  {
   "id": 349,
@@ -13175,7 +13211,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "El orden es: obtener el certificado raíz, crear el perfil de certificado de confianza en Intune y después el perfil PKCS que emite los certificados."
  },
  {
   "id": 369,
