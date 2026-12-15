@@ -12,6 +12,27 @@ def load(path):
 
 expl = load('data/explicaciones.json')
 inter = load('data/interactivas.json')
+trad = load('data/traducciones.json')   # ingles -> espanol (solo lo no tecnico)
+
+
+def tr(t):
+    return trad.get(t, t)
+
+
+def traducir(it):
+    """Aplica el diccionario a afirmaciones, etiquetas y opciones."""
+    it = json.loads(json.dumps(it))      # copia, no tocar el origen
+    for s in it.get('statements', []):
+        s['t'] = tr(s['t'])
+    for bl in it.get('blanks', []):
+        if bl.get('label'):
+            bl['label'] = tr(bl['label'])
+        bl['options'] = [tr(o) for o in bl['options']]
+    if it.get('options'):
+        it['options'] = [tr(o) for o in it['options']]
+    if it.get('pool'):
+        it['pool'] = tr(it['pool'])
+    return it
 
 n = m = 0
 for e in q:
@@ -20,7 +41,7 @@ for e in q:
         e['explicacion'] = t; n += 1
     it = inter.get(str(e['id']))
     if it:
-        e['inter'] = it; m += 1
+        e['inter'] = traducir(it); m += 1
     else:
         e.pop('inter', None)      # retirada del archivo -> quitarla del banco
 

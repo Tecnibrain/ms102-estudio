@@ -26,15 +26,15 @@
    ],
    "statements": [
     {
-     "t": "User 1 can create a file named D:\\Folder 1\\file1.txt on Device 4 by using Notepad.",
+     "t": "User1 puede crear un archivo llamado D:\\Folder1\\file1.txt en Device4 usando el Bloc de notas.",
      "a": "no"
     },
     {
-     "t": "User 2 can remove D:\\Folder 1 from the list of protected folders on Device 2.",
+     "t": "User2 puede quitar D:\\Folder1 de la lista de carpetas protegidas en Device2.",
      "a": "yes"
     },
     {
-     "t": "User 3 can create a file named C:\\Users\\User 3\\Desktop\\file1.txt on Device 2 by running a custom Windows Power Shell script.",
+     "t": "User3 puede crear un archivo llamado C:\\Users\\User3\\Desktop\\file1.txt en Device2 ejecutando un script personalizado de Windows PowerShell.",
      "a": "no"
     }
    ]
@@ -97,25 +97,25 @@
     {
      "label": "DEP",
      "options": [
-      "Account protection",
-      "App & browser control",
-      "Device security",
-      "Virus & threat protection"
+      "Protección de cuentas",
+      "Control de aplicaciones y navegador",
+      "Seguridad del dispositivo",
+      "Protección antivirus y contra amenazas"
      ],
      "correct": 1
     },
     {
-     "label": "Mandatory ASLR",
+     "label": "ASLR obligatorio",
      "options": [
-      "Account protection",
-      "App & browser control",
-      "Device security",
-      "Virus & threat protection"
+      "Protección de cuentas",
+      "Control de aplicaciones y navegador",
+      "Seguridad del dispositivo",
+      "Protección antivirus y contra amenazas"
      ],
      "correct": 1
     }
    ],
-   "pool": "Protection areas"
+   "pool": "Áreas de protección"
   },
   "explicacion": "Tanto DEP como la aleatorización obligatoria de imágenes (ASLR) son opciones de la protección contra exploits, que en Seguridad de Windows vive bajo Control de aplicaciones y navegador."
  },
@@ -229,22 +229,22 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "User 1",
+     "label": "User1",
      "options": [
-      "Global Administrator",
-      "Helpdesk Administrator",
-      "Security Administrator",
-      "User Administrator"
+      "Administrador global",
+      "Administrador de la mesa de ayuda",
+      "Administrador de seguridad",
+      "Administrador de usuarios"
      ],
      "correct": 3
     },
     {
-     "label": "User 2",
+     "label": "User2",
      "options": [
-      "Global Administrator",
-      "Helpdesk Administrator",
-      "Security Administrator",
-      "User Administrator"
+      "Administrador global",
+      "Administrador de la mesa de ayuda",
+      "Administrador de seguridad",
+      "Administrador de usuarios"
      ],
      "correct": 1
     }
@@ -274,15 +274,15 @@
    ],
    "statements": [
     {
-     "t": "On January 7, Device 1 is marked as compliant.",
+     "t": "El 7 de enero, Device1 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "On January 8, Device 1 is marked as compliant.",
+     "t": "El 8 de enero, Device1 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "On January 8, Device 2 is marked as compliant.",
+     "t": "El 8 de enero, Device2 se marca como conforme.",
      "a": "yes"
     }
    ]
@@ -310,15 +310,15 @@
    ],
    "statements": [
     {
-     "t": "The compliance status of Computer 1 is in grace period.",
+     "t": "El estado de cumplimiento de Computer1 es 'en periodo de gracia'.",
      "a": "yes"
     },
     {
-     "t": "The compliance status of Computer 2 is Compliant.",
+     "t": "El estado de cumplimiento de Computer2 es 'Conforme'.",
      "a": "yes"
     },
     {
-     "t": "The compliance status of Computer 3 is Not compliant.",
+     "t": "El estado de cumplimiento de Computer3 es 'No conforme'.",
      "a": "no"
     }
    ]
@@ -410,7 +410,7 @@
     {
      "options": [
       "net accounts",
-      "net local group",
+      "net localgroup",
       "net user"
      ],
      "correct": 1
@@ -508,15 +508,15 @@
    ],
    "statements": [
     {
-     "t": "On June 4, Device 1 is marked as compliant.",
+     "t": "El 4 de junio, Device1 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "On June 6, Device 1 is marked as compliant.",
+     "t": "El 6 de junio, Device1 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "On June 9, Device 2 is marked as compliant.",
+     "t": "El 9 de junio, Device2 se marca como conforme.",
      "a": "yes"
     }
    ]
@@ -575,15 +575,15 @@
    ],
    "statements": [
     {
-     "t": "If User 1 registers Device 1 in contoso .com, Device 1 is enrolled automatically in Microsoft Intune.",
+     "t": "Si User1 registra Device1 en contoso.com, Device1 se inscribe automáticamente en Microsoft Intune.",
      "a": "yes"
     },
     {
-     "t": "If User 1 joins Device 1 to contoso .com, Device 2 is enrolled automatically in Microsoft Intune.",
+     "t": "Si User1 une Device1 a contoso.com, Device2 se inscribe automáticamente en Microsoft Intune.",
      "a": "no"
     },
     {
-     "t": "If User 2 registers Device 3 in contoso .com, Device 3 is enrolled automatically in Microsoft Intune.",
+     "t": "Si User2 registra Device3 en contoso.com, Device3 se inscribe automáticamente en Microsoft Intune.",
      "a": "no"
     }
    ]
@@ -636,16 +636,16 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Deployment mode",
-    "Join to Azure AD as",
-    "Microsoft Software License Terms",
-    "Privacy settings",
-    "Hide change account options",
-    "User account type",
-    "Allow pre-provisioned deployment",
-    "Language (Region)",
-    "Automatically configure keyboard",
-    "Apply device name template"
+    "Modo de implementación",
+    "Unir a Azure AD como",
+    "Términos de licencia del software de Microsoft",
+    "Configuración de privacidad",
+    "Ocultar opciones de cambio de cuenta",
+    "Tipo de cuenta de usuario",
+    "Permitir implementación preaprovisionada",
+    "Idioma (Región)",
+    "Configurar el teclado automáticamente",
+    "Aplicar plantilla de nombre de dispositivo"
    ],
    "correct": [
     0,
@@ -741,15 +741,15 @@
    ],
    "statements": [
     {
-     "t": "User 1 can establish a Remote Desktop session to Computer 2.",
+     "t": "User1 puede establecer una sesión de Escritorio remoto con Computer2.",
      "a": "yes"
     },
     {
-     "t": "User 2 can establish a Remote Desktop session to Computer 2.",
+     "t": "User2 puede establecer una sesión de Escritorio remoto con Computer2.",
      "a": "no"
     },
     {
-     "t": "User 3 can establish a Remote Desktop session to Computer 2.",
+     "t": "User3 puede establecer una sesión de Escritorio remoto con Computer2.",
      "a": "yes"
     }
    ]
@@ -878,38 +878,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "Modify a Windows 11 operating system setting.",
-      "Modify a selection profile.",
-      "Add App1 to DS1.",
-      "Identify the GUID of App1.",
-      "Modify CustomSettings.ini."
+      "Modificar un ajuste del sistema operativo Windows 11.",
+      "Modificar un perfil de selección.",
+      "Añadir App1 a DS1.",
+      "Identificar el GUID de App1.",
+      "Modificar CustomSettings.ini."
      ],
      "correct": 2
     },
     {
      "label": "Paso 2",
      "options": [
-      "Modify a Windows 11 operating system setting.",
-      "Modify a selection profile.",
-      "Add App1 to DS1.",
-      "Identify the GUID of App1.",
-      "Modify CustomSettings.ini."
+      "Modificar un ajuste del sistema operativo Windows 11.",
+      "Modificar un perfil de selección.",
+      "Añadir App1 a DS1.",
+      "Identificar el GUID de App1.",
+      "Modificar CustomSettings.ini."
      ],
      "correct": 3
     },
     {
      "label": "Paso 3",
      "options": [
-      "Modify a Windows 11 operating system setting.",
-      "Modify a selection profile.",
-      "Add App1 to DS1.",
-      "Identify the GUID of App1.",
-      "Modify CustomSettings.ini."
+      "Modificar un ajuste del sistema operativo Windows 11.",
+      "Modificar un perfil de selección.",
+      "Añadir App1 a DS1.",
+      "Identificar el GUID de App1.",
+      "Modificar CustomSettings.ini."
      ],
      "correct": 4
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Para que MDT instale la app en todas las secuencias hay que añadirla primero al recurso compartido, luego obtener su GUID y por último referenciarla en CustomSettings.ini."
@@ -1143,21 +1143,21 @@
    "kind": "multi",
    "options": [
     "App Store",
-    "Cellular and connectivity",
-    "Cloud and Storage",
+    "Red móvil y conectividad",
+    "Nube y almacenamiento",
     "Cloud Printer",
-    "Control Panel and Settings",
-    "Display",
+    "Panel de control y Configuración",
+    "Pantalla",
     "General",
-    "Locked Screen Experience",
-    "Messaging",
+    "Experiencia de pantalla bloqueada",
+    "Mensajería",
     "Microsoft Edge Browser",
-    "Network proxy",
-    "Password",
-    "Personalization",
-    "Printer",
-    "Privacy",
-    "Projection"
+    "Proxy de red",
+    "Contraseña",
+    "Personalización",
+    "Impresora",
+    "Privacidad",
+    "Proyección"
    ],
    "correct": [
     7,
@@ -1214,16 +1214,16 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Monthly Enterprise",
-    "Device Configuration",
-    "Policy Management",
-    "What's New Management",
-    "Apps Health",
-    "Security Update Status",
-    "OneDrive Sync",
-    "Service Health",
-    "Inventory",
-    "Setup"
+    "Enterprise mensual",
+    "Configuración de dispositivos",
+    "Gestión de directivas",
+    "Gestión de novedades",
+    "Estado de las aplicaciones",
+    "Estado de actualizaciones de seguridad",
+    "Sincronización de OneDrive",
+    "Estado del servicio",
+    "Inventario",
+    "Configuración inicial"
    ],
    "correct": [
     1,
@@ -1282,13 +1282,13 @@
    "kind": "multi",
    "options": [
     "Antivirus",
-    "Disk encryption",
+    "Cifrado de disco",
     "Firewall",
-    "Endpoint detection and response",
-    "Attack surface reduction",
-    "Account protection",
-    "Device compliance",
-    "Conditional access"
+    "Detección y respuesta de endpoints",
+    "Reducción de la superficie de ataque",
+    "Protección de cuentas",
+    "Cumplimiento del dispositivo",
+    "Acceso condicional"
    ],
    "correct": [
     0,
@@ -1347,27 +1347,27 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Computers that run mac OSmust have File Vaultenabled",
+     "label": "Los equipos con macOS deben tener FileVault habilitado",
      "options": [
-      "Account protection",
+      "Protección de cuentas",
       "Attack surface reduction (ASR)",
-      "Disk encryption",
-      "Endpoint detection and response (EDR)"
+      "Cifrado de disco",
+      "Detección y respuesta de endpoints (EDR)"
      ],
      "correct": 2
     },
     {
-     "label": "Defender Application Control enabled: Microsoft Defender Credential Guard enabled Computers .that run Windows 10 must have",
+     "label": "Los equipos con Windows 10 deben tener Microsoft Defender Application Control y Credential Guard habilitados",
      "options": [
-      "Account protection",
+      "Protección de cuentas",
       "Attack surface reduction (ASR)",
-      "Disk encryption",
-      "Endpoint detection and response (EDR)"
+      "Cifrado de disco",
+      "Detección y respuesta de endpoints (EDR)"
      ],
      "correct": 1
     }
    ],
-   "pool": "Features"
+   "pool": "Características"
   },
   "explicacion": "Cada requisito se cubre con la función específica: FileVault se exige con Cifrado de disco y el bloqueo de scripts o apps sospechosas con reglas de reducción de superficie de ataque."
  },
@@ -1452,20 +1452,20 @@
     {
      "label": "",
      "options": [
-      "LON-CL 2 only",
-      "LON-CL 4 Only",
-      "Both LON-CL 2 and LON-CL 4",
-      "Neither LON-CL 2 or LON-CL 4"
+      "Solo LON-CL2",
+      "Solo LON-CL4",
+      "Tanto LON-CL2 como LON-CL4",
+      "Ni LON-CL2 ni LON-CL4"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "LON-CL 2 only",
-      "LON-CL 4 only",
-      "Both LON-CL 2 and LON-CL 4",
-      "Neither LON-CL 2 or LON-CL 4"
+      "Solo LON-CL2",
+      "Solo LON-CL4",
+      "Tanto LON-CL2 como LON-CL4",
+      "Ni LON-CL2 ni LON-CL4"
      ],
      "correct": 1
     }
@@ -1558,20 +1558,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Automatic restarts are blocked [answer choice].",
+     "label": "Los reinicios automáticos se bloquean [elige].",
      "options": [
-      "before 8 AM",
-      "between 8 AM and 5 PM",
-      "after 5 PM"
+      "antes de las 8 AM",
+      "entre las 8 AM y las 5 PM",
+      "después de las 5 PM"
      ],
      "correct": 1
     },
     {
-     "label": "A restart will be forced on a device [answer choice] after the deadline.",
+     "label": "Se forzará el reinicio del dispositivo [elige] después de la fecha límite.",
      "options": [
-      "1 day",
-      "2 days",
-      "5 days"
+      "1 día",
+      "2 días",
+      "5 días"
      ],
      "correct": 2
     }
@@ -1660,19 +1660,19 @@
     {
      "label": "",
      "options": [
-      "Audit logs in Azure AD",
-      "Audit logs in Microsoft Intune",
+      "Registros de auditoría de Azure AD",
+      "Registros de auditoría de Microsoft Intune",
       "Azure Synapse Analytics",
-      "The Microsoft Intune Data Warehouse"
+      "El almacén de datos de Microsoft Intune"
      ],
      "correct": 3
     },
     {
      "label": "",
      "options": [
-      "Azure Data-Studio",
+      "Azure Data Studio",
       "Microsoft Power BI",
-      "Microsoftlntune admin center"
+      "Centro de administración de Microsoft Intune"
      ],
      "correct": 1
     }
@@ -1730,22 +1730,22 @@
     {
      "label": "",
      "options": [
-      "3 days",
-      "7 days",
-      "10 days",
-      "13 days",
-      "No effect"
+      "3 días",
+      "7 días",
+      "10 días",
+      "13 días",
+      "Sin efecto"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "3 days",
-      "7 days",
-      "10 days",
-      "13 days",
-      "No effect"
+      "3 días",
+      "7 días",
+      "10 días",
+      "13 días",
+      "Sin efecto"
      ],
      "correct": 4
     }
@@ -1771,13 +1771,13 @@
     "Microsoft Defender Application Guard",
     "Microsoft Defender Firewall",
     "Microsoft Defender SmartScreen",
-    "Windows Encryption",
+    "Cifrado de Windows",
     "Microsoft Defender Exploit Guard",
     "Microsoft Defender Application Control",
     "Microsoft Defender Credential Guard",
     "Microsoft Defender Security Center",
-    "Local device security options",
-    "Xbox services"
+    "Opciones de seguridad local del dispositivo",
+    "Servicios de Xbox"
    ],
    "correct": [
     1,
@@ -1877,15 +1877,15 @@
    ],
    "statements": [
     {
-     "t": "If User 1 signs in to Device 1, Device 1 will have both Configuration Profile 1 and Compliance Policy 1 assigned.",
+     "t": "Si User1 inicia sesión en Device1, Device1 tendrá asignados tanto Configuration Profile1 como Compliance Policy1.",
      "a": "no"
     },
     {
-     "t": "If User 2 signs in to Device 2, Device 2 will have both Configuration Profile 1 and Compliance Policy 1 assigned.",
+     "t": "Si User2 inicia sesión en Device2, Device2 tendrá asignados tanto Configuration Profile1 como Compliance Policy1.",
      "a": "yes"
     },
     {
-     "t": "If User 3 signs in to Device 3, Device 3 will have both Configuration Profile 1 and Compliance Policy 1 assigned.",
+     "t": "Si User3 inicia sesión en Device3, Device3 tendrá asignados tanto Configuration Profile1 como Compliance Policy1.",
      "a": "no"
     }
    ]
@@ -1909,7 +1909,7 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Number of devices",
+     "label": "Número de dispositivos",
      "options": [
       "200",
       "800",
@@ -1920,9 +1920,9 @@
     {
      "label": "",
      "options": [
-      "Compliance policy",
-      "Conditional Access policy",
-      "Device restriction policy"
+      "Política de cumplimiento",
+      "Política de acceso condicional",
+      "Política de restricción de dispositivos"
      ],
      "correct": 2
     }
@@ -1959,15 +1959,15 @@
    ],
    "statements": [
     {
-     "t": "If User 1 joinsa Windows 10 device to Azure AD, the device will be enrolled in Intune automatic ally.",
+     "t": "Si User1 une un dispositivo Windows 10 a Azure AD, el dispositivo se inscribirá automáticamente en Intune.",
      "a": "no"
     },
     {
-     "t": "If User 2 joinsa Windows 10 device to Azure AD the device will be enrolled in Intune automatic ally.",
+     "t": "Si User2 une un dispositivo Windows 10 a Azure AD, el dispositivo se inscribirá automáticamente en Intune.",
      "a": "yes"
     },
     {
-     "t": "If User 3 joinsa Windows 10 device to Azure AD, the device will be enrolled in Intune automatic ally.",
+     "t": "Si User3 une un dispositivo Windows 10 a Azure AD, el dispositivo se inscribirá automáticamente en Intune.",
      "a": "no"
     }
    ]
@@ -2285,19 +2285,19 @@
     {
      "label": "",
      "options": [
-      "install the Company Portal app on the device",
-      "installine Microsoft Authenticator app on ine device",
-      "onboard the device to Microsoft Defender for Endpoint",
-      "onboard the device to the Microsoft Purview compliance portal"
+      "instalar la app Portal de empresa en el dispositivo",
+      "instalar la app Microsoft Authenticator en el dispositivo",
+      "incorporar el dispositivo a Microsoft Defender for Endpoint",
+      "incorporar el dispositivo al portal de cumplimiento de Microsoft Purview"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "users only",
-      "devices only",
-      "iselsalfoaevices"
+      "solo usuarios",
+      "solo dispositivos",
+      "Ninguno de los dispositivos"
      ],
      "correct": 0
     }
@@ -2423,20 +2423,20 @@
     {
      "label": "Device1 (Windows 10 Pro)",
      "options": [
-      "Will activate as Windows 11 Enterprise",
-      "Will not upgrade to Windows 11 Enterprise",
-      "Will perform a clean installation of Windows 11 Enterprise",
-      "Will perform an in-place upgrade to Windows 11 Enterprise"
+      "Se activará como Windows 11 Enterprise",
+      "No se actualizará a Windows 11 Enterprise",
+      "Hará una instalación limpia de Windows 11 Enterprise",
+      "Hará una actualización in-place a Windows 11 Enterprise"
      ],
      "correct": 3
     },
     {
      "label": "Device2 (Windows 11 Pro)",
      "options": [
-      "Will activate as Windows 11 Enterprise",
-      "Will not upgrade to Windows 11 Enterprise",
-      "Will perform a clean installation of Windows 11 Enterprise",
-      "Will perform an in-place upgrade to Windows 11 Enterprise"
+      "Se activará como Windows 11 Enterprise",
+      "No se actualizará a Windows 11 Enterprise",
+      "Hará una instalación limpia de Windows 11 Enterprise",
+      "Hará una actualización in-place a Windows 11 Enterprise"
      ],
      "correct": 0
     }
@@ -2463,23 +2463,23 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Standard Olient Task Sequence",
+     "label": "Secuencia de tareas de cliente estándar",
      "options": [
-      "Image 3 only",
-      "Image 3, Image 4, and Image 5 only",
-      "Image 1, Image 2, and Image 3 only",
-      "Image 1. Image 2 Image 3. and Image 4 only",
-      "Image 1. Image 2. Image 3. Image 4. and Image 5"
+      "Solo Image3",
+      "Solo Image3, Image4 e Image5",
+      "Solo Image1, Image2 e Image3",
+      "Solo Image1, Image2, Image3 e Image4",
+      "Image1, Image2, Image3, Image4 e Image5"
      ],
      "correct": 4
     },
     {
      "label": "",
      "options": [
-      "Image 3 only",
-      "Image 3, Image 4, and Image 5 only",
-      "Image 1. Image 2. and Image 3 only",
-      "Image 1, Image 2, mage 3, andmage 4 only"
+      "Solo Image3",
+      "Solo Image3, Image4 e Image5",
+      "Solo Image1, Image2 e Image3",
+      "Solo Image1, Image2, Image3 e Image4"
      ],
      "correct": 3
     }
@@ -2506,16 +2506,16 @@
     {
      "label": "Mostrar el progreso de las implementaciones de aplicaciones y perfiles",
      "options": [
-      "Enrollment Status Page",
-      "Deployment Profiles"
+      "Página de estado de inscripción",
+      "Perfiles de implementación"
      ],
      "correct": 0
     },
     {
      "label": "Unir los dispositivos a Azure AD",
      "options": [
-      "Enrollment Status Page",
-      "Deployment Profiles"
+      "Página de estado de inscripción",
+      "Perfiles de implementación"
      ],
      "correct": 1
     }
@@ -2606,38 +2606,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "Enable multicast.",
-      "Install Windows Deployment Services (WDS).",
-      "Create a deployment share.",
-      "Add the Windows 11 image.",
-      "Create a task sequence."
+      "Habilitar multidifusión.",
+      "Instalar Windows Deployment Services (WDS).",
+      "Crear un recurso compartido de implementación.",
+      "Añadir la imagen de Windows 11.",
+      "Crear una secuencia de tareas."
      ],
      "correct": 2
     },
     {
      "label": "Paso 2",
      "options": [
-      "Enable multicast.",
-      "Install Windows Deployment Services (WDS).",
-      "Create a deployment share.",
-      "Add the Windows 11 image.",
-      "Create a task sequence."
+      "Habilitar multidifusión.",
+      "Instalar Windows Deployment Services (WDS).",
+      "Crear un recurso compartido de implementación.",
+      "Añadir la imagen de Windows 11.",
+      "Crear una secuencia de tareas."
      ],
      "correct": 3
     },
     {
      "label": "Paso 3",
      "options": [
-      "Enable multicast.",
-      "Install Windows Deployment Services (WDS).",
-      "Create a deployment share.",
-      "Add the Windows 11 image.",
-      "Create a task sequence."
+      "Habilitar multidifusión.",
+      "Instalar Windows Deployment Services (WDS).",
+      "Crear un recurso compartido de implementación.",
+      "Añadir la imagen de Windows 11.",
+      "Crear una secuencia de tareas."
      ],
      "correct": 4
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "En MDT el orden es: crear el recurso compartido de implementación, importar la imagen del sistema operativo y después crear la secuencia de tareas."
@@ -2721,21 +2721,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "To apply the profile to a new computer, you must first",
+     "label": "Para aplicar el perfil a un equipo nuevo, primero debes",
      "options": [
-      "join the device to Azure AD",
-      "enroll the device in Microsoft Intune",
-      "Import a CSV file into Windows Autopilot"
+      "unir el dispositivo a Azure AD",
+      "inscribir el dispositivo en Microsoft Intune",
+      "Importar un archivo CSV en Windows Autopilot"
      ],
      "correct": 2
     },
     {
-     "label": "When the Windows Autopilot profile is",
+     "label": "Cuando se aplica el perfil de Windows Autopilot, el dispositivo queda",
      "options": [
-      "joined to Azure ADonly",
-      "registered in Azure ADonly",
-      "joined to Active Directory only",
-      "joined to Active Directory and registered in Azure AD"
+      "unido solo a Azure AD",
+      "solo registrado en Azure AD",
+      "unido solo a Active Directory",
+      "unido a Active Directory y registrado en Azure AD"
      ],
      "correct": 0
     }
@@ -2764,7 +2764,7 @@
      "options": [
       "Windows 11 Enterprise",
       "Windows 11 Pro",
-      "Windows 11 Pro for Workstations"
+      "Windows 11 Pro para Estaciones de trabajo"
      ],
      "correct": 0
     },
@@ -2772,8 +2772,8 @@
      "label": "",
      "options": [
       "Windows 11 Enterprise",
-      "Windows TTPro",
-      "Windows 11 Pro for Workstations"
+      "Windows 11 Pro",
+      "Windows 11 Pro para Estaciones de trabajo"
      ],
      "correct": 0
     }
@@ -2801,20 +2801,20 @@
    ],
    "blanks": [
     {
-     "label": "Windowsfunctionality[answerchoice]",
+     "label": "Las actualizaciones de calidad de Windows [elige]",
      "options": [
-      "can be deferred indefinitely",
-      "can be deferred for 30 days",
-      "will be installed immediately"
+      "se pueden diferir indefinidamente",
+      "se pueden diferir 30 días",
+      "se instalarán de inmediato"
      ],
      "correct": 2
     },
     {
-     "label": "Updatesthatcontainnew Windowsfunclionalily Will be installed within[answerchoice]ofrelease",
+     "label": "Las actualizaciones con funcionalidad nueva de Windows se instalarán en un plazo de [elige] desde su publicación",
      "options": [
-      "1 day",
-      "30 days",
-      "60 days"
+      "1 día",
+      "30 días",
+      "60 días"
      ],
      "correct": 1
     }
@@ -2871,21 +2871,21 @@
    "kind": "select",
    "blanks": [
     {
-     "label": "Devices must be joined to AD DS regardless of their current working location",
+     "label": "Los dispositivos deben unirse a AD DS sin importar desde dónde trabajen",
      "options": [
-      "Deploy Always On VPN.",
-      "Install the Intune connector for Active Directory.",
-      "Modify the Autopilot deployment profile.",
-      "Edit the Co-management settings in Intune."
+      "Implementar Always On VPN.",
+      "Instalar el conector de Intune para Active Directory.",
+      "Modificar el perfil de implementación de Autopilot.",
+      "Editar los ajustes de cogestión en Intune."
      ],
      "correct": 0
     },
     {
-     "label": "The marketing department users must have an LOB app installed during the deployment",
+     "label": "Los usuarios de marketing deben tener instalada una app LOB durante la implementación",
      "options": [
-      "Modify the Autopilot deployment profile.",
-      "Create a Microsoft Intune app deployment.",
-      "Create a device configuration profile in Intune."
+      "Modificar el perfil de implementación de Autopilot.",
+      "Crear una implementación de aplicación en Microsoft Intune.",
+      "Crear un perfil de configuración de dispositivo en Intune."
      ],
      "correct": 1
     }
@@ -2988,15 +2988,15 @@
    ],
    "statements": [
     {
-     "t": "Device 1 is marked as compliant.",
+     "t": "Device1 se marca como conforme.",
      "a": "yes"
     },
     {
-     "t": "Device 2 is marked as compliant.",
+     "t": "Device2 se marca como conforme.",
      "a": "yes"
     },
     {
-     "t": "Device 3 is marked as compliant.",
+     "t": "Device3 se marca como conforme.",
      "a": "no"
     }
    ]
@@ -3047,20 +3047,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Requirement 1",
+     "label": "Requisito 1",
      "options": [
-      "A conditional access policy",
-      "A device compliance policy",
-      "A device configuration profile"
+      "Una política de acceso condicional",
+      "Una política de cumplimiento del dispositivo",
+      "Un perfil de configuración del dispositivo"
      ],
      "correct": 0
     },
     {
-     "label": "Requirement 2",
+     "label": "Requisito 2",
      "options": [
-      "A condifional access policy",
-      "A device compliance policy",
-      "A device configuration profile"
+      "Una política de acceso condicional",
+      "Una política de cumplimiento del dispositivo",
+      "Un perfil de configuración del dispositivo"
      ],
      "correct": 1
     }
@@ -3087,20 +3087,20 @@
     {
      "label": "",
      "options": [
-      "Help Desk Operator",
-      "Intune Role Administrator",
-      "Intune Service Administrator",
-      "Policy and Profile Manager"
+      "Operador de la mesa de ayuda",
+      "Administrador de roles de Intune",
+      "Administrador del servicio Intune",
+      "Administrador de directivas y perfiles"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Help Desk Operator",
-      "Intune Role Administrator",
-      "Intune Service Administrator",
-      "Policy and Profile Manager"
+      "Operador de la mesa de ayuda",
+      "Administrador de roles de Intune",
+      "Administrador del servicio Intune",
+      "Administrador de directivas y perfiles"
      ],
      "correct": 0
     }
@@ -3129,11 +3129,11 @@
    ],
    "statements": [
     {
-     "t": "Device 2 is marked as compliant.",
+     "t": "Device2 se marca como conforme.",
      "a": "yes"
     },
     {
-     "t": "Device 3 is marked as compliant.",
+     "t": "Device3 se marca como conforme.",
      "a": "yes"
     }
    ]
@@ -3163,15 +3163,15 @@
    ],
    "statements": [
     {
-     "t": "User 1 can access Microsoft Share Point On line from Device 1 byusing Microsoft Edge",
+     "t": "User1 puede acceder a Microsoft SharePoint Online desde Device1 usando Microsoft Edge.",
      "a": "yes"
     },
     {
-     "t": "User 1 can access Microsoft Share Point On line from Device 2 byusing Microsoft Edge",
+     "t": "User1 puede acceder a Microsoft SharePoint Online desde Device2 usando Microsoft Edge.",
      "a": "yes"
     },
     {
-     "t": "User 1 can access Microsoft Share Point On line from Device 3 byusing Microsoft Edge.O",
+     "t": "User1 puede acceder a Microsoft SharePoint Online desde Device3 usando Microsoft Edge.",
      "a": "no"
     }
    ]
@@ -3359,17 +3359,17 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Devices",
-    "Identities",
-    "Vulnerability management",
+    "Dispositivos",
+    "Identidades",
+    "Gestión de vulnerabilidades",
     "Configuration management",
-    "Email & collaboration",
+    "Correo y colaboración",
     "Cloud apps",
-    "Reports",
-    "Audit",
-    "Health",
-    "Permissions & roles",
-    "Settings"
+    "Informes",
+    "Auditoría",
+    "Estado",
+    "Permisos y roles",
+    "Configuración"
    ],
    "correct": [
     0,
@@ -3430,9 +3430,9 @@
     {
      "label": "",
      "options": [
-      "An Azure Storage account",
+      "Una cuenta de Azure Storage",
       "Azure Cosmos DB",
-      "Azure SQl Database",
+      "Azure SQL Database",
       "Log Analytics"
      ],
      "correct": 3
@@ -3440,10 +3440,10 @@
     {
      "label": "",
      "options": [
-      "Create a collector initiated subscription",
-      "Install the Azure Monitor Agent",
-      "Enroll in Microsoft Intune",
-      "Register to Azure AD"
+      "Crear una suscripción iniciada por el colector",
+      "Instalar el agente de Azure Monitor",
+      "Inscribir en Microsoft Intune",
+      "Registrar en Azure AD"
      ],
      "correct": 0
     }
@@ -3501,20 +3501,20 @@
     {
      "label": "",
      "options": [
-      "App configuration policy",
-      "App protection policy",
-      "Compliance policy",
-      "Configuration profile"
+      "Política de configuración de aplicaciones",
+      "Política de protección de aplicaciones",
+      "Política de cumplimiento",
+      "Perfil de configuración"
      ],
      "correct": 3
     },
     {
      "label": "",
      "options": [
-      "Imported public key pair (PKCS) certificate",
-      "Public key pair (PKCS) certificate",
+      "Certificado de par de claves públicas (PKCS) importado",
+      "Certificado de par de claves públicas (PKCS)",
       "Simple Certificate Enrollment Protocol (SCEP) certificate",
-      "Trusted certificate"
+      "Certificado de confianza"
      ],
      "correct": 3
     }
@@ -3541,20 +3541,20 @@
     {
      "label": "",
      "options": [
-      "Group 3 only",
-      "Group 4 only",
-      "Group 5 only",
-      "Group 3, Group 4, and Group 5 only"
+      "Solo Group3",
+      "Solo Group4",
+      "Solo Group5",
+      "Solo Group3, Group4 y Group5"
      ],
      "correct": 0
     },
     {
-     "label": "Computer 1 will be a member of",
+     "label": "Computer1 será miembro de",
      "options": [
-      "Group 1 only",
-      "Group 2 only",
-      "Group 1 and Group 2 only",
-      "Group 1, Group 2, Group 3, Group 4, and Group 5"
+      "Solo Group1",
+      "Solo Group2",
+      "Solo Group1 y Group2",
+      "Group1, Group2, Group3, Group4 y Group5"
      ],
      "correct": 0
     }
@@ -3675,9 +3675,9 @@
      "label": "",
      "options": [
       "Delivery optimization",
-      "Device restriction.",
-      "Endpoint protection",
-      "Identity protection"
+      "Restricciones del dispositivo.",
+      "Protección de endpoints",
+      "Protección de identidad"
      ],
      "correct": 1
     },
@@ -3685,9 +3685,9 @@
      "label": "",
      "options": [
       "Delivery optimization",
-      "Device restriction",
-      "Fndnoint nrotertion",
-      "Identity protection"
+      "Restricciones del dispositivo",
+      "Protección de endpoints",
+      "Protección de identidad"
      ],
      "correct": 3
     }
@@ -3712,20 +3712,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Windows 11 devices managed by using Configuration Manager",
+     "label": "Dispositivos Windows 11 administrados con Configuration Manager",
      "options": [
-      "Co-management",
-      "User enrollment",
+      "Cogestión",
+      "Inscripción de usuario",
       "Windows Autopilot"
      ],
      "correct": 0
     },
     {
-     "label": "Personali OS devices",
+     "label": "Dispositivos iOS personales",
      "options": [
       "Apple Configurator",
-      "Automated Device Enrollment (ADE)",
-      "User enrollment"
+      "Inscripción automatizada de dispositivos (ADE)",
+      "Inscripción de usuario"
      ],
      "correct": 2
     }
@@ -3785,15 +3785,15 @@
    ],
    "statements": [
     {
-     "t": "User1 can enroll Device1 in Intune by using automatic enrollment.",
+     "t": "User1 puede inscribir Device1 en Intune mediante la inscripción automática.",
      "a": "yes"
     },
     {
-     "t": "User1 can enroll Device2 in Intune by using automatic enrollment.",
+     "t": "User1 puede inscribir Device2 en Intune mediante la inscripción automática.",
      "a": "no"
     },
     {
-     "t": "User2 can enroll Device1 in Intune by using automatic enrollment.",
+     "t": "User2 puede inscribir Device1 en Intune mediante la inscripción automática.",
      "a": "no"
     }
    ],
@@ -3823,20 +3823,20 @@
     {
      "label": "",
      "options": [
-      "Audit mode",
-      "Block",
-      "Disable",
-      "Warn"
+      "Modo auditoría",
+      "Bloquear",
+      "Deshabilitar",
+      "Advertir"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Audit mode",
-      "Block",
-      "Disable",
-      "Warn"
+      "Modo auditoría",
+      "Bloquear",
+      "Deshabilitar",
+      "Advertir"
      ],
      "correct": 2
     }
@@ -3863,44 +3863,44 @@
     {
      "label": "Paso 1",
      "options": [
-      "Assign the policy.",
-      "Create a compliance policy.",
-      "Set a scope tag to the policy.",
-      "Import an ADMX file.",
-      "Create a configuration profile.",
-      "Configure the Administrative Templates settings.",
-      "Assign the profile."
+      "Asignar la directiva.",
+      "Crear una política de cumplimiento.",
+      "Asignar una etiqueta de ámbito a la directiva.",
+      "Importar un archivo ADMX.",
+      "Crear un perfil de configuración.",
+      "Configurar los ajustes de Plantillas administrativas.",
+      "Asignar el perfil."
      ],
      "correct": 4
     },
     {
      "label": "Paso 2",
      "options": [
-      "Assign the policy.",
-      "Create a compliance policy.",
-      "Set a scope tag to the policy.",
-      "Import an ADMX file.",
-      "Create a configuration profile.",
-      "Configure the Administrative Templates settings.",
-      "Assign the profile."
+      "Asignar la directiva.",
+      "Crear una política de cumplimiento.",
+      "Asignar una etiqueta de ámbito a la directiva.",
+      "Importar un archivo ADMX.",
+      "Crear un perfil de configuración.",
+      "Configurar los ajustes de Plantillas administrativas.",
+      "Asignar el perfil."
      ],
      "correct": 5
     },
     {
      "label": "Paso 3",
      "options": [
-      "Assign the policy.",
-      "Create a compliance policy.",
-      "Set a scope tag to the policy.",
-      "Import an ADMX file.",
-      "Create a configuration profile.",
-      "Configure the Administrative Templates settings.",
-      "Assign the profile."
+      "Asignar la directiva.",
+      "Crear una política de cumplimiento.",
+      "Asignar una etiqueta de ámbito a la directiva.",
+      "Importar un archivo ADMX.",
+      "Crear un perfil de configuración.",
+      "Configurar los ajustes de Plantillas administrativas.",
+      "Asignar el perfil."
      ],
      "correct": 6
     }
    ],
-   "pool": "Actions"
+   "pool": "Acciones"
   },
   "explicacion": "Para migrar una GPO a Intune: crear el perfil de configuración, configurar los ajustes de Plantillas administrativas y por último asignarlo a un grupo."
  },
@@ -4051,27 +4051,27 @@
     {
      "label": "",
      "options": [
-      "Removed",
-      "Retained and the passphrase will be retained",
-      "Retained but the passphrase will be reset"
+      "Se elimina",
+      "Se conserva y la frase de contraseña se mantiene",
+      "Se conserva pero la frase de contraseña se restablece"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Reinstalled at sign-in",
-      "Removed",
-      "Retained"
+      "Se reinstala al iniciar sesión",
+      "Se elimina",
+      "Se conserva"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Removed",
-      "Retained and the credentials will be cached",
-      "Retained but the credentials will be reset"
+      "Se elimina",
+      "Se conserva y las credenciales quedan en caché",
+      "Se conserva pero las credenciales se restablecen"
      ],
      "correct": 0
     }
@@ -4101,18 +4101,18 @@
     {
      "label": "",
      "options": [
-      "Standard Client Task Sequence",
-      "Standard Client Replace Task Sequence",
-      "Standard Client Upgrade Task Sequence"
+      "Secuencia de tareas de cliente estándar",
+      "Secuencia de tareas de reemplazo de cliente estándar",
+      "Secuencia de tareas de actualización de cliente estándar"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Image 1. wim",
-      "Image 2. wim",
-      "Install .wim"
+      "Image1.wim",
+      "Image2.wim",
+      "Instalar .wim"
      ],
      "correct": 2
     }
@@ -4170,20 +4170,20 @@
     {
      "label": "",
      "options": [
-      "FIDQ 2 security kevs",
+      "Llaves de seguridad FIDO2",
       "Microsoft Authenticator",
-      "Temporary Access Pass",
-      "Windows Hello for Business"
+      "Pase de acceso temporal",
+      "Windows Hello para empresas"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "FIDO 2 security kevs",
+      "Llaves de seguridad FIDO2",
       "Microsoft Authenticator",
-      "Temporary Access Pass",
-      "Windows Hello for Business"
+      "Pase de acceso temporal",
+      "Windows Hello para empresas"
      ],
      "correct": 0
     }
@@ -4208,22 +4208,22 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Prevent the users from using Outlook",
+     "label": "Impedir que los usuarios usen Outlook",
      "options": [
-      "Access requirements",
+      "Requisitos de acceso",
       "Conditional launch",
-      "Data protection",
-      "Scope"
+      "Protección de datos",
+      "Ámbito"
      ],
      "correct": 1
     },
     {
-     "label": "Require the users to use an alphanumeric passcode to access Outlook",
+     "label": "Exigir a los usuarios un código alfanumérico para acceder a Outlook",
      "options": [
-      "Access requirements",
+      "Requisitos de acceso",
       "Conditional launch",
-      "Data protection",
-      "Scope"
+      "Protección de datos",
+      "Ámbito"
      ],
      "correct": 0
     }
@@ -4281,19 +4281,19 @@
     {
      "label": "",
      "options": [
-      "Microsoft Purview compliance portal",
-      "Windows Security app",
-      "Microsoft Intune admin center"
+      "Portal de cumplimiento de Microsoft Purview",
+      "Aplicación Seguridad de Windows",
+      "Centro de administración de Microsoft Intune"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "An Azure policy",
-      "An Endpoint Protection configuration profile",
-      "An Intune device compliance policy",
-      "A device restrictions configuration profile"
+      "Una directiva de Azure",
+      "Un perfil de configuración de Protección de endpoints",
+      "Una política de cumplimiento de dispositivos de Intune",
+      "Un perfil de configuración de Restricciones del dispositivo"
      ],
      "correct": 1
     }
@@ -4352,26 +4352,26 @@
    ],
    "blanks": [
     {
-     "label": "and versions can enroll in Microsoft Intune",
+     "label": "Qué plataformas y versiones pueden inscribirse en Microsoft Intune",
      "options": [
-      "Android enrollment",
-      "Apple enrollment",
-      "Corporate device identifiers",
-      "Device categories",
-      "Enrollment restrictions",
-      "Windows enrollment"
+      "Inscripción de Android",
+      "Inscripción de Apple",
+      "Identificadores de dispositivo corporativo",
+      "Categorías de dispositivo",
+      "Restricciones de inscripción",
+      "Inscripción de Windows"
      ],
      "correct": 4
     },
     {
-     "label": "Ensure that devices are added to Azure AD groups",
+     "label": "Asegurar que los dispositivos se añaden a grupos de Azure AD",
      "options": [
-      "Android enrollment",
-      "Apple enrollment",
-      "Corporate device identifiers",
-      "Device categories",
-      "Enrollment restrictions",
-      "Windows enrollment"
+      "Inscripción de Android",
+      "Inscripción de Apple",
+      "Identificadores de dispositivo corporativo",
+      "Categorías de dispositivo",
+      "Restricciones de inscripción",
+      "Inscripción de Windows"
      ],
      "correct": 3
     }
@@ -4399,32 +4399,32 @@
    ],
    "blanks": [
     {
-     "label": "Device 1",
+     "label": "Device1",
      "options": [
-      "File Vault",
+      "FileVault",
       "Cryptsetup",
-      "Encrvofina File Svstem (FFS)",
-      "Bit Locker Drive Encryption (Bit Locker)"
+      "Sistema de cifrado de archivos (EFS)",
+      "Cifrado de unidad BitLocker (BitLocker)"
      ],
      "correct": 3
     },
     {
-     "label": "Device 2",
+     "label": "Device2",
      "options": [
-      "File Vault",
+      "FileVault",
       "Cryptsetup",
-      "Encrypting File System (EFS)",
-      "Bit Locker Drive Encryption (Bit Locker)"
+      "Sistema de cifrado de archivos (EFS)",
+      "Cifrado de unidad BitLocker (BitLocker)"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Help Desk Operator",
-      "Application Manager",
-      "Intune Role Administrator",
-      "Policy and Profile Manager"
+      "Operador de la mesa de ayuda",
+      "Administrador de aplicaciones",
+      "Administrador de roles de Intune",
+      "Administrador de directivas y perfiles"
      ],
      "correct": 3
     }
@@ -4491,41 +4491,41 @@
     {
      "label": "Paso 1",
      "options": [
-      "Create a Microsoft SharePoint Online site.",
-      "Purchase an Azure subscription.",
-      "Add diagnostic settings.",
-      "Install Microsoft Power BI Desktop.",
-      "Create a Log Analytics workspace.",
-      "Add a certificate connector to Microsoft Intune."
+      "Crear un sitio de Microsoft SharePoint Online.",
+      "Comprar una suscripción de Azure.",
+      "Añadir configuración de diagnóstico.",
+      "Instalar Microsoft Power BI Desktop.",
+      "Crear un área de trabajo de Log Analytics.",
+      "Añadir un conector de certificados a Microsoft Intune."
      ],
      "correct": 1
     },
     {
      "label": "Paso 2",
      "options": [
-      "Create a Microsoft SharePoint Online site.",
-      "Purchase an Azure subscription.",
-      "Add diagnostic settings.",
-      "Install Microsoft Power BI Desktop.",
-      "Create a Log Analytics workspace.",
-      "Add a certificate connector to Microsoft Intune."
+      "Crear un sitio de Microsoft SharePoint Online.",
+      "Comprar una suscripción de Azure.",
+      "Añadir configuración de diagnóstico.",
+      "Instalar Microsoft Power BI Desktop.",
+      "Crear un área de trabajo de Log Analytics.",
+      "Añadir un conector de certificados a Microsoft Intune."
      ],
      "correct": 4
     },
     {
      "label": "Paso 3",
      "options": [
-      "Create a Microsoft SharePoint Online site.",
-      "Purchase an Azure subscription.",
-      "Add diagnostic settings.",
-      "Install Microsoft Power BI Desktop.",
-      "Create a Log Analytics workspace.",
-      "Add a certificate connector to Microsoft Intune."
+      "Crear un sitio de Microsoft SharePoint Online.",
+      "Comprar una suscripción de Azure.",
+      "Añadir configuración de diagnóstico.",
+      "Instalar Microsoft Power BI Desktop.",
+      "Crear un área de trabajo de Log Analytics.",
+      "Añadir un conector de certificados a Microsoft Intune."
      ],
      "correct": 2
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Para exportar datos sin procesar de Intune hay que tener suscripción de Azure, crear el área de trabajo de Log Analytics y luego añadir la configuración de diagnóstico."
@@ -4550,24 +4550,24 @@
      "label": "macOS",
      "options": [
       "Ansible",
-      "Group Policy",
+      "Directiva de grupo",
       "Microsoft Intune",
-      "Virtual Desktop Infrastructure (VDI) scripts"
+      "Scripts de infraestructura de escritorio virtual (VDI)"
      ],
      "correct": 2
     },
     {
-     "label": "Linux Server",
+     "label": "Servidor Linux",
      "options": [
       "Ansible",
-      "Group Policy",
+      "Directiva de grupo",
       "Microsoft Intune",
-      "Virtual Desktop Infrastructure (VDI) scripts"
+      "Scripts de infraestructura de escritorio virtual (VDI)"
      ],
      "correct": 0
     }
    ],
-   "pool": "Tools",
+   "pool": "Herramientas",
    "manual": true
   },
   "explicacion": "Intune administra macOS de forma nativa, pero para servidores Linux se recurre a herramientas de configuración externas como Ansible."
@@ -4656,20 +4656,20 @@
     {
      "label": "",
      "options": [
-      "Can get updates from Device 3 only.]",
-      "Cannot get updates from any device.",
-      "Can get updates from Device 1 and Device 3 only.",
-      "Can get updates from Device 1, Device 3, and Device 4."
+      "Solo puede obtener actualizaciones de Device3.",
+      "No puede obtener actualizaciones de ningún dispositivo.",
+      "Solo puede obtener actualizaciones de Device1 y Device3.",
+      "Puede obtener actualizaciones de Device1, Device3 y Device4."
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Can get updates from Device 3 only.",
-      "Cannot get updates from any device.",
-      "Can get updates from Device 1 and Device 3 only.",
-      "Can get updates from Device 1, Device 3, and Device 4."
+      "Solo puede obtener actualizaciones de Device3.",
+      "No puede obtener actualizaciones de ningún dispositivo.",
+      "Solo puede obtener actualizaciones de Device1 y Device3.",
+      "Puede obtener actualizaciones de Device1, Device3 y Device4."
      ],
      "correct": 1
     }
@@ -4727,10 +4727,10 @@
     {
      "label": "",
      "options": [
-      "Workloads",
+      "Cargas de trabajo",
       "Log Analytics",
-      "Endpoint analytics",
-      "Security baselines"
+      "Análisis de puntos de conexión",
+      "Líneas base de seguridad"
      ],
      "correct": 2
     }
@@ -4925,32 +4925,32 @@
    ],
    "blanks": [
     {
-     "label": "Device 1",
+     "label": "Device1",
      "options": [
-      "App configuration policy",
-      "Device compliance policy",
-      "Device configuration profile",
-      "Endpoint security policy"
+      "Política de configuración de aplicaciones",
+      "Política de cumplimiento del dispositivo",
+      "Perfil de configuración del dispositivo",
+      "Directiva de seguridad de endpoints"
      ],
      "correct": 2
     },
     {
-     "label": "Device 2",
+     "label": "Device2",
      "options": [
-      "App configuration policy",
-      "Device compliance policy",
-      "Device configuration profile",
-      "Endpoint security policy"
+      "Política de configuración de aplicaciones",
+      "Política de cumplimiento del dispositivo",
+      "Perfil de configuración del dispositivo",
+      "Directiva de seguridad de endpoints"
      ],
      "correct": 0
     },
     {
-     "label": "Device 3",
+     "label": "Device3",
      "options": [
-      "App configuration policy",
-      "Device compliance policy",
-      "Device configuration profile",
-      "Endpoint security policy"
+      "Política de configuración de aplicaciones",
+      "Política de cumplimiento del dispositivo",
+      "Perfil de configuración del dispositivo",
+      "Directiva de seguridad de endpoints"
      ],
      "correct": 0
     }
@@ -4980,15 +4980,15 @@
    ],
    "statements": [
     {
-     "t": "When User 1 saves a new spreadsheet, the .ods format is used.",
+     "t": "Cuando User1 guarda una hoja de cálculo nueva, se usa el formato .ods.",
      "a": "no"
     },
     {
-     "t": "When User 2 saves a new spreadsheet, the .xlsb format is used.",
+     "t": "Cuando User2 guarda una hoja de cálculo nueva, se usa el formato .xlsb.",
      "a": "yes"
     },
     {
-     "t": "When User 3 saves a new spreadsheet, the .xlsx format is used.",
+     "t": "Cuando User3 guarda una hoja de cálculo nueva, se usa el formato .xlsx.",
      "a": "no"
     }
    ]
@@ -5014,10 +5014,10 @@
     {
      "label": "",
      "options": [
-      "Deployment Image Servicing and Management (Di SM)",
+      "Deployment Image Servicing and Management (DISM)",
       "Microsoft Application Virtualization (App-V) Sequencer",
-      "Win 32 Content Prep Tool]",
-      "Windows Package Manager"
+      "Win32 Content Prep Tool",
+      "Administrador de paquetes de Windows"
      ],
      "correct": 2
     },
@@ -5085,21 +5085,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Management tool",
+     "label": "Herramienta de administración",
      "options": [
-      "Microsoft Entra admin center",
-      "Microsoft Intune admin center",
-      "Volume Activation Management Tool console",
-      "Windows Deployment Services console"
+      "Centro de administración de Microsoft Entra",
+      "Centro de administración de Microsoft Intune",
+      "Consola de la Herramienta de administración de activación por volumen",
+      "Consola de Windows Deployment Services"
      ],
      "correct": 1
     },
     {
-     "label": "Required information from each computer",
+     "label": "Información necesaria de cada equipo",
      "options": [
-      "Device serial number and hardware hash",
-      "MAC address and computer name",
-      "Volume License Key and computer name"
+      "Número de serie del dispositivo y hash de hardware",
+      "Dirección MAC y nombre del equipo",
+      "Clave de licencia por volumen y nombre del equipo"
      ],
      "correct": 0
     }
@@ -5202,38 +5202,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "Copy the feature pack to D:\\MDTShare\\Tools\\x86.",
-      "Copy the feature pack to D:\\MDTShare\\Packages.",
-      "Modify the Windows PE properties of the deployment share.",
-      "Modify the General properties of the deployment share.",
-      "Update the deployment share."
+      "Copiar el paquete de características a D:\\MDTShare\\Tools\\x86.",
+      "Copiar el paquete de características a D:\\MDTShare\\Packages.",
+      "Modificar las propiedades de Windows PE del recurso compartido.",
+      "Modificar las propiedades Generales del recurso compartido.",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 0
     },
     {
      "label": "Paso 2",
      "options": [
-      "Copy the feature pack to D:\\MDTShare\\Tools\\x86.",
-      "Copy the feature pack to D:\\MDTShare\\Packages.",
-      "Modify the Windows PE properties of the deployment share.",
-      "Modify the General properties of the deployment share.",
-      "Update the deployment share."
+      "Copiar el paquete de características a D:\\MDTShare\\Tools\\x86.",
+      "Copiar el paquete de características a D:\\MDTShare\\Packages.",
+      "Modificar las propiedades de Windows PE del recurso compartido.",
+      "Modificar las propiedades Generales del recurso compartido.",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 2
     },
     {
      "label": "Paso 3",
      "options": [
-      "Copy the feature pack to D:\\MDTShare\\Tools\\x86.",
-      "Copy the feature pack to D:\\MDTShare\\Packages.",
-      "Modify the Windows PE properties of the deployment share.",
-      "Modify the General properties of the deployment share.",
-      "Update the deployment share."
+      "Copiar el paquete de características a D:\\MDTShare\\Tools\\x86.",
+      "Copiar el paquete de características a D:\\MDTShare\\Packages.",
+      "Modificar las propiedades de Windows PE del recurso compartido.",
+      "Modificar las propiedades Generales del recurso compartido.",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 4
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Para añadir un paquete de características a WinPE: copiarlo a la carpeta Tools, referenciarlo en las propiedades de Windows PE y actualizar el recurso compartido para regenerar la imagen."
@@ -5286,27 +5286,27 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Enforces compliance",
+     "label": "Exige el cumplimiento",
      "options": [
-      "A device restriction policy",
-      "A security baseline",
-      "An attack surface reduction (ASR) rule",
-      "An Intune connection"
+      "Una política de restricción de dispositivos",
+      "Una línea base de seguridad",
+      "Una regla de reducción de superficie de ataque (ASR)",
+      "Una conexión de Intune"
      ],
      "correct": 3
     },
     {
-     "label": "Prevents suspicious scripts",
+     "label": "Impide los scripts sospechosos",
      "options": [
-      "A device restriction policy",
-      "A security baseline",
-      "An attack surface reduction (ASR) rule",
-      "An Intune connection"
+      "Una política de restricción de dispositivos",
+      "Una línea base de seguridad",
+      "Una regla de reducción de superficie de ataque (ASR)",
+      "Una conexión de Intune"
      ],
      "correct": 2
     }
    ],
-   "pool": "Features",
+   "pool": "Características",
    "manual": true
   },
   "explicacion": "La conexión con Intune es la que permite exigir cumplimiento al dispositivo, mientras que las reglas ASR son las que bloquean scripts sospechosos."
@@ -5331,21 +5331,21 @@
    ],
    "blanks": [
     {
-     "label": "Phase that you must modify in the deployment task sequence",
+     "label": "Fase que debes modificar en la secuencia de tareas",
      "options": [
-      "Install",
-      "Preinstall",
-      "Validation"
+      "Instalar",
+      "Preinstalación",
+      "Validación"
      ],
      "correct": 1
     },
     {
-     "label": "Task that you must use to specify which folder contains the drivers",
+     "label": "Tarea que debes usar para indicar qué carpeta contiene los controladores",
      "options": [
       "Gather",
       "Inject Drivers",
-      "Set Task Sequence Variable",
-      "Validate"
+      "Establecer variable de secuencia de tareas",
+      "Validar"
      ],
      "correct": 1
     }
@@ -5372,20 +5372,20 @@
     {
      "label": "",
      "options": [
-      "Bootstrap .ini",
-      "Custom Settings .ini",
-      "Seungs .ini",
-      "System .ini"
+      "Bootstrap.ini",
+      "CustomSettings.ini",
+      "CustomSettings.ini",
+      "CustomSettings.ini"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Bootstran ini",
-      "Custom Settings .ini",
-      "Settings .ini",
-      "System .ini"
+      "Bootstrap.ini",
+      "CustomSettings.ini",
+      "CustomSettings.ini",
+      "CustomSettings.ini"
      ],
      "correct": 1
     }
@@ -5457,15 +5457,15 @@
    ],
    "statements": [
     {
-     "t": "Device 1 can be upgraded to Windows 11 and activated.",
+     "t": "Device1 se puede actualizar a Windows 11 y activar.",
      "a": "no"
     },
     {
-     "t": "Device 2 requires additional hardware beforeit can be upgraded to Windows 11.",
+     "t": "Device2 necesita hardware adicional antes de poder actualizarse a Windows 11.",
      "a": "no"
     },
     {
-     "t": "User 3 requires an additional license to activate Windows 11 on Device 3.",
+     "t": "User3 necesita una licencia adicional para activar Windows 11 en Device3.",
      "a": "yes"
     }
    ]
@@ -5549,11 +5549,11 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Custom Compliance",
-    "Device Health",
-    "Device Properties",
-    "Configuration Manager Compliance",
-    "System Security",
+    "Cumplimiento personalizado",
+    "Estado del dispositivo",
+    "Propiedades del dispositivo",
+    "Cumplimiento de Configuration Manager",
+    "Seguridad del sistema",
     "Microsoft Defender for Endpoint"
    ],
    "correct": [
@@ -5719,18 +5719,18 @@
     {
      "label": "Device1 (Windows 10)",
      "options": [
-      "Every 15 minutes for one hour, and then every eight hours",
-      "Every five minutes for 15 minutes, then every 15 minutes for two hours, and then every eight hours",
-      "Every three minutes for 15 minutes, then every 15 minutes for two hours, and then every eight hours"
+      "Cada 15 minutos durante una hora y después cada ocho horas",
+      "Cada cinco minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas",
+      "Cada tres minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas"
      ],
      "correct": 2
     },
     {
      "label": "Device2 (iOS)",
      "options": [
-      "Every 15 minutes for one hour, and then every eight hours",
-      "Every five minutes for 15 minutes, then every 15 minutes for two hours, and then every eight hours",
-      "Every three minutes for 15 minutes, then every 15 minutes for two hours, and then every eight hours"
+      "Cada 15 minutos durante una hora y después cada ocho horas",
+      "Cada cinco minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas",
+      "Cada tres minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas"
      ],
      "correct": 0
     }
@@ -5760,15 +5760,15 @@
    ],
    "statements": [
     {
-     "t": "Device1 is marked as compliant on August 4.",
+     "t": "Device1 se marca como conforme el 4 de agosto.",
      "a": "no"
     },
     {
-     "t": "Device2 is marked as compliant on August 2.",
+     "t": "Device2 se marca como conforme el 2 de agosto.",
      "a": "yes"
     },
     {
-     "t": "Device2 is retired on August 6.",
+     "t": "Device2 se retira el 6 de agosto.",
      "a": "no"
     }
    ],
@@ -5792,18 +5792,18 @@
    "kind": "multi",
    "options": [
     "Microsoft Edge Browser",
-    "Network proxy",
-    "Password",
-    "Per-app privacy exceptions",
-    "Personalization",
-    "Printer",
-    "Privacy",
-    "Projection",
-    "Reporting and Telemetry",
-    "Search",
-    "Start",
+    "Proxy de red",
+    "Contraseña",
+    "Excepciones de privacidad por aplicación",
+    "Personalización",
+    "Impresora",
+    "Privacidad",
+    "Proyección",
+    "Informes y telemetría",
+    "Buscar",
+    "Inicio",
     "Microsoft Defender SmartScreen",
-    "Windows Spootlight",
+    "Windows Spotlight",
     "Microsoft Defender Antivirus"
    ],
    "correct": [
@@ -5832,24 +5832,24 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Devicesyou can remove from Intunebyusing the Wipe action",
+     "label": "Dispositivos que puedes quitar de Intune con la acción Borrar (Wipe)",
      "options": [
-      "Device 1 only",
-      "Device 1 and Device 2 only",
-      "Device 1, Device 2, and Device 3 only",
-      "Device 1 Device 2 and Device 4 only",
-      "Device 1, Device 2, Device 3, and Device 4"
+      "Solo Device1",
+      "Solo Device1 y Device2",
+      "Solo Device1, Device2 y Device3",
+      "Solo Device1 Device2 y Device4",
+      "Device1, Device2, Device3 y Device4"
      ],
      "correct": 4
     },
     {
-     "label": "Theenrollmentstateandtheassociateduser",
+     "label": "El estado de inscripción y el usuario asociado",
      "options": [
-      "Device 1 only",
-      "Device 1 and Device 2 only",
-      "Device 1, Device 2, and Device 3 only",
-      "Device 1, Device 2, and Device 4 only",
-      "Device 1, Device 2. Device 3, and Device 4"
+      "Solo Device1",
+      "Solo Device1 y Device2",
+      "Solo Device1, Device2 y Device3",
+      "Solo Device1, Device2 y Device4",
+      "Device1, Device2. Device3 y Device4"
      ],
      "correct": 0
     }
@@ -5879,15 +5879,15 @@
    ],
    "statements": [
     {
-     "t": "If you reset Device1, the device will be deployed by using Autopilot.",
+     "t": "Si restableces Device1, el dispositivo se implementará con Autopilot.",
      "a": "no"
     },
     {
-     "t": "If you reset Device2, the device will be deployed by using Autopilot.",
+     "t": "Si restableces Device2, el dispositivo se implementará con Autopilot.",
      "a": "no"
     },
     {
-     "t": "If you restart Device3, the device will be deployed by using Autopilot.",
+     "t": "Si reinicias Device3, el dispositivo se implementará con Autopilot.",
      "a": "yes"
     }
    ],
@@ -5916,15 +5916,15 @@
    ],
    "statements": [
     {
-     "t": "TB 1 will download the image from MDT 3.",
+     "t": "TB1 descargará la imagen desde MDT3.",
      "a": "no"
     },
     {
-     "t": "DT 1 will have a Keyboard Locale of en-gb",
+     "t": "DT1 tendrá la configuración de teclado en-gb.",
      "a": "yes"
     },
     {
-     "t": "LT 1 will download the image from MDT 1",
+     "t": "LT1 descargará la imagen desde MDT1.",
      "a": "yes"
     }
    ]
@@ -6025,15 +6025,15 @@
    ],
    "statements": [
     {
-     "t": "App 1 shows in the Company Portal.",
+     "t": "App1 aparece en el Portal de empresa.",
      "a": "yes"
     },
     {
-     "t": "Word is installed on Device 1.",
+     "t": "Word queda instalado en Device1.",
      "a": "no"
     },
     {
-     "t": "Excel is installed on Device 1.",
+     "t": "Excel queda instalado en Device1.",
      "a": "yes"
     }
    ]
@@ -6060,17 +6060,17 @@
      "label": "",
      "options": [
       "Compliance policies",
-      "Device diagnostics",
-      "Endpoint analytics"
+      "Diagnósticos del dispositivo",
+      "Análisis de puntos de conexión"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Microsoft 365 Apps admin center",
-      "Microsoft Entra admin center",
-      "Microsoft Intune admin center"
+      "Centro de administración de Aplicaciones Microsoft 365",
+      "Centro de administración de Microsoft Entra",
+      "Centro de administración de Microsoft Intune"
      ],
      "correct": 2
     }
@@ -6132,38 +6132,38 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Join type",
+     "label": "Tipo de unión",
      "options": [
-      "Azure network connection",
+      "Conexión de red de Azure",
       "Enterprise",
       "Frontline",
-      "Microsoft Entra Hybrid Join",
-      "Microsoft Entra Join",
-      "Microsoft hosted network"
+      "Unión híbrida a Microsoft Entra",
+      "Unión a Microsoft Entra",
+      "Red hospedada por Microsoft"
      ],
      "correct": 3
     },
     {
-     "label": "Network",
+     "label": "Red",
      "options": [
-      "Azure network connection",
+      "Conexión de red de Azure",
       "Enterprise",
       "Frontline",
-      "Microsoft Entra Hybrid Join",
-      "Microsoft Entra Join",
-      "Microsoft hosted network"
+      "Unión híbrida a Microsoft Entra",
+      "Unión a Microsoft Entra",
+      "Red hospedada por Microsoft"
      ],
      "correct": 0
     },
     {
-     "label": "License type",
+     "label": "Tipo de licencia",
      "options": [
-      "Azure network connection",
+      "Conexión de red de Azure",
       "Enterprise",
       "Frontline",
-      "Microsoft Entra Hybrid Join",
-      "Microsoft Entra Join",
-      "Microsoft hosted network"
+      "Unión híbrida a Microsoft Entra",
+      "Unión a Microsoft Entra",
+      "Red hospedada por Microsoft"
      ],
      "correct": 1
     }
@@ -6191,20 +6191,20 @@
     {
      "label": "",
      "options": [
-      "Computer 1 only",
-      "Computer 1 and Computer 2 only",
-      "Computer 1 and Computer 3 only",
-      "Computer 1, Computer 2, Computer 3, and Computer 4"
+      "Solo Computer1",
+      "Solo Computer1 y Computer2",
+      "Solo Computer1 y Computer3",
+      "Computer1, Computer2, Computer3 y Computer4"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Computer 1 only",
-      "Computer 1 and Computer 2 only",
-      "Computer 1 and Computer 3 only",
-      "IComputer 1, Computer 2, and Computer 4 only"
+      "Solo Computer1",
+      "Solo Computer1 y Computer2",
+      "Solo Computer1 y Computer3",
+      "Solo Computer1, Computer2 y Computer4"
      ],
      "correct": 3
     }
@@ -6357,19 +6357,19 @@
     {
      "label": "",
      "options": [
-      "An Azure event hub",
-      "An Azure Log Analytics workspace",
-      "An Azure SQL database",
-      "An Azure Storage account"
+      "Un centro de eventos de Azure",
+      "Un área de trabajo de Azure Log Analytics",
+      "Una base de datos de Azure SQL",
+      "Una cuenta de Azure Storage"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Configure the Event Collector service",
-      "Create an event subscription",
-      "Install the Azure Monitor Agent"
+      "Configurar el servicio Colector de eventos",
+      "Crear una suscripción de eventos",
+      "Instalar el agente de Azure Monitor"
      ],
      "correct": 2
     }
@@ -6461,18 +6461,18 @@
     {
      "label": "",
      "options": [
-      "Enroll in Microsoft Intune.",
-      "Export the hardware hash andupload the hash to Microsoft Intune.",
-      "Install the Intune Connector for Active Directory."
+      "Inscribir en Microsoft Intune.",
+      "Exportar el hash de hardware y subirlo a Microsoft Intune.",
+      "Instalar el conector de Intune para Active Directory."
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Admin 1",
+      "Admin1",
       "o U 1",
-      "Server 1"
+      "Server1"
      ],
      "correct": 1
     }
@@ -6601,29 +6601,29 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Step 1",
+     "label": "Paso 1",
      "options": [
-      "Create a compliance policy.",
-      "Create a Conditional Access policy.",
-      "Create an attack surface reduction (ASR) policy.",
-      "From Compliance policies, create a notification message template.",
-      "From Tenant admin, create a custom notification."
+      "Crear una política de cumplimiento.",
+      "Crear una política de acceso condicional.",
+      "Crear una política de reducción de superficie de ataque (ASR).",
+      "Desde Políticas de cumplimiento, crear una plantilla de mensaje de notificación.",
+      "Desde Administración de inquilinos, crear una notificación personalizada."
      ],
      "correct": 0
     },
     {
-     "label": "Step 2",
+     "label": "Paso 2",
      "options": [
-      "Create a compliance policy.",
-      "Create a Conditional Access policy.",
-      "Create an attack surface reduction (ASR) policy.",
-      "From Compliance policies, create a notification message template.",
-      "From Tenant admin, create a custom notification."
+      "Crear una política de cumplimiento.",
+      "Crear una política de acceso condicional.",
+      "Crear una política de reducción de superficie de ataque (ASR).",
+      "Desde Políticas de cumplimiento, crear una plantilla de mensaje de notificación.",
+      "Desde Administración de inquilinos, crear una notificación personalizada."
      ],
      "correct": 3
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Primero se crea la política de cumplimiento, luego la plantilla de mensaje de notificación desde Políticas de cumplimiento y por último se asigna al grupo."
@@ -6644,24 +6644,24 @@
    "kind": "select",
    "blanks": [
     {
-     "label": "Windows Hello for Business",
+     "label": "Windows Hello para empresas",
      "options": [
-      "Device restrictions",
-      "Device restrictions (Windows 10 Team)",
-      "Endpoint protection",
-      "Identity protection",
-      "Microsoft Defender for Endpoint (Desktop devices running Windows 10 or later)"
+      "Restricciones del dispositivo",
+      "Restricciones del dispositivo (Windows 10 Team)",
+      "Protección de endpoints",
+      "Protección de identidad",
+      "Microsoft Defender for Endpoint (equipos con Windows 10 o posterior)"
      ],
      "correct": 3
     },
     {
      "label": "Microsoft Defender SmartScreen",
      "options": [
-      "Windows health monitoring",
-      "Device restrictions (Windows 10 Team)",
-      "Endpoint protection",
-      "Identity protection",
-      "Microsoft Defender for Endpoint (Desktop devices running Windows 10 or later)"
+      "Supervisión del estado de Windows",
+      "Restricciones del dispositivo (Windows 10 Team)",
+      "Protección de endpoints",
+      "Protección de identidad",
+      "Microsoft Defender for Endpoint (equipos con Windows 10 o posterior)"
      ],
      "correct": 2
     }
@@ -6692,15 +6692,15 @@
    ],
    "statements": [
     {
-     "t": "Device 1 will be upgraded to Windows 11, version 22H2.",
+     "t": "Device1 se actualizará a Windows 11, versión 22H2.",
      "a": "no"
     },
     {
-     "t": "Device 2 will be upgraded to Windows 11, version 22H2.",
+     "t": "Device2 se actualizará a Windows 11, versión 22H2.",
      "a": "yes"
     },
     {
-     "t": "Device 3 will be upgraded to Windows 11, version 22H2.",
+     "t": "Device3 se actualizará a Windows 11, versión 22H2.",
      "a": "no"
     }
    ]
@@ -6723,13 +6723,13 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Android Enterprise (work profile): Platform Allow/Block",
-    "Android device administrator: Platform Allow/Block",
-    "Android device administrator: versions min/max",
-    "iOS/iPadOS: Platform Allow/Block",
-    "iOS/iPadOS: versions min/max",
-    "macOS: Platform Allow/Block",
-    "Windows (MDM): Platform Allow/Block"
+    "Android Enterprise (perfil de trabajo): Plataforma Permitir/Bloquear",
+    "Administrador de dispositivos Android: Plataforma Permitir/Bloquear",
+    "Administrador de dispositivos Android: versiones mín/máx",
+    "iOS/iPadOS: Plataforma Permitir/Bloquear",
+    "iOS/iPadOS: versiones mín/máx",
+    "macOS: Plataforma Permitir/Bloquear",
+    "Windows (MDM): Plataforma Permitir/Bloquear"
    ],
    "correct": [
     1,
@@ -6953,20 +6953,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Microsoft Entraobject",
+     "label": "Objeto de Microsoft Entra",
      "options": [
-      "A service principal",
-      "An app registration",
-      "An enterprise application"
+      "Una entidad de servicio",
+      "Un registro de aplicación",
+      "Una aplicación empresarial"
      ],
      "correct": 0
     },
     {
-     "label": "Policy",
+     "label": "Directiva",
      "options": [
       "Compliance",
-      "Conditional Access",
-      "Endpoint Privilege Management"
+      "Acceso condicional",
+      "Gestión de privilegios de endpoints"
      ],
      "correct": 1
     }
@@ -7119,9 +7119,9 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "To block data execution prevention",
+     "label": "Para bloquear la prevención de ejecución de datos (DEP)",
      "options": [
-      "LFile Explorer",
+      "Explorador de archivos",
       "Microsoft Defender",
       "Microsoft Edge"
      ],
@@ -7131,8 +7131,8 @@
      "label": "",
      "options": [
       "Device Guard",
-      "IMicrosoit Derehder",
-      "System"
+      "Microsoft Defender",
+      "Sistema"
      ],
      "correct": 0
     }
@@ -7250,22 +7250,22 @@
    "kind": "select",
    "blanks": [
     {
-     "label": "Users [answer choice]",
+     "label": "Los usuarios [elige]",
      "options": [
-      "can access any URL",
-      "cannot view the address bar in Microsoft Edge",
-      "can only access URLs that include contoso.com",
-      "can only access URLs that start with https://contoso.com"
+      "pueden acceder a cualquier URL",
+      "no pueden ver la barra de direcciones en Microsoft Edge",
+      "solo pueden acceder a URL que incluyan contoso.com",
+      "solo pueden acceder a URL que empiecen por https://contoso.com"
      ],
      "correct": 0
     },
     {
-     "label": "Windows 10 and later devices can have [answer choice]",
+     "label": "Los dispositivos con Windows 10 o posterior pueden tener [elige]",
      "options": [
-      "a single Microsoft Edge instance that has a single tab",
-      "a single Microsoft Edge instance that has multiple tabs",
-      "multiple Microsoft Edge instances that have multiple tabs",
-      "multiple Microsoft Edge instances that each has a single tab"
+      "una sola instancia de Microsoft Edge con una sola pestaña",
+      "una sola instancia de Microsoft Edge con varias pestañas",
+      "varias instancias de Microsoft Edge con varias pestañas",
+      "varias instancias de Microsoft Edge, cada una con una sola pestaña"
      ],
      "correct": 1
     }
@@ -7361,15 +7361,15 @@
    ],
    "statements": [
     {
-     "t": "Device1 is registered for Autopilot.",
+     "t": "Device1 está registrado en Autopilot.",
      "a": "no"
     },
     {
-     "t": "Device2 is registered for Autopilot.",
+     "t": "Device2 está registrado en Autopilot.",
      "a": "yes"
     },
     {
-     "t": "Device3 is registered for Autopilot.",
+     "t": "Device3 está registrado en Autopilot.",
      "a": "no"
     }
    ],
@@ -7397,13 +7397,13 @@
    ],
    "blanks": [
     {
-     "label": "Devicesthatsupporttheremotelockaction",
+     "label": "Dispositivos que admiten la acción de bloqueo remoto",
      "options": [
-      "Device 1 only",
-      "Device 2 and Device 3 only",
-      "Device 4 and Device 5 only",
-      "Device 2, Device 3, Device 4, and Device 5",
-      "Device 1, Device 2, Device 3, Device 4, and Devic 5"
+      "Solo Device1",
+      "Solo Device2 y Device3",
+      "Solo Device4 y Device5",
+      "Device2, Device3, Device4 y Device5",
+      "Device1, Device2, Device3, Device4 y Devic 5"
      ],
      "correct": 3
     }
@@ -7432,15 +7432,15 @@
    ],
    "statements": [
     {
-     "t": "User 1 canuse Microsoft Entra toread the local administrator password of Device 1.",
+     "t": "User1 puede usar Microsoft Entra para leer la contraseña de administrador local de Device1.",
      "a": "no"
     },
     {
-     "t": "User 2 canuse Microsoft Entratoread the local administrator password of Device 2.",
+     "t": "User2 puede usar Microsoft Entra para leer la contraseña de administrador local de Device2.",
      "a": "no"
     },
     {
-     "t": "User 3 canuse Microsoft Entratoread the local administrator password of Device 3.",
+     "t": "User3 puede usar Microsoft Entra para leer la contraseña de administrador local de Device3.",
      "a": "yes"
     }
    ]
@@ -7464,22 +7464,22 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Use",
+     "label": "Usar",
      "options": [
-      "Intune Company Portal",
-      "Microsoft Denlovment Toolkit(MDT)",
-      "Windows Configuration Designer",
-      "Windows Setup"
+      "Portal de empresa de Intune",
+      "Microsoft Deployment Toolkit (MDT)",
+      "Diseñador de configuración de Windows",
+      "Programa de instalación de Windows"
      ],
      "correct": 1
     },
     {
-     "label": "Maximumamountoftime",
+     "label": "Tiempo máximo",
      "options": [
-      "30 days",
-      "90. days",
-      "180 days",
-      "365 days"
+      "30 días",
+      "90 días",
+      "180 días",
+      "365 días"
      ],
      "correct": 1
     }
@@ -7534,22 +7534,22 @@
    "kind": "select",
    "blanks": [
     {
-     "label": "Settings",
+     "label": "Configuración",
      "options": [
-      "Connectors and tokens",
-      "Device diagnostics",
-      "Diagnostic settings",
-      "Intune add-ons"
+      "Conectores y tokens",
+      "Diagnósticos del dispositivo",
+      "Configuración de diagnóstico",
+      "Complementos de Intune"
      ],
      "correct": 2
     },
     {
-     "label": "Resource",
+     "label": "Recurso",
      "options": [
-      "A Log Analytics workspace",
-      "An Azure logic app",
-      "A storage account",
-      "A virtual machine"
+      "Un área de trabajo de Log Analytics",
+      "Una aplicación lógica de Azure",
+      "Una cuenta de almacenamiento",
+      "Una máquina virtual"
      ],
      "correct": 0
     }
@@ -7576,20 +7576,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Requirejailbrokendevicestobemarkedasnoncompliant",
+     "label": "Marcar como no conformes los dispositivos con jailbreak",
      "options": [
-      "Device Health",
-      "Device Properties",
-      "System Security"
+      "Estado del dispositivo",
+      "Propiedades del dispositivo",
+      "Seguridad del sistema"
      ],
      "correct": 0
     },
     {
-     "label": "Requireapasswordtounlockmobiledevices",
+     "label": "Exigir contraseña para desbloquear dispositivos móviles",
      "options": [
-      "Device Health",
-      "Device Properties",
-      "System Security"
+      "Estado del dispositivo",
+      "Propiedades del dispositivo",
+      "Seguridad del sistema"
      ],
      "correct": 2
     }
@@ -7651,21 +7651,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Delivery Optimization setting",
+     "label": "Ajuste de Optimización de entrega",
      "options": [
-      "Bandwidth optimization type",
-      "Download mode",
-      "VPN peer caching"
+      "Tipo de optimización de ancho de banda",
+      "Modo de descarga",
+      "Caché entre pares por VPN"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "A configuration profile",
-      "App configuration policies",
-      "Windows 10 and later quality updates",
-      "Windows 10 and later update rings"
+      "Un perfil de configuración",
+      "Políticas de configuración de aplicaciones",
+      "Actualizaciones de calidad para Windows 10 y posteriores",
+      "Anillos de actualización para Windows 10 y posteriores"
      ],
      "correct": 0
     }
@@ -7690,11 +7690,11 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Profile type",
+     "label": "Tipo de perfil",
      "options": [
-      "Feature updates for Windows 10 and later",
-      "Quality updates for Windows 10 and later",
-      "Update rings for Windows 10 and later"
+      "Actualizaciones de características para Windows 10 y posteriores",
+      "Actualizaciones de calidad para Windows 10 y posteriores",
+      "Anillos de actualización para Windows 10 y posteriores"
      ],
      "correct": 2
     }
@@ -7723,15 +7723,15 @@
    ],
    "statements": [
     {
-     "t": "The local administrator password of Device 1 will be reset every 30 days.",
+     "t": "La contraseña de administrador local de Device1 se restablecerá cada 30 días.",
      "a": "yes"
     },
     {
-     "t": "The local administrator password of Device 2 will berecoverablefrom Microsoft Entra ID.",
+     "t": "La contraseña de administrador local de Device2 se podrá recuperar desde Microsoft Entra ID.",
      "a": "yes"
     },
     {
-     "t": "The local administrator password of Device 3 will be reset every 30 days.",
+     "t": "La contraseña de administrador local de Device3 se restablecerá cada 30 días.",
      "a": "no"
     }
    ]
@@ -7783,20 +7783,20 @@
     {
      "label": "App1 (Microsoft 365 Apps, Windows)",
      "options": [
-      "A Required assignment to a device group",
-      "A Required assignment to a user group",
-      "An Available assignment to a device group",
-      "An Available assignment to a user group"
+      "Una asignación Requerida a un grupo de dispositivos",
+      "Una asignación Requerida a un grupo de usuarios",
+      "Una asignación Disponible a un grupo de dispositivos",
+      "Una asignación Disponible a un grupo de usuarios"
      ],
      "correct": 1
     },
     {
      "label": "App2 (LOB, Android personal sin inscribir)",
      "options": [
-      "A Required assignment to a device group",
-      "A Required assignment to a user group",
-      "An Available assignment to a device group",
-      "An Available assignment to a user group"
+      "Una asignación Requerida a un grupo de dispositivos",
+      "Una asignación Requerida a un grupo de usuarios",
+      "Una asignación Disponible a un grupo de dispositivos",
+      "Una asignación Disponible a un grupo de usuarios"
      ],
      "correct": 3
     }
@@ -7957,11 +7957,11 @@
    ],
    "statements": [
     {
-     "t": "Azure Monitorcollects CPU performance data from Device 1.",
+     "t": "Azure Monitor recopila datos de rendimiento de CPU de Device1.",
      "a": "no"
     },
     {
-     "t": "Azure Monitorcollectsmemoryperformancedatafrom Device 2.",
+     "t": "Azure Monitor recopila datos de rendimiento de memoria de Device2.",
      "a": "yes"
     }
    ]
@@ -8021,15 +8021,15 @@
    "context_images": [],
    "statements": [
     {
-     "t": "Device1 is marked as compliant.",
+     "t": "Device1 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "Device4 is marked as compliant.",
+     "t": "Device4 se marca como conforme.",
      "a": "no"
     },
     {
-     "t": "Device5 is marked as compliant.",
+     "t": "Device5 se marca como conforme.",
      "a": "yes"
     }
    ],
@@ -8058,15 +8058,15 @@
    ],
    "statements": [
     {
-     "t": "User 1 receives Notification 1 on Device 1.",
+     "t": "User1 recibe Notification1 en Device1.",
      "a": "no"
     },
     {
-     "t": "User 2 receives Notification 1 on Device 2.",
+     "t": "User2 recibe Notification1 en Device2.",
      "a": "no"
     },
     {
-     "t": "User 1 receives Notification 1 on Device 3",
+     "t": "User1 recibe Notification1 en Device3.",
      "a": "yes"
     }
    ]
@@ -8151,24 +8151,24 @@
    ],
    "blanks": [
     {
-     "label": "Verificationcode",
+     "label": "Código de verificación",
      "options": [
-      "Userlonly",
-      "User 3 and User 4 only",
-      "User 1, User 3, and User 4 only",
-      "User 2, User 3, and User 4 only",
-      "User 1, User 2, User 3, and User 4"
+      "Solo User1",
+      "Solo User3 y User4",
+      "Solo User1, User3 y User4",
+      "Solo User2, User3 y User4",
+      "User1, User2, User3 y User4"
      ],
      "correct": 1
     },
     {
-     "label": "Text",
+     "label": "Mensaje de texto",
      "options": [
-      "Userionly",
-      "User 3 and User 4 only",
-      "User 1, User 3, and User 4 only",
-      "User 2, User 3, and User 4 only",
-      "User 1, User 2, User 3, and User 4"
+      "Solo User1",
+      "Solo User3 y User4",
+      "Solo User1, User3 y User4",
+      "Solo User2, User3 y User4",
+      "User1, User2, User3 y User4"
      ],
      "correct": 0
     }
@@ -8323,22 +8323,22 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Windowsbuild",
+     "label": "Compilación de Windows",
      "options": [
       "Cpu",
       "OSVersion",
-      "Systemlnfo",
-      "Windows Service"
+      "SystemInfo",
+      "Servicio de Windows"
      ],
      "correct": 1
     },
     {
-     "label": "Folder",
+     "label": "Carpeta",
      "options": [
-      "Disk Drive",
-      "Filelnfo",
-      "Memorylnfo",
-      "Systemlnfo"
+      "DiskDrive",
+      "FileInfo",
+      "MemoryInfo",
+      "SystemInfo"
      ],
      "correct": 1
     }
@@ -8396,27 +8396,27 @@
     {
      "label": "Device1",
      "options": [
-      "Delete",
-      "Fresh Start",
-      "Retire",
-      "Sync",
-      "Wipe"
+      "Eliminar",
+      "Nuevo comienzo",
+      "Retirar",
+      "Sincronizar",
+      "Borrar (Wipe)"
      ],
      "correct": 1
     },
     {
      "label": "Device2",
      "options": [
-      "Delete",
-      "Fresh Start",
-      "Retire",
-      "Sync",
-      "Wipe"
+      "Eliminar",
+      "Nuevo comienzo",
+      "Retirar",
+      "Sincronizar",
+      "Borrar (Wipe)"
      ],
      "correct": 2
     }
    ],
-   "pool": "Remote actions",
+   "pool": "Acciones remotas",
    "manual": true
   },
   "explicacion": "Nuevo comienzo (Fresh Start) reinstala Windows conservando al usuario, mientras que Retirar elimina solo los datos y directivas de la empresa."
@@ -8531,12 +8531,12 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Correctanswer: and",
+     "label": "Regla de membresía",
      "options": [
-      "device. device Category",
-      "device. deviceownership",
-      "device. device Trust Type",
-      "device. management Type"
+      "device.deviceCategory",
+      "device.deviceOwnership",
+      "device.deviceTrustType",
+      "device.managementType"
      ],
      "correct": 2
     }
@@ -8563,44 +8563,44 @@
     {
      "label": "Paso 1",
      "options": [
-      "Enable Group1 to join devices to Microsoft Entra.",
-      "Create a group named Group1 and add User1 to Group1.",
-      "Configure the mobile device management (MDM) user scope.",
-      "Assign the Cloud Device Administrator role to User1.",
-      "Instruct User1 to register Device1 in contoso.com.",
-      "Add User1 as a device enrollment manager.",
-      "Instruct User1 to join Device1 to contoso.com."
+      "Permitir que Group1 una dispositivos a Microsoft Entra.",
+      "Crear un grupo llamado Group1 y añadir User1 a Group1.",
+      "Configurar el ámbito de usuario de MDM.",
+      "Asignar el rol Administrador de dispositivos en la nube a User1.",
+      "Pedir a User1 que registre Device1 en contoso.com.",
+      "Añadir a User1 como administrador de inscripción de dispositivos.",
+      "Pedir a User1 que una Device1 a contoso.com."
      ],
      "correct": 1
     },
     {
      "label": "Paso 2",
      "options": [
-      "Enable Group1 to join devices to Microsoft Entra.",
-      "Create a group named Group1 and add User1 to Group1.",
-      "Configure the mobile device management (MDM) user scope.",
-      "Assign the Cloud Device Administrator role to User1.",
-      "Instruct User1 to register Device1 in contoso.com.",
-      "Add User1 as a device enrollment manager.",
-      "Instruct User1 to join Device1 to contoso.com."
+      "Permitir que Group1 una dispositivos a Microsoft Entra.",
+      "Crear un grupo llamado Group1 y añadir User1 a Group1.",
+      "Configurar el ámbito de usuario de MDM.",
+      "Asignar el rol Administrador de dispositivos en la nube a User1.",
+      "Pedir a User1 que registre Device1 en contoso.com.",
+      "Añadir a User1 como administrador de inscripción de dispositivos.",
+      "Pedir a User1 que una Device1 a contoso.com."
      ],
      "correct": 2
     },
     {
      "label": "Paso 3",
      "options": [
-      "Enable Group1 to join devices to Microsoft Entra.",
-      "Create a group named Group1 and add User1 to Group1.",
-      "Configure the mobile device management (MDM) user scope.",
-      "Assign the Cloud Device Administrator role to User1.",
-      "Instruct User1 to register Device1 in contoso.com.",
-      "Add User1 as a device enrollment manager.",
-      "Instruct User1 to join Device1 to contoso.com."
+      "Permitir que Group1 una dispositivos a Microsoft Entra.",
+      "Crear un grupo llamado Group1 y añadir User1 a Group1.",
+      "Configurar el ámbito de usuario de MDM.",
+      "Asignar el rol Administrador de dispositivos en la nube a User1.",
+      "Pedir a User1 que registre Device1 en contoso.com.",
+      "Añadir a User1 como administrador de inscripción de dispositivos.",
+      "Pedir a User1 que una Device1 a contoso.com."
      ],
      "correct": 6
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "El orden correcto es: crear el grupo con el usuario, definir ese grupo como ámbito de usuario de MDM y después unir el dispositivo para que se inscriba solo."
@@ -8626,15 +8626,15 @@
    ],
    "statements": [
     {
-     "t": "A user on Device 1 must provide credentials to run App 2 with elevated access",
+     "t": "Un usuario de Device1 debe proporcionar credenciales para ejecutar App2 con permisos elevados.",
      "a": "yes"
     },
     {
-     "t": "A user on Device 2 can run App 1 with elevated access without providing credentials.",
+     "t": "Un usuario de Device2 puede ejecutar App1 con permisos elevados sin proporcionar credenciales.",
      "a": "no"
     },
     {
-     "t": "A user on Device 3 must provide credentials to run App 1 with elevated credentials.",
+     "t": "Un usuario de Device3 debe proporcionar credenciales para ejecutar App1 con permisos elevados.",
      "a": "no"
     }
    ]
@@ -8660,30 +8660,30 @@
     {
      "label": "Device1 (compartido por turnos, inventario de almacén)",
      "options": [
-      "Corporate-owned dedicated devices",
-      "Corporate-owned devices with work profile",
-      "Corporate-owned, fully managed user devices",
-      "Personally-owned devices with work profile"
+      "Dispositivos dedicados propiedad de la empresa",
+      "Dispositivos de empresa con perfil de trabajo",
+      "Dispositivos de usuario de empresa totalmente administrados",
+      "Dispositivos personales con perfil de trabajo"
      ],
      "correct": 0
     },
     {
      "label": "Device2 (asignado a un solo usuario, solo trabajo)",
      "options": [
-      "Corporate-owned dedicated devices",
-      "Corporate-owned devices with work profile",
-      "Corporate-owned, fully managed user devices",
-      "Personally-owned devices with work profile"
+      "Dispositivos dedicados propiedad de la empresa",
+      "Dispositivos de empresa con perfil de trabajo",
+      "Dispositivos de usuario de empresa totalmente administrados",
+      "Dispositivos personales con perfil de trabajo"
      ],
      "correct": 2
     },
     {
      "label": "Device3 (uso laboral y personal, inscripción por código QR)",
      "options": [
-      "Corporate-owned dedicated devices",
-      "Corporate-owned devices with work profile",
-      "Corporate-owned, fully managed user devices",
-      "Personally-owned devices with work profile"
+      "Dispositivos dedicados propiedad de la empresa",
+      "Dispositivos de empresa con perfil de trabajo",
+      "Dispositivos de usuario de empresa totalmente administrados",
+      "Dispositivos personales con perfil de trabajo"
      ],
      "correct": 3
     }
@@ -8813,23 +8813,23 @@
    ],
    "blanks": [
     {
-     "label": "Deploy",
+     "label": "Desplegar",
      "options": [
-      "Intune Connector for Active Directory",
-      "Microsoft Entra application proxy",
+      "Conector de Intune para Active Directory",
+      "Proxy de aplicación de Microsoft Entra",
       "Microsoft Tunnel Gateway",
-      "The Microsoft Authenticator app"
+      "La app Microsoft Authenticator"
      ],
      "correct": 2
     },
     {
-     "label": "Device types",
+     "label": "Tipos de dispositivo",
      "options": [
-      "Windows 11 only",
-      "Windows 11 and Androidonly",
-      "Windows 11 and i OS only",
-      "Android and iosonly",
-      "Windows 11, Android, and io S"
+      "Solo Windows 11",
+      "Solo Windows 11 y Android",
+      "Solo Windows 11 e iOS",
+      "Solo Android e iOS",
+      "Windows 11, Android e iOS"
      ],
      "correct": 3
     }
@@ -8885,20 +8885,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Configure",
+     "label": "Configurar",
      "options": [
-      "An account protection profile",
-      "An endpoint detection and response (EDR) profile",
-      "An onboardingpackage for Microsoft Defender"
+      "Un perfil de protección de cuentas",
+      "Un perfil de detección y respuesta de endpoints (EDR)",
+      "Un paquete de incorporación para Microsoft Defender"
      ],
      "correct": 2
     },
     {
-     "label": "In portal",
+     "label": "En el portal",
      "options": [
-      "Microsoft Defender portal",
-      "Microsoft Entra admin center",
-      "Microsoft Intune admin center"
+      "Portal de Microsoft Defender",
+      "Centro de administración de Microsoft Entra",
+      "Centro de administración de Microsoft Intune"
      ],
      "correct": 2
     }
@@ -8927,15 +8927,15 @@
    ],
    "statements": [
     {
-     "t": "Device 1 is a member of Group 1 only.",
+     "t": "Device1 es miembro únicamente de Group1.",
      "a": "no"
     },
     {
-     "t": "Device 2 is a member of Group 1 and Group 2.",
+     "t": "Device2 es miembro de Group1 y Group2.",
      "a": "yes"
     },
     {
-     "t": "Device 3 is a member of Group 2 only.",
+     "t": "Device3 es miembro únicamente de Group2.",
      "a": "yes"
     }
    ]
@@ -8959,29 +8959,29 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Only allow the enrollment of devices with a specific IMEI",
+     "label": "Permitir solo la inscripción de dispositivos con un IMEI concreto",
      "options": [
-      "CNAME Validation",
-      "Corporate device identifiers",
-      "Device enrollment managers",
-      "Device limit restriction",
-      "Device platform restriction"
+      "Validación de CNAME",
+      "Identificadores de dispositivo corporativo",
+      "Administradores de inscripción de dispositivos",
+      "Restricción de límite de dispositivos",
+      "Restricción de plataforma de dispositivos"
      ],
      "correct": 1
     },
     {
-     "label": "Support the enrollment and management of up to 1,000 devices",
+     "label": "Admitir la inscripción y gestión de hasta 1.000 dispositivos",
      "options": [
-      "CNAME Validation",
-      "Corporate device identifiers",
-      "Device enrollment managers",
-      "Device limit restriction",
-      "Device platform restriction"
+      "Validación de CNAME",
+      "Identificadores de dispositivo corporativo",
+      "Administradores de inscripción de dispositivos",
+      "Restricción de límite de dispositivos",
+      "Restricción de plataforma de dispositivos"
      ],
      "correct": 2
     }
    ],
-   "pool": "Enrollment settings",
+   "pool": "Opciones de inscripción",
    "manual": true
   },
   "explicacion": "Los identificadores de dispositivo corporativo (IMEI o número de serie) limitan qué equipos concretos pueden inscribirse; los administradores de inscripción permiten inscribir muchos dispositivos con una cuenta."
@@ -9005,22 +9005,22 @@
     {
      "label": "Device1 (Windows 11, grupo de trabajo)",
      "options": [
-      "Microsoft Entra joined only",
-      "Microsoft Entra registered only",
-      "Microsoft Entra hybrid joined only",
-      "Microsoft Entra joined or Microsoft Entra registered only",
-      "Microsoft Entra registered, Microsoft Entra joined, or Microsoft Entra hybrid joined"
+      "Solo unido a Microsoft Entra",
+      "Solo registrado en Microsoft Entra",
+      "Solo unido híbrido a Microsoft Entra",
+      "Solo unido o registrado en Microsoft Entra",
+      "Registrado, unido o unido híbrido a Microsoft Entra"
      ],
      "correct": 4
     },
     {
      "label": "Device2 (iOS)",
      "options": [
-      "Microsoft Entra joined only",
-      "Microsoft Entra registered only",
-      "Microsoft Entra hybrid joined only",
-      "Microsoft Entra joined or Microsoft Entra registered only",
-      "Microsoft Entra registered, Microsoft Entra joined, or Microsoft Entra hybrid joined"
+      "Solo unido a Microsoft Entra",
+      "Solo registrado en Microsoft Entra",
+      "Solo unido híbrido a Microsoft Entra",
+      "Solo unido o registrado en Microsoft Entra",
+      "Registrado, unido o unido híbrido a Microsoft Entra"
      ],
      "correct": 1
     }
@@ -9232,7 +9232,7 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Windows Update technology to use",
+     "label": "Tecnología de Windows Update que se debe usar",
      "options": [
       "Windows Server Update Services (WSUS)",
       "Microsoft Configuration Manager",
@@ -9243,18 +9243,18 @@
     {
      "label": "",
      "options": [
-      "A Group Policy object (GPO)",
+      "Un objeto de directiva de grupo (GPO)",
       "Microsoft Configuration Manager",
       "Microsoft Intune"
      ],
      "correct": 2
     },
     {
-     "label": "Manage the traffic by using",
+     "label": "Gestionar el tráfico mediante",
      "options": [
-      "Delivery Optimization",
-      "Branch Cache",
-      "Peer cache"
+      "Optimización de entrega",
+      "BranchCache",
+      "Caché de punto a punto"
      ],
      "correct": 0
     }
@@ -9329,15 +9329,15 @@
    ],
    "statements": [
     {
-     "t": "A user on Device 1 must provide a business justification to run File1.exe.",
+     "t": "Un usuario de Device1 debe dar una justificación de negocio para ejecutar File1.exe.",
      "a": "yes"
     },
     {
-     "t": "A user on Device 2 can run File1.exe.",
+     "t": "Un usuario de Device2 puede ejecutar File1.exe.",
      "a": "yes"
     },
     {
-     "t": "A user on Device 3 can run File1.exe without providinga business justification.",
+     "t": "Un usuario de Device3 puede ejecutar File1.exe sin dar una justificación de negocio.",
      "a": "no"
     }
    ]
@@ -9526,15 +9526,15 @@
    ],
    "statements": [
     {
-     "t": "You can use Action1 on Device1.",
+     "t": "Puedes usar Action1 en Device1.",
      "a": "no"
     },
     {
-     "t": "You can use Action2 on Device2.",
+     "t": "Puedes usar Action2 en Device2.",
      "a": "no"
     },
     {
-     "t": "You can use Action2 on Device3.",
+     "t": "Puedes usar Action2 en Device3.",
      "a": "yes"
     }
    ],
@@ -9594,15 +9594,15 @@
    ],
    "statements": [
     {
-     "t": "User 2 can enroll Device 1 by using the Company Portal app.",
+     "t": "User2 puede inscribir Device1 con la app Portal de empresa.",
      "a": "yes"
     },
     {
-     "t": "User 1 can enroll Device 2 byusing automatic enrollment.",
+     "t": "User1 puede inscribir Device2 mediante la inscripción automática.",
      "a": "no"
     },
     {
-     "t": "User 1 can enroll Device 3 byusingthe Company Portal app",
+     "t": "User1 puede inscribir Device3 con la app Portal de empresa.",
      "a": "yes"
     }
    ]
@@ -9693,22 +9693,22 @@
     {
      "label": "",
      "options": [
-      "Device 1 only",
-      "Device 1 and Device 2 only",
+      "Solo Device1",
+      "Solo Device1 y Device2",
       "Devce Tana Devicesonty",
-      "Device 1, Device 2, and Device 3 only",
-      "Device 1, Device 2, Device 3, and Device 4"
+      "Solo Device1, Device2 y Device3",
+      "Device1, Device2, Device3 y Device4"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Device 1 only",
-      "Device 1 and Device 2 only",
-      "Device 1 and Device 3 only",
-      "Device 1 Device 2 and Device 3 only",
-      "Device 1, Device 2, Device 3, and Device 4"
+      "Solo Device1",
+      "Solo Device1 y Device2",
+      "Solo Device1 y Device3",
+      "Solo Device1 Device2 y Device3",
+      "Device1, Device2, Device3 y Device4"
      ],
      "correct": 4
     }
@@ -9834,57 +9834,57 @@
     {
      "label": "Paso 1",
      "options": [
-      "Create device configuration SCEP certificate profiles.",
-      "Create an issuing certification authority (CA).",
-      "Create device configuration PKCS certificate profiles.",
-      "Create device configuration trusted certificate profiles.",
-      "Create a root certification authority (CA).",
-      "Create an account protection profile.",
-      "Create a Windows platform script."
+      "Crear perfiles de configuración de certificado SCEP.",
+      "Crear una entidad de certificación emisora (CA).",
+      "Crear perfiles de configuración de certificado PKCS.",
+      "Crear perfiles de configuración de certificado de confianza.",
+      "Crear una entidad de certificación raíz (CA).",
+      "Crear un perfil de protección de cuentas.",
+      "Crear un script de plataforma Windows."
      ],
      "correct": 4
     },
     {
      "label": "Paso 2",
      "options": [
-      "Create device configuration SCEP certificate profiles.",
-      "Create an issuing certification authority (CA).",
-      "Create device configuration PKCS certificate profiles.",
-      "Create device configuration trusted certificate profiles.",
-      "Create a root certification authority (CA).",
-      "Create an account protection profile.",
-      "Create a Windows platform script."
+      "Crear perfiles de configuración de certificado SCEP.",
+      "Crear una entidad de certificación emisora (CA).",
+      "Crear perfiles de configuración de certificado PKCS.",
+      "Crear perfiles de configuración de certificado de confianza.",
+      "Crear una entidad de certificación raíz (CA).",
+      "Crear un perfil de protección de cuentas.",
+      "Crear un script de plataforma Windows."
      ],
      "correct": 1
     },
     {
      "label": "Paso 3",
      "options": [
-      "Create device configuration SCEP certificate profiles.",
-      "Create an issuing certification authority (CA).",
-      "Create device configuration PKCS certificate profiles.",
-      "Create device configuration trusted certificate profiles.",
-      "Create a root certification authority (CA).",
-      "Create an account protection profile.",
-      "Create a Windows platform script."
+      "Crear perfiles de configuración de certificado SCEP.",
+      "Crear una entidad de certificación emisora (CA).",
+      "Crear perfiles de configuración de certificado PKCS.",
+      "Crear perfiles de configuración de certificado de confianza.",
+      "Crear una entidad de certificación raíz (CA).",
+      "Crear un perfil de protección de cuentas.",
+      "Crear un script de plataforma Windows."
      ],
      "correct": 3
     },
     {
      "label": "Paso 4",
      "options": [
-      "Create device configuration SCEP certificate profiles.",
-      "Create an issuing certification authority (CA).",
-      "Create device configuration PKCS certificate profiles.",
-      "Create device configuration trusted certificate profiles.",
-      "Create a root certification authority (CA).",
-      "Create an account protection profile.",
-      "Create a Windows platform script."
+      "Crear perfiles de configuración de certificado SCEP.",
+      "Crear una entidad de certificación emisora (CA).",
+      "Crear perfiles de configuración de certificado PKCS.",
+      "Crear perfiles de configuración de certificado de confianza.",
+      "Crear una entidad de certificación raíz (CA).",
+      "Crear un perfil de protección de cuentas.",
+      "Crear un script de plataforma Windows."
      ],
      "correct": 0
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "El orden en una PKI es: CA raíz, luego CA emisora, después el perfil de certificado de confianza (raíz) y por último el perfil SCEP que emite los certificados."
@@ -9908,18 +9908,18 @@
     {
      "label": "",
      "options": [
-      "Remote Desktop",
-      "Remote Help",
-      "Windows Remote Management(Win RM)"
+      "Escritorio remoto",
+      "Ayuda remota",
+      "Administración remota de Windows (WinRM)"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Endpoint Privilege Manager",
-      "Help Desk Operator",
-      "Policyana Protilemanager"
+      "Gestión de privilegios de endpoints",
+      "Operador de la mesa de ayuda",
+      "Administrador de directivas y perfiles"
      ],
      "correct": 1
     }
@@ -9947,36 +9947,36 @@
     {
      "label": "Device1",
      "options": [
-      "Collect diagnostics only",
-      "Locate device only",
-      "Remote lock only",
-      "Collect diagnostics and Locate device only",
-      "Locate device and Remote lock only",
-      "Collect diagnostics, Locate device, and Remote lock"
+      "Solo Recopilar diagnósticos",
+      "Solo Localizar dispositivo",
+      "Solo Bloqueo remoto",
+      "Solo Recopilar diagnósticos y Localizar dispositivo",
+      "Solo Localizar dispositivo y Bloqueo remoto",
+      "Recopilar diagnósticos, Localizar dispositivo y Bloqueo remoto"
      ],
      "correct": 5
     },
     {
      "label": "Device2",
      "options": [
-      "Collect diagnostics only",
-      "Locate device only",
-      "Remote lock only",
-      "Collect diagnostics and Locate device only",
-      "Locate device and Remote lock only",
-      "Collect diagnostics, Locate device, and Remote lock"
+      "Solo Recopilar diagnósticos",
+      "Solo Localizar dispositivo",
+      "Solo Bloqueo remoto",
+      "Solo Recopilar diagnósticos y Localizar dispositivo",
+      "Solo Localizar dispositivo y Bloqueo remoto",
+      "Recopilar diagnósticos, Localizar dispositivo y Bloqueo remoto"
      ],
      "correct": 4
     },
     {
      "label": "Device3",
      "options": [
-      "Collect diagnostics only",
-      "Locate device only",
-      "Remote lock only",
-      "Collect diagnostics and Locate device only",
-      "Locate device and Remote lock only",
-      "Collect diagnostics, Locate device, and Remote lock"
+      "Solo Recopilar diagnósticos",
+      "Solo Localizar dispositivo",
+      "Solo Bloqueo remoto",
+      "Solo Recopilar diagnósticos y Localizar dispositivo",
+      "Solo Localizar dispositivo y Bloqueo remoto",
+      "Recopilar diagnósticos, Localizar dispositivo y Bloqueo remoto"
      ],
      "correct": 4
     }
@@ -10075,18 +10075,18 @@
     {
      "label": "",
      "options": [
-      "Enroll the device in Intune.",
-      "Install the Intune app.",
-      "Install the Microsoft Defender for Endpoint app."
+      "Inscribir el dispositivo en Intune.",
+      "Instalar la app de Intune.",
+      "Instalar la app de Microsoft Defender for Endpoint."
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Change the Device Ownershipproperty.",
-      "Install Edge.",
-      "Install the Microsoft Defender for Endpoint app."
+      "Cambiar la propiedad Propiedad del dispositivo.",
+      "Instalar Edge.",
+      "Instalar la app de Microsoft Defender for Endpoint."
      ],
      "correct": 1
     }
@@ -10151,15 +10151,15 @@
    ],
    "statements": [
     {
-     "t": "Admin 1 can join Device 1 tocontoso .com.",
+     "t": "Admin1 puede unir Device1 a contoso.com.",
      "a": "no"
     },
     {
-     "t": "User 1 can join Device 2 tocontoso .com.",
+     "t": "User1 puede unir Device2 a contoso.com.",
      "a": "yes"
     },
     {
-     "t": "User 1 can join Device 3 tocontoso .com.",
+     "t": "User1 puede unir Device3 a contoso.com.",
      "a": "no"
     }
    ]
@@ -10183,20 +10183,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Answer Area",
+     "label": "Área de respuesta",
      "options": [
-      "Configure the Advanced features settings.",
+      "Configurar los ajustes de Características avanzadas.",
       "Cohrgtre Tmtune Peissionssengs",
-      "Select Onboarding and then configure the Deploymentmethod setting."
+      "Seleccionar Incorporación y configurar el método de implementación."
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Createa Configuration profle.",
-      "Configure the Comolance settings",
-      "Configure the Microsol Delenderfor Endpointsettings"
+      "Crear un perfil de configuración.",
+      "Configurar los ajustes de cumplimiento",
+      "Configurar los ajustes de Microsoft Defender for Endpoint"
      ],
      "correct": 1
     }
@@ -10222,20 +10222,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Software installations will [answer choice]",
+     "label": "Las instalaciones de software [elige]",
      "options": [
-      "be denied.",
-      "require support approval.",
-      "require user confirmation."
+      "se denegarán.",
+      "requerirán aprobación de soporte.",
+      "requerirán confirmación del usuario."
      ],
      "correct": 0
     },
     {
-     "label": "[Answer choice] will be reported",
+     "label": "Se informará de [elige]",
      "options": [
-      "All diagnostic data and elevations",
-      "No diagnostic data or elevations",
-      "Only diagnostic data"
+      "Todos los datos de diagnóstico y elevaciones",
+      "Ningún dato de diagnóstico ni elevación",
+      "Solo datos de diagnóstico"
      ],
      "correct": 0
     }
@@ -10338,7 +10338,7 @@
      "correct": 2
     },
     {
-     "label": "Collectdiagnostics",
+     "label": "Recopilar diagnósticos",
      "options": [
       "25",
       "50",
@@ -10369,7 +10369,7 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Answer Area",
+     "label": "Área de respuesta",
      "options": [
       "cloud. microsoft",
       ". manage. microsoft .com",
@@ -10409,27 +10409,27 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Requires BitLocker",
+     "label": "Exige BitLocker",
      "options": [
-      "Device Health",
-      "Device Properties",
+      "Estado del dispositivo",
+      "Propiedades del dispositivo",
       "Microsoft Defender for Endpoint",
-      "System Security"
+      "Seguridad del sistema"
      ],
      "correct": 0
     },
     {
-     "label": "Requires a minimum operating system version",
+     "label": "Exige una versión mínima del sistema operativo",
      "options": [
-      "Device Health",
-      "Device Properties",
+      "Estado del dispositivo",
+      "Propiedades del dispositivo",
       "Microsoft Defender for Endpoint",
-      "System Security"
+      "Seguridad del sistema"
      ],
      "correct": 1
     }
    ],
-   "pool": "Settings",
+   "pool": "Configuración",
    "manual": true
   },
   "explicacion": "En una política de cumplimiento, BitLocker está en Estado del dispositivo (Device Health) y la versión mínima del sistema en Propiedades del dispositivo."
@@ -10489,24 +10489,24 @@
    ],
    "blanks": [
     {
-     "label": "Answer Area",
+     "label": "Área de respuesta",
      "options": [
-      "User A only",
-      "User Aor User Bonly",
-      "User Aor User Conly",
-      "User A, User B, or User Conly",
-      "User A, User B, User C, or User D"
+      "Solo User A",
+      "Solo User A o User B",
+      "Solo User A o User C",
+      "User A, User B o User Conly",
+      "User A, User B, User C o User D"
      ],
      "correct": 2
     },
     {
-     "label": "Credentials of",
+     "label": "Credenciales de",
      "options": [
-      "Admin 1 only",
-      "Admin 1 or Admin 2 only",
-      "Admin 1 or Admin 3 only",
-      "Admin 1, Admin 2, or Admin 3 only",
-      "Admin 1, Admin 2, Admin 3, or User 1"
+      "Solo Admin1",
+      "Solo Admin1 o Admin2",
+      "Solo Admin1 o Admin3",
+      "Solo Admin1, Admin2 o Admin3",
+      "Admin1, Admin2, Admin3 o User1"
      ],
      "correct": 0
     }
@@ -10593,20 +10593,20 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Answer Area",
+     "label": "Área de respuesta",
      "options": [
-      "Monitored",
-      "Sanctioned",
-      "Unsanctioned"
+      "Supervisada",
+      "Autorizada",
+      "No autorizada"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Anonymization",
-      "Asset rule manaaement",
-      "Enforce app access"
+      "Anonimización",
+      "Gestión de reglas de activos",
+      "Aplicar control de acceso a la app"
      ],
      "correct": 2
     }
@@ -10697,21 +10697,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Se 5 Sku=",
+     "label": "Consultar las licencias disponibles",
      "options": [
-      "Get-Mg Subscribed Sku",
-      "uondunsanchw Dag",
-      "Get-Mg Userlicense Detail",
-      "Get-Mg Userlicense Detail Count"
+      "Get-MgSubscribedSku",
+      "(opción ilegible)",
+      "Get-MgUserLicenseDetail",
+      "Get-MgUserLicenseDetailCount"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Set-Mg User License",
-      "Update-Mgsutscniber Sku",
-      "Update-Mg Subscription"
+      "Set-MgUserLicense",
+      "Update-MgSubscribedSku",
+      "Update-MgSubscription"
      ],
      "correct": 0
     }
@@ -10736,17 +10736,17 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Access controls",
+     "label": "Controles de acceso",
      "options": [
-      "Set Grant to Require authentication strength.",
-      "Set Grant to Require multifactor authentication.",
-      "Set Session to Use app enforced restrictions.",
-      "Set Session to Use Conditional Access App Control."
+      "Poner Conceder en Exigir intensidad de autenticación.",
+      "Poner Conceder en Exigir autenticación multifactor.",
+      "Poner Sesión en Usar restricciones aplicadas por la app.",
+      "Poner Sesión en Usar control de aplicaciones de acceso condicional."
      ],
      "correct": 0
     },
     {
-     "label": "Target resources",
+     "label": "Recursos de destino",
      "options": [
       "Azure Credential Configuration Endpoint Service",
       "Windows Azure Service Management API",
@@ -10780,15 +10780,15 @@
    ],
    "statements": [
     {
-     "t": "Device 1 will have Policy assigned and will be marked ascompliant.",
+     "t": "Device1 tendrá la directiva asignada y se marcará como conforme.",
      "a": "yes"
     },
     {
-     "t": "Device 2 will have Policy assigned and will bemarked ascompliant.",
+     "t": "Device2 tendrá la directiva asignada y se marcará como conforme.",
      "a": "no"
     },
     {
-     "t": "Device 3 will have Policy assigned and will be marked ascompliant.",
+     "t": "Device3 tendrá la directiva asignada y se marcará como conforme.",
      "a": "no"
     }
    ]
@@ -10814,15 +10814,15 @@
    ],
    "statements": [
     {
-     "t": "Admin 1 cantakefull control of Device 2.",
+     "t": "Admin1 puede tomar el control total de Device2.",
      "a": "yes"
     },
     {
-     "t": "Admin 2 cantakefull control of Device 1.",
+     "t": "Admin2 puede tomar el control total de Device1.",
      "a": "no"
     },
     {
-     "t": "Admin 2 cantakeunattendedcontrol of Device 3.",
+     "t": "Admin2 puede tomar el control desatendido de Device3.",
      "a": "yes"
     }
    ]
@@ -10848,35 +10848,35 @@
     {
      "label": "Device1 (Windows 10)",
      "options": [
-      "Require BitLocker",
-      "Prevent jailbroken devices from having corporate access.",
-      "Prevent rooted devices from having corporate access.",
-      "Require Secure Boot to be enabled on the device."
+      "Exigir BitLocker",
+      "Impedir el acceso corporativo a dispositivos con jailbreak.",
+      "Impedir el acceso corporativo a dispositivos rooteados.",
+      "Exigir que el Arranque seguro esté habilitado en el dispositivo."
      ],
      "correct": 3
     },
     {
      "label": "Device2 (iOS)",
      "options": [
-      "Require BitLocker",
-      "Prevent jailbroken devices from having corporate access.",
-      "Prevent rooted devices from having corporate access.",
-      "Require Secure Boot to be enabled on the device."
+      "Exigir BitLocker",
+      "Impedir el acceso corporativo a dispositivos con jailbreak.",
+      "Impedir el acceso corporativo a dispositivos rooteados.",
+      "Exigir que el Arranque seguro esté habilitado en el dispositivo."
      ],
      "correct": 1
     },
     {
      "label": "Device3 (Android Enterprise)",
      "options": [
-      "Require BitLocker",
-      "Prevent jailbroken devices from having corporate access.",
-      "Prevent rooted devices from having corporate access.",
-      "Require Secure Boot to be enabled on the device."
+      "Exigir BitLocker",
+      "Impedir el acceso corporativo a dispositivos con jailbreak.",
+      "Impedir el acceso corporativo a dispositivos rooteados.",
+      "Exigir que el Arranque seguro esté habilitado en el dispositivo."
      ],
      "correct": 2
     }
    ],
-   "pool": "Settings",
+   "pool": "Configuración",
    "manual": true
   },
   "explicacion": "Cada plataforma tiene su ajuste: Arranque seguro en Windows, detección de jailbreak en iOS y detección de root en Android."
@@ -10900,57 +10900,57 @@
     {
      "label": "Paso 1",
      "options": [
-      "Review the compliance dashboard for results.",
-      "Create and assign a compliance policy that has System Security settings configured.",
-      "Review the Conditional Access Insights and Reporting workbook for results.",
-      "Create a PowerShell discovery script and a JSON file.",
-      "Upload the PowerShell script to Intune.",
-      "Upload the JSON file to Azure AD.",
-      "Create and assign a custom compliancy policy."
+      "Revisar los resultados en el panel de cumplimiento.",
+      "Crear y asignar una política de cumplimiento con los ajustes de Seguridad del sistema configurados.",
+      "Revisar los resultados en el libro de informes de acceso condicional.",
+      "Crear un script de detección de PowerShell y un archivo JSON.",
+      "Subir el script de PowerShell a Intune.",
+      "Subir el archivo JSON a Azure AD.",
+      "Crear y asignar una política de cumplimiento personalizada."
      ],
      "correct": 3
     },
     {
      "label": "Paso 2",
      "options": [
-      "Review the compliance dashboard for results.",
-      "Create and assign a compliance policy that has System Security settings configured.",
-      "Review the Conditional Access Insights and Reporting workbook for results.",
-      "Create a PowerShell discovery script and a JSON file.",
-      "Upload the PowerShell script to Intune.",
-      "Upload the JSON file to Azure AD.",
-      "Create and assign a custom compliancy policy."
+      "Revisar los resultados en el panel de cumplimiento.",
+      "Crear y asignar una política de cumplimiento con los ajustes de Seguridad del sistema configurados.",
+      "Revisar los resultados en el libro de informes de acceso condicional.",
+      "Crear un script de detección de PowerShell y un archivo JSON.",
+      "Subir el script de PowerShell a Intune.",
+      "Subir el archivo JSON a Azure AD.",
+      "Crear y asignar una política de cumplimiento personalizada."
      ],
      "correct": 4
     },
     {
      "label": "Paso 3",
      "options": [
-      "Review the compliance dashboard for results.",
-      "Create and assign a compliance policy that has System Security settings configured.",
-      "Review the Conditional Access Insights and Reporting workbook for results.",
-      "Create a PowerShell discovery script and a JSON file.",
-      "Upload the PowerShell script to Intune.",
-      "Upload the JSON file to Azure AD.",
-      "Create and assign a custom compliancy policy."
+      "Revisar los resultados en el panel de cumplimiento.",
+      "Crear y asignar una política de cumplimiento con los ajustes de Seguridad del sistema configurados.",
+      "Revisar los resultados en el libro de informes de acceso condicional.",
+      "Crear un script de detección de PowerShell y un archivo JSON.",
+      "Subir el script de PowerShell a Intune.",
+      "Subir el archivo JSON a Azure AD.",
+      "Crear y asignar una política de cumplimiento personalizada."
      ],
      "correct": 6
     },
     {
      "label": "Paso 4",
      "options": [
-      "Review the compliance dashboard for results.",
-      "Create and assign a compliance policy that has System Security settings configured.",
-      "Review the Conditional Access Insights and Reporting workbook for results.",
-      "Create a PowerShell discovery script and a JSON file.",
-      "Upload the PowerShell script to Intune.",
-      "Upload the JSON file to Azure AD.",
-      "Create and assign a custom compliancy policy."
+      "Revisar los resultados en el panel de cumplimiento.",
+      "Crear y asignar una política de cumplimiento con los ajustes de Seguridad del sistema configurados.",
+      "Revisar los resultados en el libro de informes de acceso condicional.",
+      "Crear un script de detección de PowerShell y un archivo JSON.",
+      "Subir el script de PowerShell a Intune.",
+      "Subir el archivo JSON a Azure AD.",
+      "Crear y asignar una política de cumplimiento personalizada."
      ],
      "correct": 0
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "El cumplimiento personalizado se hace así: crear el script de detección con su archivo JSON, subirlo a Intune, crear y asignar la política y revisar el panel."
@@ -11011,29 +11011,29 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "User 1",
+     "label": "User1",
      "options": [
-      "Administrators",
-      "Event Log Readers",
-      "Performance Log Users",
-      "Power Users",
-      "System Managed Accounts Group"
+      "Administradores",
+      "Lectores del registro de eventos",
+      "Usuarios del registro de rendimiento",
+      "Usuarios avanzados",
+      "Grupo de cuentas administradas por el sistema"
      ],
      "correct": 3
     },
     {
-     "label": "User 2",
+     "label": "User2",
      "options": [
-      "Administrators",
-      "Event Log Readers",
-      "Performance Log Users",
-      "Power Users",
-      "System Managed Accounts Group"
+      "Administradores",
+      "Lectores del registro de eventos",
+      "Usuarios del registro de rendimiento",
+      "Usuarios avanzados",
+      "Grupo de cuentas administradas por el sistema"
      ],
      "correct": 2
     }
    ],
-   "pool": "Groups"
+   "pool": "Grupos"
   },
   "explicacion": "Mínimo privilegio: Usuarios avanzados para tareas limitadas del sistema y Usuarios del registro de rendimiento para consultar contadores de rendimiento."
  },
@@ -11059,22 +11059,22 @@
     {
      "label": "",
      "options": [
-      "Device 1 only",
-      "Device 1 and Device 2 only",
-      "Device 1 and Device 3 only",
-      "Device 1, Device 2, and Device 3 only",
-      "Device 1, De Vice 2, Device 3, and Device 4"
+      "Solo Device1",
+      "Solo Device1 y Device2",
+      "Solo Device1 y Device3",
+      "Solo Device1, Device2 y Device3",
+      "Device1, De Vice 2, Device3 y Device4"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "Device 1 and Device 2 only",
-      "Device 2 and Device 3 only",
-      "Device 3 and Device 4 only",
-      "Device 2. Device 3. and Device 4 only",
-      "Device 1. Device 2. Device 3. and Device 4"
+      "Solo Device1 y Device2",
+      "Solo Device2 y Device3",
+      "Solo Device3 y Device4",
+      "Solo Device2. Device3 y Device4",
+      "Device1. Device2. Device3 y Device4"
      ],
      "correct": 4
     }
@@ -11103,15 +11103,15 @@
    ],
    "statements": [
     {
-     "t": "User 1@contoso .com is a member of the local Administrators group on Computer 1.",
+     "t": "User1@contoso.com es miembro del grupo Administradores locales de Computer1.",
      "a": "no"
     },
     {
-     "t": "Admin 1 @contoso .com can configure the firewall and Microsoft Defender on Computer 1.",
+     "t": "Admin1@contoso.com puede configurar el firewall y Microsoft Defender en Computer1.",
      "a": "yes"
     },
     {
-     "t": "Admin 2@contoso .com can install software on Computer 1.",
+     "t": "Admin2@contoso.com puede instalar software en Computer1.",
      "a": "no"
     }
    ]
@@ -11166,21 +11166,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Users who deploy a device by using Profile1 [answer choice]",
+     "label": "Los usuarios que implementen un dispositivo con Profile1 [elige]",
      "options": [
-      "are prevented from modifying any desktop settings",
-      "can create additional local users on the device",
-      "can modify the desktop settings for all device users",
-      "can modify the desktop settings only for themselves"
+      "no pueden modificar ningún ajuste del escritorio",
+      "pueden crear usuarios locales adicionales en el dispositivo",
+      "pueden modificar los ajustes del escritorio de todos los usuarios",
+      "solo pueden modificar los ajustes del escritorio para sí mismos"
      ],
      "correct": 3
     },
     {
-     "label": "Users can configure the [answer choice] during the deployment",
+     "label": "Los usuarios pueden configurar [elige] durante la implementación",
      "options": [
-      "computer name",
-      "Cortana settings",
-      "keyboard layout"
+      "nombre del equipo",
+      "Configuración de Cortana",
+      "distribución del teclado"
      ],
      "correct": 1
     }
@@ -11206,22 +11206,22 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "On Server1",
+     "label": "En Server1",
      "options": [
-      "Import the Deployment Image Servicing and Management (DISM) PowerShell module",
-      "Import the WindowsAutopilotIntune Windows PowerShell module",
-      "Install the Windows Assessment and Deployment Kit (Windows ADK)",
-      "Install the Windows Deployment Services server role"
+      "Importar el módulo de PowerShell DISM",
+      "Importar el módulo de PowerShell WindowsAutopilotIntune",
+      "Instalar el Windows Assessment and Deployment Kit (Windows ADK)",
+      "Instalar el rol de servidor Windows Deployment Services"
      ],
      "correct": 2
     },
     {
-     "label": "Add to the MDT deployment share",
+     "label": "Añadir al recurso compartido de MDT",
      "options": [
-      "Windows 11 image and package only",
-      "Windows 11 image and task sequence only",
-      "Windows 11 image only",
-      "Windows 11 image, task sequence, and package"
+      "Solo la imagen de Windows 11 y el paquete",
+      "Solo la imagen de Windows 11 y la secuencia de tareas",
+      "Solo la imagen de Windows 11",
+      "La imagen de Windows 11, la secuencia de tareas y el paquete"
      ],
      "correct": 1
     }
@@ -11249,38 +11249,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "Modify the task sequence.",
-      "Replace the ISO image.",
-      "Modify the CustomSettings.ini file",
-      "Modify the Bootstrap.ini file",
-      "Update the deployment share."
+      "Modificar la secuencia de tareas.",
+      "Reemplazar la imagen ISO.",
+      "Modificar el archivo CustomSettings.ini",
+      "Modificar el archivo Bootstrap.ini",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 2
     },
     {
      "label": "Paso 2",
      "options": [
-      "Modify the task sequence.",
-      "Replace the ISO image.",
-      "Modify the CustomSettings.ini file",
-      "Modify the Bootstrap.ini file",
-      "Update the deployment share."
+      "Modificar la secuencia de tareas.",
+      "Reemplazar la imagen ISO.",
+      "Modificar el archivo CustomSettings.ini",
+      "Modificar el archivo Bootstrap.ini",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 0
     },
     {
      "label": "Paso 3",
      "options": [
-      "Modify the task sequence.",
-      "Replace the ISO image.",
-      "Modify the CustomSettings.ini file",
-      "Modify the Bootstrap.ini file",
-      "Update the deployment share."
+      "Modificar la secuencia de tareas.",
+      "Reemplazar la imagen ISO.",
+      "Modificar el archivo CustomSettings.ini",
+      "Modificar el archivo Bootstrap.ini",
+      "Actualizar el recurso compartido de implementación."
      ],
      "correct": 4
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Para ocultar la pantalla de bienvenida se edita CustomSettings.ini (SkipBDDWelcome), se ajusta la secuencia de tareas y se actualiza el recurso compartido."
@@ -11337,15 +11337,15 @@
    ],
    "statements": [
     {
-     "t": "If Device 1 startsin Outof Box Experience(Oo BE)mode, thedevicewillbedeployedbyusing Autopilot.",
+     "t": "Si Device1 arranca en modo OOBE (experiencia lista para usar), el dispositivo se implementará con Autopilot.",
      "a": "no"
     },
     {
-     "t": "If Device 2 startsin Outof Box Experience(Oo BE)mode thedevicewillbedeployedbyusing Autopilot.",
+     "t": "Si Device2 arranca en modo OOBE (experiencia lista para usar), el dispositivo se implementará con Autopilot.",
      "a": "no"
     },
     {
-     "t": "If Device 3 startsin Outof Box Experience(Oo BE)mode the device will bedeployedbyusing Autopilot.",
+     "t": "Si Device3 arranca en modo OOBE (experiencia lista para usar), el dispositivo se implementará con Autopilot.",
      "a": "yes"
     }
    ]
@@ -11368,15 +11368,15 @@
    "kind": "multi",
    "options": [
     "Connections",
-    "Device and Resource Redirection",
-    "Licensing",
-    "Printer Redirection",
-    "Profiles",
-    "RD Connection Broker",
-    "Remote Session Environment",
-    "Security",
-    "Session Time Limits",
-    "Temporary folders"
+    "Device y Resource Redirection",
+    "Licencias",
+    "Redirección de impresoras",
+    "Perfiles",
+    "Agente de conexión a Escritorio remoto",
+    "Entorno de sesión remota",
+    "Seguridad",
+    "Límites de tiempo de sesión",
+    "Carpetas temporales"
    ],
    "correct": [
     6,
@@ -11405,21 +11405,21 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "After 30 minutes of inactivity, a user will be prompted for their",
+     "label": "Tras 30 minutos de inactividad, al usuario se le pedirá",
      "options": [
-      "account credentials only",
-      "PIN only",
-      "PIN and account credentials"
+      "solo las credenciales de la cuenta",
+      "solo el PIN",
+      "el PIN y las credenciales de la cuenta"
      ],
      "correct": 1
     },
     {
-     "label": "Entering the wrong PIN five times will",
+     "label": "Introducir el PIN incorrecto cinco veces hará que",
      "options": [
-      "block access",
-      "reset the app PIN",
-      "reset the device PIN",
-      "wipe company data"
+      "se bloquee el acceso",
+      "se restablezca el PIN de la app",
+      "se restablezca el PIN del dispositivo",
+      "se borren los datos de la empresa"
      ],
      "correct": 2
     }
@@ -11450,20 +11450,20 @@
     {
      "label": "",
      "options": [
-      "None of the devices",
-      "IDevicetony",
-      "Device 1 and Device 3 only",
-      "Device 1, Device 2, and Device 3"
+      "Ninguno de los dispositivos",
+      "Solo Device1",
+      "Solo Device1 y Device3",
+      "Device1, Device2 y Device3"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "None of the devices",
-      "Device 1 only",
-      "IDevice 1 and Device 3 ony",
-      "Device 1, Device 2, and Device 3"
+      "Ninguno de los dispositivos",
+      "Solo Device1",
+      "Device1 y Device3 ony",
+      "Device1, Device2 y Device3"
      ],
      "correct": 2
     }
@@ -11490,44 +11490,44 @@
     {
      "label": "Paso 1",
      "options": [
-      "Configure known folder redirection in Microsoft OneDrive.",
-      "Run scanstate.exe.",
-      "Run loadstate.exe.",
-      "Enable Enterprise State Roaming.",
-      "Create a system image Backup.",
-      "Deploy Windows 11.",
-      "Restore a system image backup."
+      "Configurar la redirección de carpetas conocidas en Microsoft OneDrive.",
+      "Ejecutar scanstate.exe.",
+      "Ejecutar loadstate.exe.",
+      "Habilitar el roaming de estado empresarial.",
+      "Crear una copia de seguridad de imagen del sistema.",
+      "Implementar Windows 11.",
+      "Restaurar una copia de seguridad de imagen del sistema."
      ],
      "correct": 1
     },
     {
      "label": "Paso 2",
      "options": [
-      "Configure known folder redirection in Microsoft OneDrive.",
-      "Run scanstate.exe.",
-      "Run loadstate.exe.",
-      "Enable Enterprise State Roaming.",
-      "Create a system image Backup.",
-      "Deploy Windows 11.",
-      "Restore a system image backup."
+      "Configurar la redirección de carpetas conocidas en Microsoft OneDrive.",
+      "Ejecutar scanstate.exe.",
+      "Ejecutar loadstate.exe.",
+      "Habilitar el roaming de estado empresarial.",
+      "Crear una copia de seguridad de imagen del sistema.",
+      "Implementar Windows 11.",
+      "Restaurar una copia de seguridad de imagen del sistema."
      ],
      "correct": 5
     },
     {
      "label": "Paso 3",
      "options": [
-      "Configure known folder redirection in Microsoft OneDrive.",
-      "Run scanstate.exe.",
-      "Run loadstate.exe.",
-      "Enable Enterprise State Roaming.",
-      "Create a system image Backup.",
-      "Deploy Windows 11.",
-      "Restore a system image backup."
+      "Configurar la redirección de carpetas conocidas en Microsoft OneDrive.",
+      "Ejecutar scanstate.exe.",
+      "Ejecutar loadstate.exe.",
+      "Habilitar el roaming de estado empresarial.",
+      "Crear una copia de seguridad de imagen del sistema.",
+      "Implementar Windows 11.",
+      "Restaurar una copia de seguridad de imagen del sistema."
      ],
      "correct": 2
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Con USMT el orden es: capturar el estado con scanstate, implementar Windows 11 y restaurar el estado con loadstate."
@@ -11650,12 +11650,12 @@
    "context_images": [],
    "blanks": [
     {
-     "label": "Sales",
+     "label": "Ventas",
      "options": [
       "Configuration Manager",
-      "Windows Autopilot with automatic registration",
-      "Windows Autopilot with manual registration",
-      "Windows Autopilot with OEM registration"
+      "Windows Autopilot con registro automático",
+      "Windows Autopilot con registro manual",
+      "Windows Autopilot con registro OEM"
      ],
      "correct": 3
     },
@@ -11663,9 +11663,9 @@
      "label": "Marketing",
      "options": [
       "Configuration Manager",
-      "Windows Autopilot with automatic registration",
-      "Windows Autopilot with manual registration",
-      "Windows Autopilot with OEM registration"
+      "Windows Autopilot con registro automático",
+      "Windows Autopilot con registro manual",
+      "Windows Autopilot con registro OEM"
      ],
      "correct": 0
     }
@@ -11908,15 +11908,15 @@
    "context_images": [],
    "statements": [
     {
-     "t": "Device1 is compliant.",
+     "t": "Device1 es conforme.",
      "a": "no"
     },
     {
-     "t": "Device3 is compliant.",
+     "t": "Device3 es conforme.",
      "a": "yes"
     },
     {
-     "t": "Device4 is compliant.",
+     "t": "Device4 es conforme.",
      "a": "yes"
     }
    ],
@@ -11988,24 +11988,24 @@
    ],
    "blanks": [
     {
-     "label": "User 1 can enroll a maximum of",
+     "label": "User1 puede inscribir como máximo",
      "options": [
-      "5 devices",
-      "10 devices",
-      "15 devices",
-      "1, 000 devices",
-      "An unlimited number of devices"
+      "5 dispositivos",
+      "10 dispositivos",
+      "15 dispositivos",
+      "1,000 dispositivos",
+      "Un número ilimitado de dispositivos"
      ],
      "correct": 1
     },
     {
      "label": "",
      "options": [
-      "5 devices",
-      "10 devices",
-      "15 devices",
-      "1, 000 devices",
-      "An unlimited number of devices"
+      "5 dispositivos",
+      "10 dispositivos",
+      "15 dispositivos",
+      "1,000 dispositivos",
+      "Un número ilimitado de dispositivos"
      ],
      "correct": 2
     }
@@ -12037,28 +12037,28 @@
    ],
    "blanks": [
     {
-     "label": "Policy 1",
+     "label": "Policy1",
      "options": [
-      "Device 1 only",
-      "Device 2 only",
-      "Device 3 only",
-      "Device 4 only",
-      "Device 2 and Device 3 only",
-      "Device 1 and Device 3 only",
-      "Device 1 Device 2, and Device 3"
+      "Solo Device1",
+      "Solo Device2",
+      "Solo Device3",
+      "Solo Device4",
+      "Solo Device2 y Device3",
+      "Solo Device1 y Device3",
+      "Device1 Device2 y Device3"
      ],
      "correct": 2
     },
     {
-     "label": "Policy 2",
+     "label": "Policy2",
      "options": [
-      "Device 1 only",
-      "Device 2 only",
-      "Device 3 only",
-      "Device 4 only",
-      "Device 2 and Device 3 only",
-      "Device 1 and Device 3 only",
-      "Device 1, Device 2. and Device 3"
+      "Solo Device1",
+      "Solo Device2",
+      "Solo Device3",
+      "Solo Device4",
+      "Solo Device2 y Device3",
+      "Solo Device1 y Device3",
+      "Device1, Device2 y Device3"
      ],
      "correct": 3
     }
@@ -12312,11 +12312,11 @@
    ],
    "statements": [
     {
-     "t": "If User 1 signsinto Device 1, Device 1 is upgraded to Windows 11 Enterprise automatic ally.",
+     "t": "Si User1 inicia sesión en Device1, Device1 se actualiza automáticamente a Windows 11 Enterprise.",
      "a": "yes"
     },
     {
-     "t": "If User 2 signsinto Device 2, Device 2 is upgraded to Windows 11 Enterprise automatic ally",
+     "t": "Si User2 inicia sesión en Device2, Device2 se actualiza automáticamente a Windows 11 Enterprise.",
      "a": "yes"
     }
    ]
@@ -12346,15 +12346,15 @@
    ],
    "statements": [
     {
-     "t": "From Computer 2, youcanuse Disk Management tomanage Computer 1 remotely.",
+     "t": "Desde Computer2 puedes usar Administración de discos para gestionar Computer1 de forma remota.",
      "a": "no"
     },
     {
-     "t": "From Computer 2, youcanuse Registry Editortoedit theregistryof Computer 1 remotely.",
+     "t": "Desde Computer2 puedes usar el Editor del Registro para editar el registro de Computer1 de forma remota.",
      "a": "no"
     },
     {
-     "t": "From Computer 3, youcanuse Performance Monitor tomonitortheperformanceof Computer 1.",
+     "t": "Desde Computer3 puedes usar el Monitor de rendimiento para supervisar el rendimiento de Computer1.",
      "a": "no"
     }
    ]
@@ -12419,11 +12419,11 @@
    ],
    "statements": [
     {
-     "t": "User 2 cancompletethe Autopilot process on Device 1",
+     "t": "User2 puede completar el proceso de Autopilot en Device1.",
      "a": "yes"
     },
     {
-     "t": "User 3 canviewdevicesetupinformationduring the enrollmentphase of Device 1.",
+     "t": "User3 puede ver la información de instalación del dispositivo durante la fase de inscripción de Device1.",
      "a": "yes"
     }
    ]
@@ -12480,38 +12480,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "Upload the file by using Microsoft Intune.",
-      "Generate a CSV file that contains the computer information.",
-      "Reset the computer.",
-      "Generate a JSON file that contains the computer information.",
-      "Upload the file by running azcopy.exe."
+      "Subir el archivo mediante Microsoft Intune.",
+      "Generar un archivo CSV con la información del equipo.",
+      "Restablecer el equipo.",
+      "Generar un archivo JSON con la información del equipo.",
+      "Subir el archivo ejecutando azcopy.exe."
      ],
      "correct": 1
     },
     {
      "label": "Paso 2",
      "options": [
-      "Upload the file by using Microsoft Intune.",
-      "Generate a CSV file that contains the computer information.",
-      "Reset the computer.",
-      "Generate a JSON file that contains the computer information.",
-      "Upload the file by running azcopy.exe."
+      "Subir el archivo mediante Microsoft Intune.",
+      "Generar un archivo CSV con la información del equipo.",
+      "Restablecer el equipo.",
+      "Generar un archivo JSON con la información del equipo.",
+      "Subir el archivo ejecutando azcopy.exe."
      ],
      "correct": 0
     },
     {
      "label": "Paso 3",
      "options": [
-      "Upload the file by using Microsoft Intune.",
-      "Generate a CSV file that contains the computer information.",
-      "Reset the computer.",
-      "Generate a JSON file that contains the computer information.",
-      "Upload the file by running azcopy.exe."
+      "Subir el archivo mediante Microsoft Intune.",
+      "Generar un archivo CSV con la información del equipo.",
+      "Restablecer el equipo.",
+      "Generar un archivo JSON con la información del equipo.",
+      "Subir el archivo ejecutando azcopy.exe."
      ],
      "correct": 2
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "Para registrar en Autopilot un equipo existente: generar el CSV con la información de hardware, subirlo a Intune y restablecer el equipo para que aplique el perfil."
@@ -12569,10 +12569,10 @@
     {
      "label": "",
      "options": [
-      "App configuration policy",
-      "App protection policy]",
-      "Conditional access policy",
-      "Device compliance policy"
+      "Política de configuración de aplicaciones",
+      "Política de protección de aplicaciones",
+      "Política de acceso condicional",
+      "Política de cumplimiento del dispositivo"
      ],
      "correct": 1
     }
@@ -12760,11 +12760,11 @@
    ],
    "statements": [
     {
-     "t": "LT 2 will have Microsoft 365 apps installed.",
+     "t": "LT2 tendrá instaladas las aplicaciones de Microsoft 365.",
      "a": "no"
     },
     {
-     "t": "LT 3 will have Microsoft 365 apps installed",
+     "t": "LT3 tendrá instaladas las aplicaciones de Microsoft 365.",
      "a": "no"
     }
    ]
@@ -13080,15 +13080,15 @@
    ],
    "statements": [
     {
-     "t": "If an iOS update becomes available on Tuesday at 5 AM, the update is installed on Device1 automatically on Wednesday.",
+     "t": "Si una actualización de iOS está disponible el martes a las 5 AM, se instala automáticamente en Device1 el miércoles.",
      "a": "yes"
     },
     {
-     "t": "If an iPadOS update becomes available on Thursday at 2 AM, the update is installed on Device2 automatically on Thursday.",
+     "t": "Si una actualización de iPadOS está disponible el jueves a las 2 AM, se instala automáticamente en Device2 el jueves.",
      "a": "no"
     },
     {
-     "t": "If an iPadOS update becomes available on Friday at 10 PM, the update is installed on Device3 automatically on Sunday.",
+     "t": "Si una actualización de iPadOS está disponible el viernes a las 10 PM, se instala automáticamente en Device3 el domingo.",
      "a": "no"
     }
    ],
@@ -13214,38 +13214,38 @@
     {
      "label": "Paso 1",
      "options": [
-      "From the Microsoft Intune admin center, configure enrollment restrictions.",
-      "From the Enterprise CA, configure certificate managers.",
-      "Obtain the root certificate.",
-      "From the Microsoft Intune admin center, create a trusted certificate configuration profile.",
-      "From the Microsoft Intune admin center, create a PKCS certificate configuration profile."
+      "Desde el centro de administración de Intune, configurar las restricciones de inscripción.",
+      "Desde la CA empresarial, configurar los administradores de certificados.",
+      "Obtener el certificado raíz.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado de confianza.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado PKCS."
      ],
      "correct": 2
     },
     {
      "label": "Paso 2",
      "options": [
-      "From the Microsoft Intune admin center, configure enrollment restrictions.",
-      "From the Enterprise CA, configure certificate managers.",
-      "Obtain the root certificate.",
-      "From the Microsoft Intune admin center, create a trusted certificate configuration profile.",
-      "From the Microsoft Intune admin center, create a PKCS certificate configuration profile."
+      "Desde el centro de administración de Intune, configurar las restricciones de inscripción.",
+      "Desde la CA empresarial, configurar los administradores de certificados.",
+      "Obtener el certificado raíz.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado de confianza.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado PKCS."
      ],
      "correct": 3
     },
     {
      "label": "Paso 3",
      "options": [
-      "From the Microsoft Intune admin center, configure enrollment restrictions.",
-      "From the Enterprise CA, configure certificate managers.",
-      "Obtain the root certificate.",
-      "From the Microsoft Intune admin center, create a trusted certificate configuration profile.",
-      "From the Microsoft Intune admin center, create a PKCS certificate configuration profile."
+      "Desde el centro de administración de Intune, configurar las restricciones de inscripción.",
+      "Desde la CA empresarial, configurar los administradores de certificados.",
+      "Obtener el certificado raíz.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado de confianza.",
+      "Desde el centro de administración de Intune, crear un perfil de certificado PKCS."
      ],
      "correct": 4
     }
    ],
-   "pool": "Actions",
+   "pool": "Acciones",
    "manual": true
   },
   "explicacion": "El orden es: obtener el certificado raíz, crear el perfil de certificado de confianza en Intune y después el perfil PKCS que emite los certificados."
