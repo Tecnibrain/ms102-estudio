@@ -6943,7 +6943,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Una aplicación que debe autenticarse sin usuario necesita una entidad de servicio (service principal) en Entra, y el acceso se restringe con acceso condicional."
  },
  {
   "id": 193,
@@ -7108,7 +7109,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Cada ajuste de la línea base vive en su grupo: la prevención de ejecución de datos está en las opciones de Explorador de archivos y la integridad de código en Device Guard."
  },
  {
   "id": 198,
@@ -7242,7 +7244,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "En un quiosco de Edge en modo navegación pública el usuario puede abrir cualquier URL salvo que se restrinja, y se usa una sola instancia de Edge con varias pestañas."
  },
  {
   "id": 202,
@@ -7376,7 +7379,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "El bloqueo remoto está disponible en las plataformas móviles y Windows inscritos, pero no en todos los tipos de dispositivo administrados."
  },
  {
   "id": 206,
@@ -7450,7 +7454,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "La inscripción masiva se hace con un paquete de aprovisionamiento, y su token de inscripción caduca a los 90 días como máximo."
  },
  {
   "id": 208,
@@ -7521,7 +7526,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Para enviar los registros de Intune fuera del servicio se usa la Configuración de diagnóstico y se envían a un área de trabajo de Log Analytics."
  },
  {
   "id": 210,
@@ -7558,7 +7564,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Cada requisito pertenece a su sección de la política: la detección de jailbreak está en Estado del dispositivo y la contraseña en Seguridad del sistema."
  },
  {
   "id": 211,
@@ -7633,7 +7640,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "El modo de descarga (Download mode) de Optimización de entrega se configura mediante un perfil de configuración del dispositivo."
  },
  {
   "id": 213,
@@ -7661,7 +7669,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Las compilaciones que aún no son públicas (Insider) se controlan con los anillos de actualización de Windows 10 y posteriores."
  },
  {
   "id": 214,
@@ -7763,7 +7772,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Una app obligatoria se asigna como Requerida a un grupo de usuarios; si el dispositivo no está inscrito, la app debe ofrecerse como Disponible."
  },
  {
   "id": 217,
@@ -8129,7 +8139,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "El método de verificación disponible depende de lo que tenga registrado cada usuario y de los métodos habilitados en el inquilino."
  },
  {
   "id": 228,
@@ -8298,7 +8309,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "En la consulta de dispositivos, OSVersion devuelve la compilación de Windows y FileInfo permite consultar archivos y carpetas del disco."
  },
  {
   "id": 233,
@@ -8372,7 +8384,8 @@
    ],
    "pool": "Remote actions",
    "manual": true
-  }
+  },
+  "explicacion": "Nuevo comienzo (Fresh Start) reinstala Windows conservando al usuario, mientras que Retirar elimina solo los datos y directivas de la empresa."
  },
  {
   "id": 235,
@@ -8494,7 +8507,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Las reglas dinámicas de dispositivos usan propiedades del objeto, como device.deviceTrustType, para filtrar por tipo de unión."
  },
  {
   "id": 239,
@@ -8554,7 +8568,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "El orden correcto es: crear el grupo con el usuario, definir ese grupo como ámbito de usuario de MDM y después unir el dispositivo para que se inscriba solo."
  },
  {
   "id": 240,
@@ -8639,7 +8654,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Cada escenario tiene su perfil: compartido por turnos = dedicado, asignado a una persona = totalmente administrado, y uso mixto personal = perfil de trabajo en dispositivo personal."
  },
  {
   "id": 242,
@@ -8783,7 +8799,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Microsoft Tunnel for MAM exige desplegar primero Microsoft Tunnel Gateway, y solo está disponible para Android e iOS."
  },
  {
   "id": 246,
@@ -8851,7 +8868,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "La incorporación de dispositivos a Defender for Endpoint se despliega con un paquete de onboarding desde el centro de administración de Intune."
  },
  {
   "id": 248,
@@ -8929,7 +8947,8 @@
    ],
    "pool": "Enrollment settings",
    "manual": true
-  }
+  },
+  "explicacion": "Los identificadores de dispositivo corporativo (IMEI o número de serie) limitan qué equipos concretos pueden inscribirse; los administradores de inscripción permiten inscribir muchos dispositivos con una cuenta."
  },
  {
   "id": 250,
@@ -8971,7 +8990,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Un equipo Windows admite cualquier tipo de unión a Entra, mientras que un dispositivo iOS solo puede quedar registrado (no unido)."
  },
  {
   "id": 251,
@@ -9071,7 +9091,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Las reglas dinámicas combinan propiedades con -and / -or: -startsWith filtra por prefijo del nombre y deviceTrustType por el tipo de unión."
  },
  {
   "id": 254,
@@ -9202,7 +9223,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Sin infraestructura local y minimizando costes: Windows Update for Business gestionado desde Intune y Optimización de entrega para repartir el ancho de banda."
  },
  {
   "id": 258,
@@ -9652,7 +9674,8 @@
      "correct": 4
     }
    ]
-  }
+  },
+  "explicacion": "La capacidad depende del tipo de unión y de la plataforma del dispositivo: no todas las acciones están disponibles en todos."
  },
  {
   "id": 273,
@@ -9824,7 +9847,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "El orden en una PKI es: CA raíz, luego CA emisora, después el perfil de certificado de confianza (raíz) y por último el perfil SCEP que emite los certificados."
  },
  {
   "id": 277,
@@ -9861,7 +9885,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Ayuda remota (Remote Help) cubre la asistencia en pantalla y el rol de Operador de mesa de ayuda da el permiso mínimo para usarla."
  },
  {
   "id": 278,
@@ -9918,7 +9943,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Las acciones remotas disponibles dependen de la plataforma y del tipo de propiedad: recopilar diagnósticos solo está en Windows corporativo."
  },
  {
   "id": 279,
@@ -10026,7 +10052,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Para proteger un dispositivo hay que instalar la app de Defender for Endpoint; para el acceso web protegido se usa Microsoft Edge."
  },
  {
   "id": 282,
@@ -10134,7 +10161,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "La integración con Intune se activa en la configuración de Características avanzadas de Defender, y el cumplimiento se define en los ajustes de cumplimiento."
  },
  {
   "id": 285,
@@ -10173,7 +10201,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Si la regla de elevación deniega la instalación, el software no se instala, y el nivel de informes elegido determina qué datos se envían (todos los diagnósticos y elevaciones)."
  },
  {
   "id": 286,
@@ -10280,7 +10309,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Las acciones masivas admiten hasta 100 dispositivos, salvo Recopilar diagnósticos, que está limitada a 25."
  },
  {
   "id": 289,
@@ -10319,7 +10349,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "El tráfico de Intune usa los dominios *.manage.microsoft.com y *.windows.net, que deben permitirse en el proxy o el firewall."
  },
  {
   "id": 290,
