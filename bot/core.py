@@ -65,6 +65,23 @@ def send_quiz(question, options, correct_idx, explanation=None, chat=None,
     return r
 
 
+def send_poll_multi(question, options, correct, chat=None, qid=None, tema=None, st=None):
+    """Encuesta de varias respuestas. Telegram no la califica: lo hace responder.py."""
+    p = {'chat_id': chat or CHAT_ID, 'question': question[:300],
+         'options': json.dumps([o[:100] for o in options], ensure_ascii=False),
+         'is_anonymous': 'false', 'allows_multiple_answers': 'true'}
+    r = api('sendPoll', data=p)
+    if st is not None and r.get('ok'):
+        pid = ((r.get('result') or {}).get('poll') or {}).get('id')
+        if pid:
+            st['polls'][pid] = {'q': qid, 'c': sorted(correct), 'tema': tema, 'm': True}
+    return r
+
+
+def cabe_en_encuesta(options):
+    return 2 <= len(options) <= 10 and all(len(o) <= 100 for o in options)
+
+
 def deliver(q, num, total, chat=None, st=None, exam=None):
     tema = q.get('tema', '')
     stem = (q.get('stem') or '').strip()
@@ -81,13 +98,19 @@ def deliver(q, num, total, chat=None, st=None, exam=None):
                 send_photo(p, chat=chat)
                 time.sleep(0.3)
         if it['kind'] == 'multi':
-            letras = 'ABCDEFGHIJ'
-            body = '\n'.join(f'{letras[i]}. {o}' for i, o in enumerate(it['options']))
-            send_msg(f'{body}\n\n(Selecciona {len(it["correct"])})', chat=chat)
-            send_msg('Respuesta: ||' + ', '.join(letras[i] for i in it['correct']) + '||',
-                     md=True, chat=chat)
-            if expl:
-                send_msg('💡 ' + expl, chat=chat)
+            n = len(it['correct'])
+            if cabe_en_encuesta(it['options']):
+                send_poll_multi(f'Selecciona {n} opciones', it['options'], it['correct'],
+                                chat=chat, qid=q['id'], tema=tema, st=st)
+            else:
+                letras = 'ABCDEFGHIJKLMNOPQRST'
+                body = '\n'.join(f'{letras[i]}. {o}' for i, o in enumerate(it['options']))
+                send_msg(f'{body}\n\n(Selecciona {n}. Piensa tu respuesta y toca abajo para revelar)',
+                         chat=chat)
+                send_msg('Respuesta: ||' + ', '.join(letras[i] for i in it['correct']) + '||',
+                         md=True, chat=chat)
+                if expl:
+                    send_msg('💡 ' + expl, chat=chat)
         elif it['kind'] == 'yesno':
             for s in it['statements']:
                 send_quiz(s['t'][:300], ['Sí', 'No'],
@@ -120,13 +143,17 @@ def deliver(q, num, total, chat=None, st=None, exam=None):
                 send_msg(f'{header}\n\n{stem}', chat=chat)
                 send_quiz('¿Cuál es la respuesta correcta?', opts, cidx, exp_txt,
                           chat=chat, qid=q['id'], tema=tema, st=st, exam=exam)
+        elif cabe_en_encuesta(opts):
+            idx = [letters.index(L) for L in correct if L in letters]
+            send_msg(f'{header}\n\n{stem}', chat=chat)
+            send_poll_multi(f'Selecciona {len(idx)} opciones', opts, idx,
+                            chat=chat, qid=q['id'], tema=tema, st=st)
         else:
             body = f'{header}\n\n{stem}\n\n' + '\n'.join(
                 f'{o["letter"]}. {o["text"]}' for o in q['options'])
-            body += f'\n\n(Selecciona {len(correct)})'
+            body += f'\n\n(Selecciona {len(correct)}. Toca abajo para revelar)'
             send_msg(body, chat=chat)
-            reveal = 'Respuesta: ||' + ', '.join(correct) + '||'
-            send_msg(reveal, md=True, chat=chat)
+            send_msg('Respuesta: ||' + ', '.join(correct) + '||', md=True, chat=chat)
             if expl:
                 send_msg('💡 ' + expl, chat=chat)
     else:

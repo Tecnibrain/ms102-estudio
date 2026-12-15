@@ -176,13 +176,30 @@ def handle(text, chat, st):
         core.send_msg('No reconozco ese comando. Escribe /ayuda', chat=chat)
 
 
+LETRAS = 'ABCDEFGHIJKLMNOPQRST'
+
+
 def on_poll_answer(pa, st):
     pid = pa.get('poll_id')
     info = st['polls'].get(pid)
     if not info:
         return
     opts = pa.get('option_ids') or []
-    ok = bool(opts) and opts[0] == info['c']
+    if not opts:
+        return                      # el usuario retiro su voto
+    if info.get('m'):               # seleccion multiple: la calificamos nosotros
+        corr = set(info['c'])
+        ok = set(opts) == corr
+        letras = ', '.join(LETRAS[i] for i in sorted(corr))
+        core.send_msg('✅ ¡Correcto!' if ok
+                      else f'❌ Incorrecto. La respuesta correcta es: {letras}')
+        state.record(st, info.get('q'), info.get('tema'), ok)
+        q = next((x for x in core.DATA if x['id'] == info.get('q')), None)
+        if q and q.get('explicacion'):
+            core.send_msg('💡 ' + q['explicacion'])
+        del st['polls'][pid]
+        return
+    ok = opts[0] == info['c']
     state.record(st, info.get('q'), info.get('tema'), ok)
     if info.get('x') and st.get('exam'):
         st['exam']['n'] += 1
