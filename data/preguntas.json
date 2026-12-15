@@ -340,7 +340,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. La longitud del PIN de Windows Hello para empresas no se define en los métodos de autenticación de Entra, sino con un perfil de configuración de Intune (Protección de identidad) o una GPO."
  },
  {
   "id": 11,
@@ -376,7 +377,8 @@
    "q011_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Como destinatarios adicionales de una política de cumplimiento solo se pueden elegir grupos, nunca usuarios individuales como Admin1; además el grupo debe tener correo habilitado."
  },
  {
   "id": 12,
@@ -542,7 +544,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para añadir un usuario al grupo local Usuarios de Escritorio remoto en varios equipos se usa una política de protección de cuentas (pertenencia a grupos de usuarios locales)."
  },
  {
   "id": 17,
@@ -705,7 +708,8 @@
    "q021_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Solo pueden pasar a Windows 11 los equipos que cumplen los requisitos de hardware: TPM 2.0, Arranque seguro, CPU compatible, 4 GB de RAM y 64 GB de disco."
  },
  {
   "id": 22,
@@ -770,7 +774,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El acceso a las unidades locales se configura en el equipo CLIENTE: Conexión a Escritorio remoto → Recursos locales → Más → Unidades."
  },
  {
   "id": 24,
@@ -1006,7 +1011,8 @@
    "q029_ctx1.png"
   ],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La activación por suscripción exige Windows 10/11 Pro (no Home), que el dispositivo esté unido a Entra ID y que el usuario tenga licencia E3/E5."
  },
  {
   "id": 30,
@@ -1042,7 +1048,8 @@
    "q030_ctx1.png"
   ],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Una política de configuración de aplicaciones para Android Enterprise solo puede aplicarse a apps añadidas desde Managed Google Play; no a apps de otros tipos."
  },
  {
   "id": 31,
@@ -1475,7 +1482,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Pausar un anillo de actualización dura un máximo de 35 días. Del 1 de noviembre + 35 días = 6 de diciembre, cuando se reanudan solas."
  },
  {
   "id": 44,
@@ -1511,7 +1519,8 @@
    "q044_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La línea base de Microsoft Edge solo se aplica a dispositivos Windows 10/11 administrados por Intune; no es compatible con macOS, iOS ni Android."
  },
  {
   "id": 45,
@@ -2006,7 +2015,8 @@
    "q058_ctx7.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para la unión híbrida con Autopilot, el conector de Intune para Active Directory (instalado en Server1) es quien crea los objetos de equipo, así que ese derecho se concede al servidor que lo aloja."
  },
  {
   "id": 59,
@@ -2090,7 +2100,8 @@
    "q060_ctx7.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Solo puede inscribir el dispositivo quien esté dentro del ámbito de usuario de MDM de la inscripción automática; estar fuera de ese grupo impide la inscripción."
  },
  {
   "id": 61,
@@ -2157,7 +2168,8 @@
    "q062_ctx1.png"
   ],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para crear una personalización de Office en el Centro de administración de Aplicaciones Microsoft 365 hace falta el rol de Administrador global o Administrador de aplicaciones de Office."
  },
  {
   "id": 63,
@@ -2224,7 +2236,8 @@
    "q064_ctx1.png"
   ],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En Intune las aplicaciones se asignan únicamente a grupos (de usuarios o de dispositivos), nunca a usuarios individuales."
  },
  {
   "id": 65,
@@ -2329,7 +2342,8 @@
    "q067_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La actualización directa (in-place) exige la misma arquitectura y una ruta de edición válida: no se puede pasar de 32 a 64 bits ni bajar de edición."
  },
  {
   "id": 68,
@@ -2538,7 +2552,8 @@
   ],
   "context_images": [],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En MDT, las acciones previas a la instalación del sistema (como inyectar controladores) se añaden en la fase Preinstalación de la secuencia de tareas."
  },
  {
   "id": 74,
@@ -2801,7 +2816,8 @@
    "q080_ctx1.png"
   ],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Windows Autopilot requiere Windows 10/11 Pro, Enterprise o Education: las ediciones Home no son compatibles."
  },
  {
   "id": 81,
@@ -3153,7 +3169,8 @@
    "q090_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El área de trabajo está configurada para recopilar todos los eventos disponibles de los registros de Windows, por lo que se recogen todos los eventos de la tabla."
  },
  {
   "id": 91,
@@ -3220,7 +3237,8 @@
    "q092_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las ubicaciones de red (network fencing) para políticas de cumplimiento solo se admiten en dispositivos Android con administrador de dispositivos."
  },
  {
   "id": 93,
@@ -3345,7 +3363,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para impedir que los usuarios desactiven Microsoft Defender Antivirus se habilita la protección contra manipulaciones (tamper protection) desde el portal de Microsoft 365 Defender."
  },
  {
   "id": 97,
@@ -3523,7 +3542,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El modo quiosco de una sola aplicación en Android Enterprise se configura en la sección Experiencia del dispositivo del perfil de restricciones."
  },
  {
   "id": 102,
@@ -3925,7 +3945,8 @@
    "q112_ctx7.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En el servicio de Autopilot solo quedan registrados los dispositivos cuyo hash de hardware se ha cargado; haber inscrito el equipo en Intune no lo registra en Autopilot."
  },
  {
   "id": 113,
@@ -3955,7 +3976,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para aplicar políticas antivirus de Defender for Endpoint a macOS con el mínimo esfuerzo se crea desde Intune un perfil de configuración (directiva de antivirus) para esa plataforma."
  },
  {
   "id": 114,
@@ -4546,7 +4568,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un conjunto de políticas (policy set) agrupa recursos: hay que añadir la Política1 a las CONFIGURACIONES del Set1 para que se asigne siempre junto con los perfiles."
  },
  {
   "id": 129,
@@ -4618,7 +4641,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El restablecimiento de contraseña de autoservicio en la pantalla de inicio de sesión se habilita con un perfil de Configuración del dispositivo en Intune."
  },
  {
   "id": 131,
@@ -4683,7 +4707,8 @@
    "q132_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Endpoint Analytics solo analiza el rendimiento de dispositivos Windows 10/11 administrados; no admite macOS, iOS ni Android."
  },
  {
   "id": 133,
@@ -4719,7 +4744,8 @@
    "q133_ctx1.png"
   ],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Defender for Endpoint admite la incorporación de Windows, macOS y Linux, pero no todos los sistemas: comprueba la plataforma y la versión mínima de cada dispositivo."
  },
  {
   "id": 134,
@@ -4749,7 +4775,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para permitir el acceso a los datos corporativos solo desde apps compatibles con MAM se usa una política de acceso CONDICIONAL con la condición de aplicaciones cliente aprobadas."
  },
  {
   "id": 135,
@@ -4779,7 +4806,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para que el perfil afecte solo a un dispositivo hay que cambiar las ASIGNACIONES (tareas) del perfil: se excluye el otro dispositivo o se asigna a un grupo más concreto."
  },
  {
   "id": 136,
@@ -4809,7 +4837,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Lo primero es agregar App1 a Intune como aplicación de línea de negocio; después ya se puede asignar solo al grupo del departamento de finanzas."
  },
  {
   "id": 137,
@@ -4968,7 +4997,8 @@
    "q140_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El comportamiento de los dispositivos sin política asignada se cambia en Cumplimiento del dispositivo → Configuración de la política: 'Marcar los dispositivos sin política de cumplimiento asignada' = No conforme."
  },
  {
   "id": 141,
@@ -5164,7 +5194,8 @@
   ],
   "context_images": [],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La clave de producto por volumen se indica en la secuencia de tareas de MDT (paso de configuración de Windows), no en la imagen de arranque."
  },
  {
   "id": 146,
@@ -5392,7 +5423,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para ejecutar comandos de PowerShell de forma remota hay que habilitar la comunicación remota en los equipos destino con Enable-PSRemoting."
  },
  {
   "id": 152,
@@ -5422,7 +5454,8 @@
   ],
   "context_images": [],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La página de estado de inscripción (ESP) muestra el progreso de apps y perfiles y bloquea el uso del equipo hasta que todo termine de instalarse."
  },
  {
   "id": 153,
@@ -5482,7 +5515,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un estado 'Pendiente' en la unión híbrida indica que el equipo no ha podido contactar con un controlador de dominio: necesita línea de visión con el DC para completar el registro."
  },
  {
   "id": 155,
@@ -5518,7 +5552,8 @@
    "q155_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Intune puede gestionar actualizaciones en todas las plataformas que administra (Windows, iOS/iPadOS, macOS y Android), cada una con su propio tipo de directiva."
  },
  {
   "id": 156,
@@ -5551,7 +5586,8 @@
    "q156_ctx2.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En un perfil SCEP el certificado raíz que se indica es el de la CA raíz, no el de la CA subordinada ni el del servidor NDES."
  },
  {
   "id": 157,
@@ -5583,7 +5619,8 @@
    "q157_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La configuración clásica de GPO equivalente (contraseñas, bloqueo, funciones del sistema) se migra con una plantilla de Restricciones del dispositivo."
  },
  {
   "id": 158,
@@ -5879,7 +5916,8 @@
    "q165_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Intune implementa aplicaciones en Windows, iOS/iPadOS, macOS y Android, pero no en plataformas que no administra: revisa el sistema de cada dispositivo."
  },
  {
   "id": 166,
@@ -6114,7 +6152,8 @@
    "q171_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para actualizar a Windows 11 una VM necesita Generación 2 (UEFI + Arranque seguro) y TPM virtual habilitado; las de Generación 1 no cumplen."
  },
  {
   "id": 172,
@@ -6144,7 +6183,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Cortar, copiar y pegar entre apps se restringe con una política de PROTECCIÓN de aplicaciones (MAM), no con una de configuración."
  },
  {
   "id": 173,
@@ -6174,7 +6214,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El detalle de borrados y otras acciones remotas se consulta en el informe Acciones del dispositivo de Intune."
  },
  {
   "id": 174,
@@ -6204,7 +6245,8 @@
   ],
   "context_images": [],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un anillo de actualización permite escalonar despliegues: se prueba en un grupo piloto y se difiere la instalación un número de días para el resto."
  },
  {
   "id": 175,
@@ -6272,7 +6314,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La protección contra manipulaciones (tamper protection) impide que los usuarios desactiven Defender; se habilita desde el portal de Microsoft 365 Defender."
  },
  {
   "id": 177,
@@ -6302,7 +6345,8 @@
   ],
   "context_images": [],
   "tema": "Implementación de Windows",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Una imagen personalizada para implementación debe estar en formato VHD: el formato VHDX no es compatible como origen."
  },
  {
   "id": 178,
@@ -6376,7 +6420,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La incorporación (onboarding) de dispositivos a Defender for Endpoint desde Intune se hace creando una política de detección y respuesta de puntos de conexión (EDR)."
  },
  {
   "id": 180,
@@ -6406,7 +6451,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para PC en la nube con unión híbrida lo primero es crear una conexión de red de Azure (ANC), que da la línea de visión con el dominio local."
  },
  {
   "id": 181,
@@ -6443,7 +6489,8 @@
    "q181_ctx2.png"
   ],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La red virtual de la ANC debe estar en una región admitida por Windows 365 y tener conectividad con un controlador de dominio local."
  },
  {
   "id": 182,
@@ -6625,7 +6672,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Windows LAPS se despliega desde Intune con una política de protección de cuentas (Seguridad de endpoints → Protección de cuentas)."
  },
  {
   "id": 187,
@@ -6655,7 +6703,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Desde Intune, la protección contra manipulaciones que impide desactivar Defender se configura dentro de una política ANTIVIRUS de seguridad de endpoints."
  },
  {
   "id": 188,
@@ -6689,7 +6738,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Una app propia en formato APK se sube a Intune como aplicación de línea de negocio (LOB); Managed Google Play es para apps publicadas en la tienda."
  },
  {
   "id": 189,
