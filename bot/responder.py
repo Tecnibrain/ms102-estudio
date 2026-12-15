@@ -3,7 +3,7 @@
 Atiende comandos y respuestas de encuestas (se ejecuta cada 5 min por GitHub Actions).
 Sin servidor: confirma los updates con 'offset' y guarda el estado en state.json.
 """
-import sys, random, requests
+import os, sys, time, random, requests
 import core, state
 import send_daily
 
@@ -214,18 +214,7 @@ def on_poll_answer(pa, st):
     del st['polls'][pid]
 
 
-def main():
-    st = state.load()
-    r = requests.get(core.API + 'getUpdates',
-                     params={'timeout': 0, 'allowed_updates': '["message","poll_answer"]'},
-                     timeout=40).json()
-    updates = r.get('result', [])
-    if not updates:
-        print('sin novedades'); state.save(st); return
-    max_id = max(u['update_id'] for u in updates)
-    requests.get(core.API + 'getUpdates',
-                 params={'offset': max_id + 1, 'timeout': 0}, timeout=40)
-
+def procesar(updates, st):
     for u in updates:
         if 'poll_answer' in u:
             on_poll_answer(u['poll_answer'], st)
@@ -238,9 +227,43 @@ def main():
         if chat != str(core.CHAT_ID):
             continue
         if text.startswith('/'):
-            print('comando:', text)
+            print('comando:', text, flush=True)
             handle(text, chat, st)
+
+
+def main():
+    """Long polling: espera mensajes en tiempo real durante unos minutos.
+
+    El cron de GitHub Actions no es puntual (descarta las programaciones muy
+    frecuentes), asi que en vez de una pasada suelta cada 5 min, cada ejecucion
+    se queda escuchando y responde al instante mientras dura.
+    """
+    minutos = int(os.environ.get('RESPONDER_MINUTES', '10'))
+    fin = time.time() + minutos * 60
+    st = state.load()
+    offset = None
+    atendidos = 0
+    while time.time() < fin:
+        espera = max(1, min(50, int(fin - time.time())))
+        try:
+            r = requests.get(core.API + 'getUpdates',
+                             params={'timeout': espera, 'offset': offset,
+                                     'allowed_updates': '["message","poll_answer"]'},
+                             timeout=espera + 15).json()
+        except requests.exceptions.ReadTimeout:
+            continue
+        updates = r.get('result', [])
+        if not updates:
+            continue
+        offset = max(u['update_id'] for u in updates) + 1
+        procesar(updates, st)
+        atendidos += len(updates)
+        state.save(st)
+    if offset is not None:          # confirmar lo ya procesado
+        requests.get(core.API + 'getUpdates',
+                     params={'offset': offset, 'timeout': 0}, timeout=30)
     state.save(st)
+    print(f'escuchando {minutos} min | updates atendidos: {atendidos}', flush=True)
 
 
 if __name__ == '__main__':

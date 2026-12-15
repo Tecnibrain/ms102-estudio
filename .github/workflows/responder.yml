@@ -2,7 +2,9 @@ name: Responder comandos MD-102
 
 on:
   schedule:
-    - cron: '*/5 * * * *'   # cada 5 min (gratis e ilimitado en repos públicos)
+    # GitHub descarta los cron muy frecuentes: con */5 solo corria ~2 veces
+    # al dia. A 15 min si los respeta, y cada ejecucion escucha 12 min seguidos.
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +17,7 @@ concurrency:
 jobs:
   responder:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +29,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WEB_URL: ${{ vars.WEB_URL }}
+          RESPONDER_MINUTES: '12'
         run: python bot/responder.py
       - name: Guardar progreso
         run: |

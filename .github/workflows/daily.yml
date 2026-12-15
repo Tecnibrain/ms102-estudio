@@ -29,6 +29,14 @@ jobs:
           DAILY_COUNT: '3'
           WEB_URL: ${{ vars.WEB_URL }}
         run: python bot/send_daily.py
+      - name: Atender comandos pendientes
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WEB_URL: ${{ vars.WEB_URL }}
+          RESPONDER_MINUTES: '2'
+        run: python bot/responder.py
+
       - name: Guardar estado
         run: |
           if ! git diff --quiet bot/; then
