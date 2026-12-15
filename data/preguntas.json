@@ -3823,7 +3823,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "El modo auditoría registra lo que habría bloqueado sin impedirlo, útil para probar antes de aplicar; desactivar la regla la deja sin efecto."
  },
  {
   "id": 109,
@@ -3882,7 +3883,8 @@
     }
    ],
    "pool": "Actions"
-  }
+  },
+  "explicacion": "Para migrar una GPO a Intune: crear el perfil de configuración, configurar los ajustes de Plantillas administrativas y por último asignarlo a un grupo."
  },
  {
   "id": 110,
@@ -4056,7 +4058,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Las acciones remotas se diferencian por lo que conservan: una conserva los datos y la frase de contraseña, mientras que otras eliminan los datos y las directivas."
  },
  {
   "id": 115,
@@ -4096,7 +4099,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Una actualización in-place usa la secuencia 'Standard Client Upgrade' y requiere el sistema operativo importado como archivo .wim de instalación."
  },
  {
   "id": 116,
@@ -4166,7 +4170,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Microsoft Authenticator cubre el uso general sin coste añadido; las llaves FIDO2 se reservan para escenarios de alta seguridad o sin teléfono."
  },
  {
   "id": 118,
@@ -4205,7 +4210,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "El inicio condicional (conditional launch) bloquea el uso de la app según condiciones, y los requisitos de acceso definen el PIN o código alfanumérico."
  },
  {
   "id": 119,
@@ -4274,7 +4280,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Las reglas personalizadas del firewall de Defender se crean desde el centro de administración de Intune con un perfil de Protección de endpoints."
  },
  {
   "id": 121,
@@ -4351,7 +4358,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Las restricciones de inscripción limitan qué plataformas y versiones pueden inscribirse, y las categorías de dispositivo permiten añadirlos automáticamente a grupos."
  },
  {
   "id": 123,
@@ -4403,7 +4411,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Cada plataforma usa su propio cifrado: BitLocker en Windows y FileVault en macOS; para gestionarlo con mínimo privilegio basta el rol de gestor de políticas y perfiles."
  },
  {
   "id": 124,
@@ -4500,7 +4509,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Para exportar datos sin procesar de Intune hay que tener suscripción de Azure, crear el área de trabajo de Log Analytics y luego añadir la configuración de diagnóstico."
  },
  {
   "id": 126,
@@ -4541,7 +4551,8 @@
    ],
    "pool": "Tools",
    "manual": true
-  }
+  },
+  "explicacion": "Intune administra macOS de forma nativa, pero para servidores Linux se recurre a herramientas de configuración externas como Ansible."
  },
  {
   "id": 127,
@@ -4645,7 +4656,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "La Optimización de entrega solo comparte entre equipos del mismo grupo (por defecto, la misma subred o el mismo sitio de AD)."
  },
  {
   "id": 130,
@@ -4705,7 +4717,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Las métricas de línea base pertenecen a Endpoint Analytics, que exige un mínimo de dispositivos incorporados para calcularlas."
  },
  {
   "id": 132,
@@ -4925,7 +4938,8 @@
     }
    ],
    "pool": "Intune Features"
-  }
+  },
+  "explicacion": "Las políticas de configuración de aplicaciones solo existen para iOS y Android; en Windows la configuración equivalente se hace con un perfil de configuración del dispositivo."
  },
  {
   "id": 138,
@@ -4999,7 +5013,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Las apps Win32 se empaquetan con la Microsoft Win32 Content Prep Tool, que genera un archivo con extensión .intunewin."
  },
  {
   "id": 140,
@@ -5070,7 +5085,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Autopilot se gestiona desde el centro de administración de Intune y para registrar un equipo hace falta su número de serie y su hash de hardware."
  },
  {
   "id": 142,
@@ -5200,7 +5216,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Para añadir un paquete de características a WinPE: copiarlo a la carpeta Tools, referenciarlo en las propiedades de Windows PE y actualizar el recurso compartido para regenerar la imagen."
  },
  {
   "id": 145,
@@ -5272,7 +5289,8 @@
    ],
    "pool": "Features",
    "manual": true
-  }
+  },
+  "explicacion": "La conexión con Intune es la que permite exigir cumplimiento al dispositivo, mientras que las reglas ASR son las que bloquean scripts sospechosos."
  },
  {
   "id": 147,
@@ -5313,7 +5331,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Sin perfiles de selección ni detección PnP hay que indicar la carpeta manualmente en la tarea Inyectar controladores, dentro de la fase de Preinstalación."
  },
  {
   "id": 148,
@@ -5352,7 +5371,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "CustomSettings.ini es el archivo de MDT donde se definen las propiedades de la implementación y se omiten pantallas del asistente."
  },
  {
   "id": 149,
@@ -5394,7 +5414,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Para dar acceso remoto se añade la cuenta al grupo local 'Remote Desktop Users', y una cuenta de Entra se escribe con el prefijo AzureAD\\."
  },
  {
   "id": 150,
@@ -5695,7 +5716,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "La frecuencia de comprobación de cumplimiento depende de la plataforma: Windows se evalúa con más frecuencia al inicio que iOS."
  },
  {
   "id": 159,
@@ -5809,7 +5831,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Borrar (Wipe) sirve en cualquier plataforma inscrita, pero los datos de inscripción y el usuario asociado solo se conservan en los escenarios que mantienen el registro."
  },
  {
   "id": 162,
@@ -6026,7 +6049,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "El rendimiento de los dispositivos se evalúa con Endpoint Analytics y se consulta desde el centro de administración de Intune."
  },
  {
   "id": 168,
@@ -6119,7 +6143,8 @@
     }
    ],
    "pool": "Options"
-  }
+  },
+  "explicacion": "Un PC en la nube con unión híbrida necesita ese tipo de unión, una conexión de red de Azure que llegue al dominio y una licencia Enterprise."
  },
  {
   "id": 170,
@@ -6158,7 +6183,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Windows Admin Center puede administrar equipos con WinRM habilitado y alcanzables por red; los que no cumplen esos requisitos quedan fuera."
  },
  {
   "id": 171,
@@ -6322,7 +6348,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Los eventos se centralizan en un área de trabajo de Log Analytics y en cada equipo hay que instalar el agente de Azure Monitor."
  },
  {
   "id": 176,
@@ -6424,7 +6451,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "La unión híbrida con Autopilot requiere instalar el conector de Intune para Active Directory y dirigirlo a la unidad organizativa donde se crearán los equipos."
  },
  {
   "id": 179,
@@ -6571,7 +6599,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Primero se crea la política de cumplimiento, luego la plantilla de mensaje de notificación desde Políticas de cumplimiento y por último se asigna al grupo."
  },
  {
   "id": 183,
@@ -6613,7 +6642,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Windows Hello para empresas se configura con la plantilla Protección de identidad, y SmartScreen con la de Protección de endpoints."
  },
  {
   "id": 184,
