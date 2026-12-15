@@ -6769,7 +6769,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Toda app Win32 debe empaquetarse primero al formato .intunewin con la Microsoft Win32 Content Prep Tool antes de subirla a Intune."
  },
  {
   "id": 190,
@@ -6906,7 +6907,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Ningún rol integrado cubre exactamente esos permisos con mínimo privilegio, así que se crea un rol PERSONALIZADO de Intune con solo los permisos necesarios."
  },
  {
   "id": 194,
@@ -6936,7 +6938,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un despliegue de Microsoft 365 Apps no permite excluir productos por usuario: hace falta una implementación distinta por cada combinación de aplicaciones (aquí tres)."
  },
  {
   "id": 195,
@@ -6966,7 +6969,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Los problemas de inscripción aparecen en los registros OPERATIVOS que Intune envía a Log Analytics; los de auditoría registran cambios administrativos."
  },
  {
   "id": 196,
@@ -6996,7 +7000,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En un perfil de restricciones de Android Enterprise, las ventanas de mantenimiento para actualizaciones del sistema están en la sección General."
  },
  {
   "id": 197,
@@ -7063,7 +7068,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para forzar que solo se usen aplicaciones de Microsoft (aprobadas) se crea una política de acceso condicional que exija app cliente aprobada o protección de apps."
  },
  {
   "id": 199,
@@ -7093,7 +7099,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "En Windows, las políticas de protección de aplicaciones (MAM) solo se admiten en Microsoft Edge; el resto de apps de Office no están soportadas en esa plataforma."
  },
  {
   "id": 200,
@@ -7123,7 +7130,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para desbloquear un complemento concreto sin desactivar la regla se añaden exclusiones por regla de ASR en el propio perfil."
  },
  {
   "id": 201,
@@ -7194,7 +7202,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las reglas de limpieza del dispositivo eliminan automáticamente de Intune los dispositivos que llevan X días sin registrarse."
  },
  {
   "id": 203,
@@ -7228,7 +7237,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El estado de cumplimiento se evalúa en Condiciones → Filtrar dispositivos, usando una regla sobre la propiedad de cumplimiento del dispositivo."
  },
  {
   "id": 204,
@@ -7400,7 +7410,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El nivel de automatización (remediación) de AIR se define por grupo de DISPOSITIVOS en Defender for Endpoint, no por grupo de seguridad."
  },
  {
   "id": 209,
@@ -7513,7 +7524,8 @@
    "q211_ctx1.png"
   ],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las políticas de configuración de aplicaciones son por plataforma: con dispositivos Android e iOS hacen falta dos (una por cada sistema)."
  },
  {
   "id": 212,
@@ -7640,7 +7652,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un equipo de grupo de trabajo se une a Entra ID desde la app Configuración → Cuentas → Acceder al trabajo o escuela; netdom y Administración de equipos no sirven."
  },
  {
   "id": 216,
@@ -7710,7 +7723,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Con licencias M365 E5 y equipos unidos a Entra, la Activación por suscripción actualiza de Pro a Enterprise sin reinstalar ni tocar los equipos."
  },
  {
   "id": 218,
@@ -7740,7 +7754,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Microsoft 365 Apps se despliega agregándolo en Intune como aplicación del tipo 'Aplicaciones de Microsoft 365 para Windows 10 y posteriores'."
  },
  {
   "id": 219,
@@ -7770,7 +7785,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Cuando falla la instalación de una app obligatoria, Intune la reintenta automáticamente en las siguientes 24 horas (tres intentos), es decir, al día siguiente."
  },
  {
   "id": 220,
@@ -7806,7 +7822,8 @@
    "q220_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La Política de nube para Microsoft 365 se aplica al USUARIO que inicia sesión en las apps de Microsoft 365, sin importar el dispositivo ni si está unido a Entra."
  },
  {
   "id": 221,
@@ -7867,7 +7884,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La protección contra manipulaciones es lo que impide desactivar Defender, y se habilita desde el portal de Microsoft Defender."
  },
  {
   "id": 223,
@@ -7969,7 +7987,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las actualizaciones del sistema operativo de Android Enterprise corporativo se gestionan con un perfil de configuración del tipo Actualizaciones del sistema."
  },
  {
   "id": 226,
@@ -7995,7 +8014,8 @@
   ],
   "context_images": [],
   "tema": "Aplicaciones y protección de endpoints",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El orden se fuerza con las DEPENDENCIAS: en la configuración de implementación de App2 se declara App1 como dependencia, para que se instale antes."
  },
  {
   "id": 227,
@@ -8073,7 +8093,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La tabla WindowsQfe de la consulta de dispositivos contiene las actualizaciones rápidas (hotfix/parches) instaladas en el equipo."
  },
  {
   "id": 229,
@@ -8103,7 +8124,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Ayuda remota (Remote Help) se despliega como aplicación Win32 de Windows desde Intune, que es la vía con menos esfuerzo."
  },
  {
   "id": 230,
@@ -8135,7 +8157,8 @@
    "q230_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La consulta de dispositivos (Device query) solo funciona en dispositivos Windows 10/11 administrados por Intune e incorporados a Endpoint Analytics."
  },
  {
   "id": 231,
@@ -8165,7 +8188,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La consulta de dispositivos se apoya en el inventario de Endpoint Analytics: primero hay que incorporar los dispositivos a Análisis de puntos de conexión."
  },
  {
   "id": 232,
@@ -8234,7 +8258,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Cloud PKI necesita dos perfiles: uno de certificado raíz de confianza y otro SCEP (o PKCS) que emite el certificado de usuario."
  },
  {
   "id": 234,
@@ -8307,7 +8332,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El almacén de datos de Intune (Data Warehouse) se consume mediante su fuente OData, y el informe se construye con Microsoft Power BI."
  },
  {
   "id": 236,
@@ -8337,7 +8363,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para cualquier escenario de Android Enterprise, incluida la inscripción sin intervención (zero-touch), lo primero es vincular la cuenta de Managed Google Play a Intune."
  },
  {
   "id": 237,
@@ -8367,7 +8394,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La opción 'Administradores locales del dispositivo unido a Microsoft Entra' añade automáticamente ese grupo al grupo de administradores locales al unir el equipo."
  },
  {
   "id": 238,
@@ -8573,7 +8601,8 @@
    "q242_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La consulta de dispositivos requiere Windows 10/11 administrado por Intune; no está disponible en macOS, iOS ni Android."
  },
  {
   "id": 243,
@@ -8603,7 +8632,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La consulta de dispositivos viene en el complemento Intune Advanced Analytics; comprarlo por separado cuesta menos que la Intune Suite completa."
  },
  {
   "id": 244,
@@ -8639,7 +8669,8 @@
    "q244_ctx1.png"
   ],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La gestión de privilegios de endpoints (EPM) solo admite dispositivos Windows 10/11 unidos a Entra o híbridos e inscritos en Intune."
  },
  {
   "id": 245,
@@ -8712,7 +8743,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Cualquier inscripción de dispositivos Apple (incluido Apple Configurator) exige primero un certificado push MDM de Apple en Intune."
  },
  {
   "id": 247,
@@ -8899,7 +8931,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Quién puede unir dispositivos al inquilino se limita en Entra → Dispositivos → Configuración del dispositivo ('Los usuarios pueden unir dispositivos': Seleccionados)."
  },
  {
   "id": 252,
@@ -8929,7 +8962,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Un dispositivo solo REGISTRADO (BYOD) obtiene autenticación con SSO a recursos en la nube; para exigir cumplimiento, actualizaciones o cifrado hace falta unirlo e inscribirlo."
  },
  {
   "id": 253,
@@ -8997,7 +9031,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Para buscar una palabra dentro del nombre se usa el operador -contains sin comodines: (device.displayName -contains \"Marketing\")."
  },
  {
   "id": 255,
@@ -9027,7 +9062,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "La inscripción automática al unirse a Entra se activa configurando el ámbito de usuario de MDM en Entra → Movilidad (MDM y MAM)."
  },
  {
   "id": 256,
@@ -9049,7 +9085,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Sí. En Android, el usuario registra el dispositivo en el inquilino iniciando sesión desde la app Portal de empresa de Intune."
  },
  {
   "id": 257,
@@ -9117,7 +9154,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. Entra Connect sincroniza identidades del Active Directory local; no registra dispositivos Android."
  },
  {
   "id": 259,
@@ -9139,7 +9177,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. Microsoft Authenticator sirve para MFA y acceso sin contraseña, no para registrar un dispositivo Android en el inquilino."
  },
  {
   "id": 260,
@@ -9196,7 +9235,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. El rol de Administrador de la mesa de ayuda de Entra no otorga el permiso de Intune necesario para rotar claves de BitLocker."
  },
  {
   "id": 262,
@@ -9218,7 +9258,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Sí. El rol Operador de la mesa de ayuda de INTUNE incluye el permiso de acciones remotas para rotar la clave de recuperación de BitLocker."
  },
  {
   "id": 263,
@@ -9240,7 +9281,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. El rol Endpoint Security Manager gestiona directivas de seguridad, pero no incluye la acción remota de rotar claves de BitLocker."
  },
  {
   "id": 264,
@@ -9262,7 +9304,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "No. Un navegador como Chrome no registra el dispositivo en el inquilino; hace falta el Portal de empresa."
  },
  {
   "id": 265,
@@ -9296,7 +9339,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las tareas de seguridad en Intune provienen de las recomendaciones de vulnerabilidades, así que primero hay que integrar Intune con Defender for Endpoint."
  },
  {
   "id": 266,
@@ -9330,7 +9374,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Las restricciones por fabricante del dispositivo en la inscripción solo existen para Android."
  },
  {
   "id": 267,
@@ -9395,7 +9440,8 @@
   ],
   "context_images": [],
   "tema": "Administración de dispositivos con Intune",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "Los ajustes de Optimización de entrega (origen de descarga y límite de ancho de banda) se configuran con un perfil de configuración del dispositivo."
  },
  {
   "id": 269,
@@ -9460,7 +9506,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "dsregcmd /status muestra el estado de unión del dispositivo y si tiene un token de actualización principal (PRT) válido."
  },
  {
   "id": 271,
@@ -9490,7 +9537,8 @@
   ],
   "context_images": [],
   "tema": "Identidad y cumplimiento normativo",
-  "answer_images": []
+  "answer_images": [],
+  "explicacion": "El registro en Entra (Entra registered) da SSO desde dispositivos personales con el mínimo control de la organización; unirlos daría control total."
  },
  {
   "id": 272,
