@@ -97,9 +97,9 @@
     {
      "label": "DEP",
      "options": [
-      "Protección de cuentas",
+      "Protección de cuentas (Account protection)",
       "Control de aplicaciones y navegador",
-      "Seguridad del dispositivo",
+      "Seguridad del dispositivo (Device security)",
       "Protección antivirus y contra amenazas"
      ],
      "correct": 1
@@ -107,9 +107,9 @@
     {
      "label": "ASLR obligatorio",
      "options": [
-      "Protección de cuentas",
+      "Protección de cuentas (Account protection)",
       "Control de aplicaciones y navegador",
-      "Seguridad del dispositivo",
+      "Seguridad del dispositivo (Device security)",
       "Protección antivirus y contra amenazas"
      ],
      "correct": 1
@@ -231,20 +231,20 @@
     {
      "label": "User1",
      "options": [
-      "Administrador global",
-      "Administrador de la mesa de ayuda",
-      "Administrador de seguridad",
-      "Administrador de usuarios"
+      "Administrador global (Global Administrator)",
+      "Administrador de la mesa de ayuda (Helpdesk Administrator)",
+      "Administrador de seguridad (Security Administrator)",
+      "Administrador de usuarios (User Administrator)"
      ],
      "correct": 3
     },
     {
      "label": "User2",
      "options": [
-      "Administrador global",
-      "Administrador de la mesa de ayuda",
-      "Administrador de seguridad",
-      "Administrador de usuarios"
+      "Administrador global (Global Administrator)",
+      "Administrador de la mesa de ayuda (Helpdesk Administrator)",
+      "Administrador de seguridad (Security Administrator)",
+      "Administrador de usuarios (User Administrator)"
      ],
      "correct": 1
     }
@@ -636,16 +636,16 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Modo de implementación",
-    "Unir a Azure AD como",
+    "Modo de implementación (Deployment mode)",
+    "Unir a Azure AD como (Join to Azure AD as)",
     "Términos de licencia del software de Microsoft",
-    "Configuración de privacidad",
-    "Ocultar opciones de cambio de cuenta",
-    "Tipo de cuenta de usuario",
-    "Permitir implementación preaprovisionada",
+    "Configuración de privacidad (Privacy settings)",
+    "Ocultar opciones de cambio de cuenta (Hide change account options)",
+    "Tipo de cuenta de usuario (User account type)",
+    "Permitir implementación preaprovisionada (Allow pre-provisioned deployment)",
     "Idioma (Región)",
     "Configurar el teclado automáticamente",
-    "Aplicar plantilla de nombre de dispositivo"
+    "Aplicar plantilla de nombre de dispositivo (Apply device name template)"
    ],
    "correct": [
     0,
@@ -1143,21 +1143,21 @@
    "kind": "multi",
    "options": [
     "App Store",
-    "Red móvil y conectividad",
-    "Nube y almacenamiento",
+    "Red móvil y conectividad (Cellular and connectivity)",
+    "Nube y almacenamiento (Cloud and Storage)",
     "Cloud Printer",
-    "Panel de control y Configuración",
-    "Pantalla",
+    "Panel de control y Configuración (Control Panel and Settings)",
+    "Pantalla (Display)",
     "General",
-    "Experiencia de pantalla bloqueada",
-    "Mensajería",
+    "Experiencia de pantalla bloqueada (Locked Screen Experience)",
+    "Mensajería (Messaging)",
     "Microsoft Edge Browser",
-    "Proxy de red",
-    "Contraseña",
-    "Personalización",
-    "Impresora",
-    "Privacidad",
-    "Proyección"
+    "Proxy de red (Network proxy)",
+    "Contraseña (Password)",
+    "Personalización (Personalization)",
+    "Impresora (Printer)",
+    "Privacidad (Privacy)",
+    "Proyección (Projection)"
    ],
    "correct": [
     7,
@@ -1214,16 +1214,16 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Enterprise mensual",
-    "Configuración de dispositivos",
-    "Gestión de directivas",
+    "Enterprise mensual (Monthly Enterprise)",
+    "Configuración de dispositivos (Device Configuration)",
+    "Gestión de directivas (Policy Management)",
     "Gestión de novedades",
-    "Estado de las aplicaciones",
-    "Estado de actualizaciones de seguridad",
-    "Sincronización de OneDrive",
-    "Estado del servicio",
-    "Inventario",
-    "Configuración inicial"
+    "Estado de las aplicaciones (Apps Health)",
+    "Estado de actualizaciones de seguridad (Security Update Status)",
+    "Sincronización de OneDrive (OneDrive Sync)",
+    "Estado del servicio (Service Health)",
+    "Inventario (Inventory)",
+    "Configuración inicial (Setup)"
    ],
    "correct": [
     1,
@@ -1282,13 +1282,13 @@
    "kind": "multi",
    "options": [
     "Antivirus",
-    "Cifrado de disco",
+    "Cifrado de disco (Disk encryption)",
     "Firewall",
-    "Detección y respuesta de endpoints",
-    "Reducción de la superficie de ataque",
-    "Protección de cuentas",
-    "Cumplimiento del dispositivo",
-    "Acceso condicional"
+    "Detección y respuesta de endpoints (Endpoint detection and response)",
+    "Reducción de la superficie de ataque (Attack surface reduction)",
+    "Protección de cuentas (Account protection)",
+    "Cumplimiento del dispositivo (Device compliance)",
+    "Acceso condicional (Conditional access)"
    ],
    "correct": [
     0,
@@ -1349,9 +1349,9 @@
     {
      "label": "Los equipos con macOS deben tener FileVault habilitado",
      "options": [
-      "Protección de cuentas",
+      "Protección de cuentas (Account protection)",
       "Attack surface reduction (ASR)",
-      "Cifrado de disco",
+      "Cifrado de disco (Disk encryption)",
       "Detección y respuesta de endpoints (EDR)"
      ],
      "correct": 2
@@ -1359,9 +1359,9 @@
     {
      "label": "Los equipos con Windows 10 deben tener Microsoft Defender Application Control y Credential Guard habilitados",
      "options": [
-      "Protección de cuentas",
+      "Protección de cuentas (Account protection)",
       "Attack surface reduction (ASR)",
-      "Cifrado de disco",
+      "Cifrado de disco (Disk encryption)",
       "Detección y respuesta de endpoints (EDR)"
      ],
      "correct": 1
@@ -1734,7 +1734,7 @@
       "7 días",
       "10 días",
       "13 días",
-      "Sin efecto"
+      "Sin efecto (No effect)"
      ],
      "correct": 0
     },
@@ -1745,7 +1745,7 @@
       "7 días",
       "10 días",
       "13 días",
-      "Sin efecto"
+      "Sin efecto (No effect)"
      ],
      "correct": 4
     }
@@ -1771,7 +1771,7 @@
     "Microsoft Defender Application Guard",
     "Microsoft Defender Firewall",
     "Microsoft Defender SmartScreen",
-    "Cifrado de Windows",
+    "Cifrado de Windows (Windows Encryption)",
     "Microsoft Defender Exploit Guard",
     "Microsoft Defender Application Control",
     "Microsoft Defender Credential Guard",
@@ -1920,9 +1920,9 @@
     {
      "label": "",
      "options": [
-      "Política de cumplimiento",
-      "Política de acceso condicional",
-      "Política de restricción de dispositivos"
+      "Política de cumplimiento (Compliance policy)",
+      "Política de acceso condicional (Conditional Access policy)",
+      "Política de restricción de dispositivos (Device restriction policy)"
      ],
      "correct": 2
     }
@@ -2506,16 +2506,16 @@
     {
      "label": "Mostrar el progreso de las implementaciones de aplicaciones y perfiles",
      "options": [
-      "Página de estado de inscripción",
-      "Perfiles de implementación"
+      "Página de estado de inscripción (Enrollment Status Page)",
+      "Perfiles de implementación (Deployment Profiles)"
      ],
      "correct": 0
     },
     {
      "label": "Unir los dispositivos a Azure AD",
      "options": [
-      "Página de estado de inscripción",
-      "Perfiles de implementación"
+      "Página de estado de inscripción (Enrollment Status Page)",
+      "Perfiles de implementación (Deployment Profiles)"
      ],
      "correct": 1
     }
@@ -3049,9 +3049,9 @@
     {
      "label": "Requisito 1",
      "options": [
-      "Una política de acceso condicional",
-      "Una política de cumplimiento del dispositivo",
-      "Un perfil de configuración del dispositivo"
+      "Una política de acceso condicional (A conditional access policy)",
+      "Una política de cumplimiento del dispositivo (A device compliance policy)",
+      "Un perfil de configuración del dispositivo (A device configuration profile)"
      ],
      "correct": 0
     },
@@ -3059,8 +3059,8 @@
      "label": "Requisito 2",
      "options": [
       "Una política de acceso condicional",
-      "Una política de cumplimiento del dispositivo",
-      "Un perfil de configuración del dispositivo"
+      "Una política de cumplimiento del dispositivo (A device compliance policy)",
+      "Un perfil de configuración del dispositivo (A device configuration profile)"
      ],
      "correct": 1
     }
@@ -3087,20 +3087,20 @@
     {
      "label": "",
      "options": [
-      "Operador de la mesa de ayuda",
-      "Administrador de roles de Intune",
-      "Administrador del servicio Intune",
-      "Administrador de directivas y perfiles"
+      "Operador de la mesa de ayuda (Help Desk Operator)",
+      "Administrador de roles de Intune (Intune Role Administrator)",
+      "Administrador del servicio Intune (Intune Service Administrator)",
+      "Administrador de directivas y perfiles (Policy and Profile Manager)"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Operador de la mesa de ayuda",
-      "Administrador de roles de Intune",
-      "Administrador del servicio Intune",
-      "Administrador de directivas y perfiles"
+      "Operador de la mesa de ayuda (Help Desk Operator)",
+      "Administrador de roles de Intune (Intune Role Administrator)",
+      "Administrador del servicio Intune (Intune Service Administrator)",
+      "Administrador de directivas y perfiles (Policy and Profile Manager)"
      ],
      "correct": 0
     }
@@ -3359,16 +3359,16 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Dispositivos",
-    "Identidades",
-    "Gestión de vulnerabilidades",
+    "Dispositivos (Devices)",
+    "Identidades (Identities)",
+    "Gestión de vulnerabilidades (Vulnerability management)",
     "Configuration management",
     "Correo y colaboración",
     "Cloud apps",
-    "Informes",
-    "Auditoría",
-    "Estado",
-    "Permisos y roles",
+    "Informes (Reports)",
+    "Auditoría (Audit)",
+    "Estado (Health)",
+    "Permisos y roles (Permissions & roles)",
     "Configuración"
    ],
    "correct": [
@@ -3501,10 +3501,10 @@
     {
      "label": "",
      "options": [
-      "Política de configuración de aplicaciones",
-      "Política de protección de aplicaciones",
-      "Política de cumplimiento",
-      "Perfil de configuración"
+      "Política de configuración de aplicaciones (App configuration policy)",
+      "Política de protección de aplicaciones (App protection policy)",
+      "Política de cumplimiento (Compliance policy)",
+      "Perfil de configuración (Configuration profile)"
      ],
      "correct": 3
     },
@@ -3514,7 +3514,7 @@
       "Certificado de par de claves públicas (PKCS) importado",
       "Certificado de par de claves públicas (PKCS)",
       "Simple Certificate Enrollment Protocol (SCEP) certificate",
-      "Certificado de confianza"
+      "Certificado de confianza (Trusted certificate)"
      ],
      "correct": 3
     }
@@ -3676,8 +3676,8 @@
      "options": [
       "Delivery optimization",
       "Restricciones del dispositivo.",
-      "Protección de endpoints",
-      "Protección de identidad"
+      "Protección de endpoints (Endpoint protection)",
+      "Protección de identidad (Identity protection)"
      ],
      "correct": 1
     },
@@ -3685,9 +3685,9 @@
      "label": "",
      "options": [
       "Delivery optimization",
-      "Restricciones del dispositivo",
+      "Restricciones del dispositivo (Device restriction)",
       "Protección de endpoints",
-      "Protección de identidad"
+      "Protección de identidad (Identity protection)"
      ],
      "correct": 3
     }
@@ -3714,8 +3714,8 @@
     {
      "label": "Dispositivos Windows 11 administrados con Configuration Manager",
      "options": [
-      "Cogestión",
-      "Inscripción de usuario",
+      "Cogestión (Co-management)",
+      "Inscripción de usuario (User enrollment)",
       "Windows Autopilot"
      ],
      "correct": 0
@@ -3725,7 +3725,7 @@
      "options": [
       "Apple Configurator",
       "Inscripción automatizada de dispositivos (ADE)",
-      "Inscripción de usuario"
+      "Inscripción de usuario (User enrollment)"
      ],
      "correct": 2
     }
@@ -3823,20 +3823,20 @@
     {
      "label": "",
      "options": [
-      "Modo auditoría",
-      "Bloquear",
-      "Deshabilitar",
-      "Advertir"
+      "Modo auditoría (Audit mode)",
+      "Bloquear (Block)",
+      "Deshabilitar (Disable)",
+      "Advertir (Warn)"
      ],
      "correct": 0
     },
     {
      "label": "",
      "options": [
-      "Modo auditoría",
-      "Bloquear",
-      "Deshabilitar",
-      "Advertir"
+      "Modo auditoría (Audit mode)",
+      "Bloquear (Block)",
+      "Deshabilitar (Disable)",
+      "Advertir (Warn)"
      ],
      "correct": 2
     }
@@ -4172,7 +4172,7 @@
      "options": [
       "Llaves de seguridad FIDO2",
       "Microsoft Authenticator",
-      "Pase de acceso temporal",
+      "Pase de acceso temporal (Temporary Access Pass)",
       "Windows Hello para empresas"
      ],
      "correct": 1
@@ -4182,7 +4182,7 @@
      "options": [
       "Llaves de seguridad FIDO2",
       "Microsoft Authenticator",
-      "Pase de acceso temporal",
+      "Pase de acceso temporal (Temporary Access Pass)",
       "Windows Hello para empresas"
      ],
      "correct": 0
@@ -4210,20 +4210,20 @@
     {
      "label": "Impedir que los usuarios usen Outlook",
      "options": [
-      "Requisitos de acceso",
+      "Requisitos de acceso (Access requirements)",
       "Conditional launch",
-      "Protección de datos",
-      "Ámbito"
+      "Protección de datos (Data protection)",
+      "Ámbito (Scope)"
      ],
      "correct": 1
     },
     {
      "label": "Exigir a los usuarios un código alfanumérico para acceder a Outlook",
      "options": [
-      "Requisitos de acceso",
+      "Requisitos de acceso (Access requirements)",
       "Conditional launch",
-      "Protección de datos",
-      "Ámbito"
+      "Protección de datos (Data protection)",
+      "Ámbito (Scope)"
      ],
      "correct": 0
     }
@@ -4281,9 +4281,9 @@
     {
      "label": "",
      "options": [
-      "Portal de cumplimiento de Microsoft Purview",
-      "Aplicación Seguridad de Windows",
-      "Centro de administración de Microsoft Intune"
+      "Portal de cumplimiento de Microsoft Purview (Microsoft Purview compliance portal)",
+      "Aplicación Seguridad de Windows (Windows Security app)",
+      "Centro de administración de Microsoft Intune (Microsoft Intune admin center)"
      ],
      "correct": 2
     },
@@ -4292,7 +4292,7 @@
      "options": [
       "Una directiva de Azure",
       "Un perfil de configuración de Protección de endpoints",
-      "Una política de cumplimiento de dispositivos de Intune",
+      "Una política de cumplimiento de dispositivos de Intune (An Intune device compliance policy)",
       "Un perfil de configuración de Restricciones del dispositivo"
      ],
      "correct": 1
@@ -4354,24 +4354,24 @@
     {
      "label": "Qué plataformas y versiones pueden inscribirse en Microsoft Intune",
      "options": [
-      "Inscripción de Android",
-      "Inscripción de Apple",
-      "Identificadores de dispositivo corporativo",
-      "Categorías de dispositivo",
-      "Restricciones de inscripción",
-      "Inscripción de Windows"
+      "Inscripción de Android (Android enrollment)",
+      "Inscripción de Apple (Apple enrollment)",
+      "Identificadores de dispositivo corporativo (Corporate device identifiers)",
+      "Categorías de dispositivo (Device categories)",
+      "Restricciones de inscripción (Enrollment restrictions)",
+      "Inscripción de Windows (Windows enrollment)"
      ],
      "correct": 4
     },
     {
      "label": "Asegurar que los dispositivos se añaden a grupos de Azure AD",
      "options": [
-      "Inscripción de Android",
-      "Inscripción de Apple",
-      "Identificadores de dispositivo corporativo",
-      "Categorías de dispositivo",
-      "Restricciones de inscripción",
-      "Inscripción de Windows"
+      "Inscripción de Android (Android enrollment)",
+      "Inscripción de Apple (Apple enrollment)",
+      "Identificadores de dispositivo corporativo (Corporate device identifiers)",
+      "Categorías de dispositivo (Device categories)",
+      "Restricciones de inscripción (Enrollment restrictions)",
+      "Inscripción de Windows (Windows enrollment)"
      ],
      "correct": 3
     }
@@ -4421,10 +4421,10 @@
     {
      "label": "",
      "options": [
-      "Operador de la mesa de ayuda",
-      "Administrador de aplicaciones",
-      "Administrador de roles de Intune",
-      "Administrador de directivas y perfiles"
+      "Operador de la mesa de ayuda (Help Desk Operator)",
+      "Administrador de aplicaciones (Application Manager)",
+      "Administrador de roles de Intune (Intune Role Administrator)",
+      "Administrador de directivas y perfiles (Policy and Profile Manager)"
      ],
      "correct": 3
     }
@@ -4727,10 +4727,10 @@
     {
      "label": "",
      "options": [
-      "Cargas de trabajo",
+      "Cargas de trabajo (Workloads)",
       "Log Analytics",
-      "Análisis de puntos de conexión",
-      "Líneas base de seguridad"
+      "Análisis de puntos de conexión (Endpoint analytics)",
+      "Líneas base de seguridad (Security baselines)"
      ],
      "correct": 2
     }
@@ -4927,30 +4927,30 @@
     {
      "label": "Device1",
      "options": [
-      "Política de configuración de aplicaciones",
-      "Política de cumplimiento del dispositivo",
-      "Perfil de configuración del dispositivo",
-      "Directiva de seguridad de endpoints"
+      "Política de configuración de aplicaciones (App configuration policy)",
+      "Política de cumplimiento del dispositivo (Device compliance policy)",
+      "Perfil de configuración del dispositivo (Device configuration profile)",
+      "Directiva de seguridad de endpoints (Endpoint security policy)"
      ],
      "correct": 2
     },
     {
      "label": "Device2",
      "options": [
-      "Política de configuración de aplicaciones",
-      "Política de cumplimiento del dispositivo",
-      "Perfil de configuración del dispositivo",
-      "Directiva de seguridad de endpoints"
+      "Política de configuración de aplicaciones (App configuration policy)",
+      "Política de cumplimiento del dispositivo (Device compliance policy)",
+      "Perfil de configuración del dispositivo (Device configuration profile)",
+      "Directiva de seguridad de endpoints (Endpoint security policy)"
      ],
      "correct": 0
     },
     {
      "label": "Device3",
      "options": [
-      "Política de configuración de aplicaciones",
-      "Política de cumplimiento del dispositivo",
-      "Perfil de configuración del dispositivo",
-      "Directiva de seguridad de endpoints"
+      "Política de configuración de aplicaciones (App configuration policy)",
+      "Política de cumplimiento del dispositivo (Device compliance policy)",
+      "Perfil de configuración del dispositivo (Device configuration profile)",
+      "Directiva de seguridad de endpoints (Endpoint security policy)"
      ],
      "correct": 0
     }
@@ -5087,8 +5087,8 @@
     {
      "label": "Herramienta de administración",
      "options": [
-      "Centro de administración de Microsoft Entra",
-      "Centro de administración de Microsoft Intune",
+      "Centro de administración de Microsoft Entra (Microsoft Entra admin center)",
+      "Centro de administración de Microsoft Intune (Microsoft Intune admin center)",
       "Consola de la Herramienta de administración de activación por volumen",
       "Consola de Windows Deployment Services"
      ],
@@ -5097,7 +5097,7 @@
     {
      "label": "Información necesaria de cada equipo",
      "options": [
-      "Número de serie del dispositivo y hash de hardware",
+      "Número de serie del dispositivo y hash de hardware (Device serial number and hardware hash)",
       "Dirección MAC y nombre del equipo",
       "Clave de licencia por volumen y nombre del equipo"
      ],
@@ -5288,8 +5288,8 @@
     {
      "label": "Exige el cumplimiento",
      "options": [
-      "Una política de restricción de dispositivos",
-      "Una línea base de seguridad",
+      "Una política de restricción de dispositivos (A device restriction policy)",
+      "Una línea base de seguridad (A security baseline)",
       "Una regla de reducción de superficie de ataque (ASR)",
       "Una conexión de Intune"
      ],
@@ -5298,8 +5298,8 @@
     {
      "label": "Impide los scripts sospechosos",
      "options": [
-      "Una política de restricción de dispositivos",
-      "Una línea base de seguridad",
+      "Una política de restricción de dispositivos (A device restriction policy)",
+      "Una línea base de seguridad (A security baseline)",
       "Una regla de reducción de superficie de ataque (ASR)",
       "Una conexión de Intune"
      ],
@@ -5334,8 +5334,8 @@
      "label": "Fase que debes modificar en la secuencia de tareas",
      "options": [
       "Instalar",
-      "Preinstalación",
-      "Validación"
+      "Preinstalación (Preinstall)",
+      "Validación (Validation)"
      ],
      "correct": 1
     },
@@ -5549,11 +5549,11 @@
   "inter": {
    "kind": "multi",
    "options": [
-    "Cumplimiento personalizado",
-    "Estado del dispositivo",
-    "Propiedades del dispositivo",
-    "Cumplimiento de Configuration Manager",
-    "Seguridad del sistema",
+    "Cumplimiento personalizado (Custom Compliance)",
+    "Estado del dispositivo (Device Health)",
+    "Propiedades del dispositivo (Device Properties)",
+    "Cumplimiento de Configuration Manager (Configuration Manager Compliance)",
+    "Seguridad del sistema (System Security)",
     "Microsoft Defender for Endpoint"
    ],
    "correct": [
@@ -5719,18 +5719,18 @@
     {
      "label": "Device1 (Windows 10)",
      "options": [
-      "Cada 15 minutos durante una hora y después cada ocho horas",
-      "Cada cinco minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas",
-      "Cada tres minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas"
+      "Cada 15 min durante 1 h y después cada 8 h",
+      "Cada 5 min durante 15 min, luego cada 15 min durante 2 h y después cada 8 h",
+      "Cada 3 min durante 15 min, luego cada 15 min durante 2 h y después cada 8 h"
      ],
      "correct": 2
     },
     {
      "label": "Device2 (iOS)",
      "options": [
-      "Cada 15 minutos durante una hora y después cada ocho horas",
-      "Cada cinco minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas",
-      "Cada tres minutos durante 15 minutos, luego cada 15 minutos durante dos horas y después cada ocho horas"
+      "Cada 15 min durante 1 h y después cada 8 h",
+      "Cada 5 min durante 15 min, luego cada 15 min durante 2 h y después cada 8 h",
+      "Cada 3 min durante 15 min, luego cada 15 min durante 2 h y después cada 8 h"
      ],
      "correct": 0
     }
@@ -5792,16 +5792,16 @@
    "kind": "multi",
    "options": [
     "Microsoft Edge Browser",
-    "Proxy de red",
-    "Contraseña",
-    "Excepciones de privacidad por aplicación",
-    "Personalización",
-    "Impresora",
-    "Privacidad",
-    "Proyección",
-    "Informes y telemetría",
-    "Buscar",
-    "Inicio",
+    "Proxy de red (Network proxy)",
+    "Contraseña (Password)",
+    "Excepciones de privacidad por aplicación (Per-app privacy exceptions)",
+    "Personalización (Personalization)",
+    "Impresora (Printer)",
+    "Privacidad (Privacy)",
+    "Proyección (Projection)",
+    "Informes y telemetría (Reporting and Telemetry)",
+    "Buscar (Search)",
+    "Inicio (Start)",
     "Microsoft Defender SmartScreen",
     "Windows Spotlight",
     "Microsoft Defender Antivirus"
@@ -6060,17 +6060,17 @@
      "label": "",
      "options": [
       "Compliance policies",
-      "Diagnósticos del dispositivo",
-      "Análisis de puntos de conexión"
+      "Diagnósticos del dispositivo (Device diagnostics)",
+      "Análisis de puntos de conexión (Endpoint analytics)"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Centro de administración de Aplicaciones Microsoft 365",
-      "Centro de administración de Microsoft Entra",
-      "Centro de administración de Microsoft Intune"
+      "Centro de administración de Aplicaciones Microsoft 365 (Microsoft 365 Apps admin center)",
+      "Centro de administración de Microsoft Entra (Microsoft Entra admin center)",
+      "Centro de administración de Microsoft Intune (Microsoft Intune admin center)"
      ],
      "correct": 2
     }
@@ -6134,7 +6134,7 @@
     {
      "label": "Tipo de unión",
      "options": [
-      "Conexión de red de Azure",
+      "Conexión de red de Azure (Azure network connection)",
       "Enterprise",
       "Frontline",
       "Unión híbrida a Microsoft Entra",
@@ -6146,7 +6146,7 @@
     {
      "label": "Red",
      "options": [
-      "Conexión de red de Azure",
+      "Conexión de red de Azure (Azure network connection)",
       "Enterprise",
       "Frontline",
       "Unión híbrida a Microsoft Entra",
@@ -6158,7 +6158,7 @@
     {
      "label": "Tipo de licencia",
      "options": [
-      "Conexión de red de Azure",
+      "Conexión de red de Azure (Azure network connection)",
       "Enterprise",
       "Frontline",
       "Unión híbrida a Microsoft Entra",
@@ -6646,10 +6646,10 @@
     {
      "label": "Windows Hello para empresas",
      "options": [
-      "Restricciones del dispositivo",
+      "Restricciones del dispositivo (Device restrictions)",
       "Restricciones del dispositivo (Windows 10 Team)",
-      "Protección de endpoints",
-      "Protección de identidad",
+      "Protección de endpoints (Endpoint protection)",
+      "Protección de identidad (Identity protection)",
       "Microsoft Defender for Endpoint (equipos con Windows 10 o posterior)"
      ],
      "correct": 3
@@ -6657,10 +6657,10 @@
     {
      "label": "Microsoft Defender SmartScreen",
      "options": [
-      "Supervisión del estado de Windows",
+      "Supervisión del estado de Windows (Windows health monitoring)",
       "Restricciones del dispositivo (Windows 10 Team)",
-      "Protección de endpoints",
-      "Protección de identidad",
+      "Protección de endpoints (Endpoint protection)",
+      "Protección de identidad (Identity protection)",
       "Microsoft Defender for Endpoint (equipos con Windows 10 o posterior)"
      ],
      "correct": 2
@@ -6966,7 +6966,7 @@
      "options": [
       "Compliance",
       "Acceso condicional",
-      "Gestión de privilegios de endpoints"
+      "Gestión de privilegios de endpoints (Endpoint Privilege Management)"
      ],
      "correct": 1
     }
@@ -7132,7 +7132,7 @@
      "options": [
       "Device Guard",
       "Microsoft Defender",
-      "Sistema"
+      "Sistema (System)"
      ],
      "correct": 0
     }
@@ -7466,9 +7466,9 @@
     {
      "label": "Usar",
      "options": [
-      "Portal de empresa de Intune",
+      "Portal de empresa de Intune (Intune Company Portal)",
       "Microsoft Deployment Toolkit (MDT)",
-      "Diseñador de configuración de Windows",
+      "Diseñador de configuración de Windows (Windows Configuration Designer)",
       "Programa de instalación de Windows"
      ],
      "correct": 1
@@ -7536,10 +7536,10 @@
     {
      "label": "Configuración",
      "options": [
-      "Conectores y tokens",
-      "Diagnósticos del dispositivo",
-      "Configuración de diagnóstico",
-      "Complementos de Intune"
+      "Conectores y tokens (Connectors and tokens)",
+      "Diagnósticos del dispositivo (Device diagnostics)",
+      "Configuración de diagnóstico (Diagnostic settings)",
+      "Complementos de Intune (Intune add-ons)"
      ],
      "correct": 2
     },
@@ -7578,18 +7578,18 @@
     {
      "label": "Marcar como no conformes los dispositivos con jailbreak",
      "options": [
-      "Estado del dispositivo",
-      "Propiedades del dispositivo",
-      "Seguridad del sistema"
+      "Estado del dispositivo (Device Health)",
+      "Propiedades del dispositivo (Device Properties)",
+      "Seguridad del sistema (System Security)"
      ],
      "correct": 0
     },
     {
      "label": "Exigir contraseña para desbloquear dispositivos móviles",
      "options": [
-      "Estado del dispositivo",
-      "Propiedades del dispositivo",
-      "Seguridad del sistema"
+      "Estado del dispositivo (Device Health)",
+      "Propiedades del dispositivo (Device Properties)",
+      "Seguridad del sistema (System Security)"
      ],
      "correct": 2
     }
@@ -7654,7 +7654,7 @@
      "label": "Ajuste de Optimización de entrega",
      "options": [
       "Tipo de optimización de ancho de banda",
-      "Modo de descarga",
+      "Modo de descarga (Download mode)",
       "Caché entre pares por VPN"
      ],
      "correct": 1
@@ -7662,10 +7662,10 @@
     {
      "label": "",
      "options": [
-      "Un perfil de configuración",
-      "Políticas de configuración de aplicaciones",
-      "Actualizaciones de calidad para Windows 10 y posteriores",
-      "Anillos de actualización para Windows 10 y posteriores"
+      "Un perfil de configuración (A configuration profile)",
+      "Políticas de configuración de aplicaciones (App configuration policies)",
+      "Actualizaciones de calidad para Windows 10 y posteriores (Windows 10 and later quality updates)",
+      "Anillos de actualización para Windows 10 y posteriores (Windows 10 and later update rings)"
      ],
      "correct": 0
     }
@@ -7694,7 +7694,7 @@
      "options": [
       "Actualizaciones de características para Windows 10 y posteriores",
       "Actualizaciones de calidad para Windows 10 y posteriores",
-      "Anillos de actualización para Windows 10 y posteriores"
+      "Anillos de actualización para Windows 10 y posteriores (Update rings for Windows 10 and later)"
      ],
      "correct": 2
     }
@@ -8396,10 +8396,10 @@
     {
      "label": "Device1",
      "options": [
-      "Eliminar",
-      "Nuevo comienzo",
-      "Retirar",
-      "Sincronizar",
+      "Eliminar (Delete)",
+      "Nuevo comienzo (Fresh Start)",
+      "Retirar (Retire)",
+      "Sincronizar (Sync)",
       "Borrar (Wipe)"
      ],
      "correct": 1
@@ -8407,10 +8407,10 @@
     {
      "label": "Device2",
      "options": [
-      "Eliminar",
-      "Nuevo comienzo",
-      "Retirar",
-      "Sincronizar",
+      "Eliminar (Delete)",
+      "Nuevo comienzo (Fresh Start)",
+      "Retirar (Retire)",
+      "Sincronizar (Sync)",
       "Borrar (Wipe)"
      ],
      "correct": 2
@@ -8887,7 +8887,7 @@
     {
      "label": "Configurar",
      "options": [
-      "Un perfil de protección de cuentas",
+      "Un perfil de protección de cuentas (An account protection profile)",
       "Un perfil de detección y respuesta de endpoints (EDR)",
       "Un paquete de incorporación para Microsoft Defender"
      ],
@@ -8896,9 +8896,9 @@
     {
      "label": "En el portal",
      "options": [
-      "Portal de Microsoft Defender",
-      "Centro de administración de Microsoft Entra",
-      "Centro de administración de Microsoft Intune"
+      "Portal de Microsoft Defender (Microsoft Defender portal)",
+      "Centro de administración de Microsoft Entra (Microsoft Entra admin center)",
+      "Centro de administración de Microsoft Intune (Microsoft Intune admin center)"
      ],
      "correct": 2
     }
@@ -8961,22 +8961,22 @@
     {
      "label": "Permitir solo la inscripción de dispositivos con un IMEI concreto",
      "options": [
-      "Validación de CNAME",
-      "Identificadores de dispositivo corporativo",
-      "Administradores de inscripción de dispositivos",
-      "Restricción de límite de dispositivos",
-      "Restricción de plataforma de dispositivos"
+      "Validación de CNAME (CNAME Validation)",
+      "Identificadores de dispositivo corporativo (Corporate device identifiers)",
+      "Administradores de inscripción de dispositivos (Device enrollment managers)",
+      "Restricción de límite de dispositivos (Device limit restriction)",
+      "Restricción de plataforma de dispositivos (Device platform restriction)"
      ],
      "correct": 1
     },
     {
      "label": "Admitir la inscripción y gestión de hasta 1.000 dispositivos",
      "options": [
-      "Validación de CNAME",
-      "Identificadores de dispositivo corporativo",
-      "Administradores de inscripción de dispositivos",
-      "Restricción de límite de dispositivos",
-      "Restricción de plataforma de dispositivos"
+      "Validación de CNAME (CNAME Validation)",
+      "Identificadores de dispositivo corporativo (Corporate device identifiers)",
+      "Administradores de inscripción de dispositivos (Device enrollment managers)",
+      "Restricción de límite de dispositivos (Device limit restriction)",
+      "Restricción de plataforma de dispositivos (Device platform restriction)"
      ],
      "correct": 2
     }
@@ -9252,7 +9252,7 @@
     {
      "label": "Gestionar el tráfico mediante",
      "options": [
-      "Optimización de entrega",
+      "Optimización de entrega (Delivery Optimization)",
       "BranchCache",
       "Caché de punto a punto"
      ],
@@ -9909,7 +9909,7 @@
      "label": "",
      "options": [
       "Escritorio remoto",
-      "Ayuda remota",
+      "Ayuda remota (Remote Help)",
       "Administración remota de Windows (WinRM)"
      ],
      "correct": 1
@@ -9918,7 +9918,7 @@
      "label": "",
      "options": [
       "Gestión de privilegios de endpoints",
-      "Operador de la mesa de ayuda",
+      "Operador de la mesa de ayuda (Help Desk Operator)",
       "Administrador de directivas y perfiles"
      ],
      "correct": 1
@@ -10411,20 +10411,20 @@
     {
      "label": "Exige BitLocker",
      "options": [
-      "Estado del dispositivo",
-      "Propiedades del dispositivo",
+      "Estado del dispositivo (Device Health)",
+      "Propiedades del dispositivo (Device Properties)",
       "Microsoft Defender for Endpoint",
-      "Seguridad del sistema"
+      "Seguridad del sistema (System Security)"
      ],
      "correct": 0
     },
     {
      "label": "Exige una versión mínima del sistema operativo",
      "options": [
-      "Estado del dispositivo",
-      "Propiedades del dispositivo",
+      "Estado del dispositivo (Device Health)",
+      "Propiedades del dispositivo (Device Properties)",
       "Microsoft Defender for Endpoint",
-      "Seguridad del sistema"
+      "Seguridad del sistema (System Security)"
      ],
      "correct": 1
     }
@@ -10595,18 +10595,18 @@
     {
      "label": "Área de respuesta",
      "options": [
-      "Supervisada",
-      "Autorizada",
-      "No autorizada"
+      "Supervisada (Monitored)",
+      "Autorizada (Sanctioned)",
+      "No autorizada (Unsanctioned)"
      ],
      "correct": 2
     },
     {
      "label": "",
      "options": [
-      "Anonimización",
+      "Anonimización (Anonymization)",
       "Gestión de reglas de activos",
-      "Aplicar control de acceso a la app"
+      "Aplicar control de acceso a la app (Enforce app access)"
      ],
      "correct": 2
     }
@@ -11013,10 +11013,10 @@
     {
      "label": "User1",
      "options": [
-      "Administradores",
-      "Lectores del registro de eventos",
-      "Usuarios del registro de rendimiento",
-      "Usuarios avanzados",
+      "Administradores (Administrators)",
+      "Lectores del registro de eventos (Event Log Readers)",
+      "Usuarios del registro de rendimiento (Performance Log Users)",
+      "Usuarios avanzados (Power Users)",
       "Grupo de cuentas administradas por el sistema"
      ],
      "correct": 3
@@ -11024,10 +11024,10 @@
     {
      "label": "User2",
      "options": [
-      "Administradores",
-      "Lectores del registro de eventos",
-      "Usuarios del registro de rendimiento",
-      "Usuarios avanzados",
+      "Administradores (Administrators)",
+      "Lectores del registro de eventos (Event Log Readers)",
+      "Usuarios del registro de rendimiento (Performance Log Users)",
+      "Usuarios avanzados (Power Users)",
       "Grupo de cuentas administradas por el sistema"
      ],
      "correct": 2
@@ -11369,14 +11369,14 @@
    "options": [
     "Connections",
     "Device y Resource Redirection",
-    "Licencias",
-    "Redirección de impresoras",
-    "Perfiles",
-    "Agente de conexión a Escritorio remoto",
-    "Entorno de sesión remota",
-    "Seguridad",
-    "Límites de tiempo de sesión",
-    "Carpetas temporales"
+    "Licencias (Licensing)",
+    "Redirección de impresoras (Printer Redirection)",
+    "Perfiles (Profiles)",
+    "Agente de conexión a Escritorio remoto (RD Connection Broker)",
+    "Entorno de sesión remota (Remote Session Environment)",
+    "Seguridad (Security)",
+    "Límites de tiempo de sesión (Session Time Limits)",
+    "Carpetas temporales (Temporary folders)"
    ],
    "correct": [
     6,
@@ -12569,10 +12569,10 @@
     {
      "label": "",
      "options": [
-      "Política de configuración de aplicaciones",
-      "Política de protección de aplicaciones",
-      "Política de acceso condicional",
-      "Política de cumplimiento del dispositivo"
+      "Política de configuración de aplicaciones (App configuration policy)",
+      "Política de protección de aplicaciones (App protection policy])",
+      "Política de acceso condicional (Conditional access policy)",
+      "Política de cumplimiento del dispositivo (Device compliance policy)"
      ],
      "correct": 1
     }
