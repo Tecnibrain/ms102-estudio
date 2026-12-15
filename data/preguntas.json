@@ -3377,7 +3377,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "El inventario de equipos está en Activos → Dispositivos, y la incorporación y las opciones del servicio se configuran en Configuración."
  },
  {
   "id": 96,
@@ -3797,7 +3798,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "La inscripción automática exige que el usuario esté en el ámbito de usuario de MDM y que la plataforma del dispositivo lo admita."
  },
  {
   "id": 108,
@@ -4990,7 +4992,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "El formato de guardado predeterminado lo fija la directiva asignada al usuario; sin directiva se mantiene el formato por defecto de Office."
  },
  {
   "id": 139,
@@ -5466,7 +5469,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Para pasar a Windows 11 el equipo debe cumplir los requisitos de hardware, y la activación como Enterprise depende de la licencia del usuario."
  },
  {
   "id": 151,
@@ -5558,7 +5562,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "La exigencia de BitLocker y Arranque seguro está en Estado del dispositivo, y las contraseñas y el cifrado en Seguridad del sistema."
  },
  {
   "id": 154,
@@ -5768,7 +5773,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "La fecha en que un dispositivo pasa a no conforme o se retira la determinan los plazos configurados en las acciones por incumplimiento."
  },
  {
   "id": 160,
@@ -5806,7 +5812,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "SmartScreen y Microsoft Defender Antivirus son las dos secciones del perfil de restricciones de dispositivo donde se controla ese comportamiento."
  },
  {
   "id": 161,
@@ -5885,7 +5892,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Un dispositivo se vuelve a desplegar con Autopilot solo si está registrado en el servicio; restablecerlo sin registro reinstala Windows sin Autopilot."
  },
  {
   "id": 163,
@@ -5920,7 +5928,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "MDT descarga la imagen del servidor de su propio sitio (según la configuración de vínculos), y la configuración regional la aporta CustomSettings.ini."
  },
  {
   "id": 164,
@@ -6028,7 +6037,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Las apps marcadas como Disponibles aparecen en el Portal de empresa; las que se instalan de verdad son las asignadas como Requeridas."
  },
  {
   "id": 167,
@@ -6694,7 +6704,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Un dispositivo recibe la actualización de características solo si está en el grupo asignado al anillo y cumple los requisitos de esa versión."
  },
  {
   "id": 185,
@@ -6726,7 +6737,8 @@
    ],
    "manual": true,
    "context_images": []
-  }
+  },
+  "explicacion": "Las restricciones de inscripción se ajustan por plataforma: bloquear el administrador de dispositivos Android y limitar la versión mínima en iOS/iPadOS."
  },
  {
   "id": 186,
@@ -7362,7 +7374,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Un dispositivo solo figura como registrado en Autopilot si se subió su hash de hardware; estar inscrito en Intune no lo registra."
  },
  {
   "id": 205,
@@ -7431,7 +7444,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Leer la contraseña de administrador local en Entra requiere el permiso específico de LAPS; los roles sin ese permiso no pueden verla."
  },
  {
   "id": 207,
@@ -7721,7 +7735,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "La rotación y la recuperación de la contraseña dependen de que el dispositivo tenga la directiva de LAPS asignada y el tipo de unión compatible."
  },
  {
   "id": 215,
@@ -7950,7 +7965,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Azure Monitor solo recoge datos de los equipos que tienen instalado el agente y una regla de recopilación asociada."
  },
  {
   "id": 222,
@@ -8018,7 +8034,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Un dispositivo se marca conforme solo si la política asignada a su grupo evalúa correctamente todos sus ajustes."
  },
  {
   "id": 224,
@@ -8053,7 +8070,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Las notificaciones personalizadas llegan únicamente a dispositivos con el Portal de empresa (Android e iOS) y al usuario asignado."
  },
  {
   "id": 225,
@@ -8620,7 +8638,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Con EPM, la regla de elevación decide si la app se ejecuta con privilegios automáticamente o pide credenciales; solo aplica a los dispositivos del grupo asignado."
  },
  {
   "id": 241,
@@ -8920,7 +8939,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "La pertenencia a un grupo dinámico depende de si el dispositivo cumple la regla de membresía; un dispositivo puede estar en varios grupos a la vez."
  },
  {
   "id": 249,
@@ -9321,7 +9341,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Las reglas de EPM pueden exigir justificación de negocio, permitir la ejecución automática o denegarla, según lo configurado para ese grupo."
  },
  {
   "id": 261,
@@ -9518,7 +9539,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Las acciones remotas disponibles dependen de la plataforma y del tipo de propiedad del dispositivo."
  },
  {
   "id": 268,
@@ -9584,7 +9606,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Con el Portal de empresa cualquier usuario con licencia puede inscribir; la inscripción automática exige además estar en el ámbito de usuario de MDM."
  },
  {
   "id": 270,
@@ -10140,7 +10163,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Quién puede unir dispositivos lo determina el ajuste 'Los usuarios pueden unir dispositivos' de Entra y el límite de dispositivos por usuario."
  },
  {
   "id": 284,
@@ -10768,7 +10792,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Un dispositivo solo queda conforme si tiene la política asignada (por su grupo) y además cumple todos los ajustes que esta evalúa."
  },
  {
   "id": 301,
@@ -10801,7 +10826,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "El control total o desatendido en Ayuda remota depende del rol asignado al administrador y de lo permitido en la configuración del servicio."
  },
  {
   "id": 302,
@@ -11089,7 +11115,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Al unir un equipo a Entra, quien lo une se convierte en administrador local; los demás solo lo son si se añaden por rol o por directiva."
  },
  {
   "id": 308,
@@ -11322,7 +11349,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "En el OOBE el dispositivo aplica el perfil de Autopilot solo si está registrado en el servicio y tiene un perfil asignado."
  },
  {
   "id": 314,
@@ -11356,7 +11384,8 @@
    ],
    "manual": true,
    "context_images": []
-  }
+  },
+  "explicacion": "Las opciones de redirección y seguridad de las sesiones RDS están en los nodos Entorno de sesión remota y Seguridad del Host de sesión de Escritorio remoto."
  },
  {
   "id": 315,
@@ -11772,7 +11801,8 @@
   "tema": "Aplicaciones y protección de endpoints",
   "context_images": [],
   "options": [],
-  "correct": []
+  "correct": [],
+  "explicacion": "Flujo de la Herramienta de implementacion de Office (ODT): descargar el ODT y extraerlo, editar el XML de configuracion, ejecutar setup.exe /download para bajar los archivos y setup.exe /configure para instalar. OJO: en la imagen de esta pregunta la numeracion esta desalineada respecto a las cajas, asi que el orden mostrado puede no ser fiable."
  },
  {
   "id": 327,
@@ -11891,7 +11921,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "El estado de cumplimiento depende de la política asignada al grupo del dispositivo y de si este cumple todos sus ajustes."
  },
  {
   "id": 331,
@@ -12289,7 +12320,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Con la activación por suscripción, al iniciar sesión un usuario con licencia el equipo se actualiza a la edición Enterprise automáticamente."
  },
  {
   "id": 342,
@@ -12326,7 +12358,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Las herramientas remotas (Administración de discos, Editor del Registro, Monitor de rendimiento) necesitan los servicios remotos habilitados y permisos de administrador en el equipo destino."
  },
  {
   "id": 343,
@@ -12394,7 +12427,8 @@
      "a": "yes"
     }
    ]
-  }
+  },
+  "explicacion": "Completar Autopilot y ver la información de instalación depende del perfil asignado y de los ajustes de la página de estado de inscripción."
  },
  {
   "id": 345,
@@ -12734,7 +12768,8 @@
      "a": "no"
     }
    ]
-  }
+  },
+  "explicacion": "Un dispositivo solo recibe las apps si cumple la regla de membresía dinámica del grupo al que está asignada la aplicación."
  },
  {
   "id": 355,
@@ -13058,7 +13093,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "Las actualizaciones de iOS/iPadOS se instalan dentro de la ventana programada en la política; fuera de esa ventana se aplazan."
  },
  {
   "id": 365,
