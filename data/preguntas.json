@@ -115,7 +115,8 @@
     }
    ],
    "pool": "Protection areas"
-  }
+  },
+  "explicacion": "Tanto DEP como la aleatorización obligatoria de imágenes (ASLR) son opciones de la protección contra exploits, que en Seguridad de Windows vive bajo Control de aplicaciones y navegador."
  },
  {
   "id": 4,
@@ -248,7 +249,8 @@
     }
    ],
    "pool": "Roles"
-  }
+  },
+  "explicacion": "Mínimo privilegio: para gestionar usuarios y restablecer contraseñas basta Administrador de usuarios; para el soporte de primer nivel, Administrador de la mesa de ayuda."
  },
  {
   "id": 8,
@@ -419,7 +421,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Se usa 'net localgroup' para grupos locales y, al añadir una cuenta sincronizada desde el dominio, el prefijo correcto es el nombre NetBIOS del dominio (CONTOSO), no AzureAD."
  },
  {
   "id": 13,
@@ -901,7 +904,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "Para que MDT instale la app en todas las secuencias hay que añadirla primero al recurso compartido, luego obtener su GUID y por último referenciarla en CustomSettings.ini."
  },
  {
   "id": 27,
@@ -945,7 +949,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "ScanState captura el estado en el equipo viejo (con /encrypt) y LoadState lo restaura en el nuevo (con /decrypt), usando la misma clave."
  },
  {
   "id": 28,
@@ -1353,7 +1358,8 @@
     }
    ],
    "pool": "Features"
-  }
+  },
+  "explicacion": "Cada requisito se cubre con la función específica: FileVault se exige con Cifrado de disco y el bloqueo de scripts o apps sospechosas con reglas de reducción de superficie de ataque."
  },
  {
   "id": 40,
@@ -1454,7 +1460,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Solo cumplen los dispositivos cuyo tipo de propiedad y estado de inscripción coinciden con el ámbito de la directiva aplicada."
  },
  {
   "id": 43,
@@ -1559,7 +1566,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Las horas activas definen cuándo NO se reinicia el equipo, y el plazo de gracia marca cuántos días después de la fecha límite se fuerza el reinicio."
  },
  {
   "id": 46,
@@ -1659,7 +1667,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "El almacén de datos de Intune (Data Warehouse) expone los datos por OData y Power BI es la herramienta recomendada para visualizarlos."
  },
  {
   "id": 49,
@@ -1731,7 +1740,8 @@
      "correct": 4
     }
    ]
-  }
+  },
+  "explicacion": "El periodo de validez del estado de cumplimiento determina cuándo se reevalúa el dispositivo; si ya está marcado como no conforme, cambiarlo no tiene efecto."
  },
  {
   "id": 51,
@@ -1905,7 +1915,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "La política se aplica a los dispositivos del grupo asignado, y para forzar una versión concreta de iOS se usa una política de restricción de dispositivos con versión mínima y máxima."
  },
  {
   "id": 56,
@@ -2064,7 +2075,8 @@
     }
    ],
    "manual": true
-  }
+  },
+  "explicacion": "El número de políticas depende de cuántas combinaciones distintas de plataforma y configuración necesita cada dispositivo."
  },
  {
   "id": 60,
@@ -2277,7 +2289,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Una política de protección de aplicaciones (MAM) sin inscripción exige instalar el Portal de empresa en Android y protege solo los datos del usuario en las apps administradas."
  },
  {
   "id": 66,
@@ -2417,7 +2430,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Un equipo con Windows 10 Pro debe hacer la actualización in-place a Windows 11; si ya está en Windows 11 Pro, la licencia solo lo activa como Enterprise."
  },
  {
   "id": 70,
@@ -2457,7 +2471,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Una secuencia de tareas de cliente estándar admite cualquier imagen importada, pero la actualización in-place solo acepta imágenes de la misma arquitectura y ruta de edición válida."
  },
  {
   "id": 71,
@@ -2494,7 +2509,8 @@
    ],
    "pool": "Opciones",
    "manual": true
-  }
+  },
+  "explicacion": "La página de estado de inscripción (ESP) muestra el progreso de apps y perfiles; el perfil de implementación de Autopilot es el que define la unión a Entra ID."
  },
  {
   "id": 72,
@@ -2610,7 +2626,8 @@
    ],
    "pool": "Actions",
    "manual": true
-  }
+  },
+  "explicacion": "En MDT el orden es: crear el recurso compartido de implementación, importar la imagen del sistema operativo y después crear la secuencia de tareas."
  },
  {
   "id": 75,
@@ -2710,7 +2727,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Un equipo debe registrarse primero en Autopilot (importando su hash en un CSV); el tipo de unión que aplique depende de lo configurado en el perfil."
  },
  {
   "id": 78,
@@ -2747,7 +2765,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Funciones como Credential Guard, AppLocker o Windows Information Protection solo están en la edición Enterprise; Pro no basta."
  },
  {
   "id": 79,
@@ -2787,7 +2806,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "Las actualizaciones de calidad pueden instalarse de inmediato, mientras que las de características se pueden diferir el número de días configurado."
  },
  {
   "id": 80,
@@ -2859,7 +2879,8 @@
    ],
    "context_images": [],
    "manual": true
-  }
+  },
+  "explicacion": "Always On VPN da la línea de visión con AD DS desde cualquier ubicación, y las apps LOB se entregan con una implementación de aplicación de Intune."
  },
  {
   "id": 82,
@@ -3030,7 +3051,8 @@
      "correct": 1
     }
    ]
-  }
+  },
+  "explicacion": "El acceso condicional controla quién y desde dónde puede acceder; la política de cumplimiento evalúa el estado del propio dispositivo."
  },
  {
   "id": 87,
@@ -3069,7 +3091,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Mínimo privilegio: administrar todo Intune requiere Administrador del servicio Intune, mientras que las tareas de soporte bastan con Operador de mesa de ayuda."
  },
  {
   "id": 88,
@@ -3302,7 +3325,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "El periodo de desinstalación de una actualización define cuántos días se puede revertir; el máximo configurable en el anillo es de 60 días para características y 30 para calidad."
  },
  {
   "id": 95,
@@ -3407,7 +3431,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Los eventos se centralizan en un área de trabajo de Log Analytics y, para recogerlos de varios equipos, se crea una suscripción de reenvío iniciada por el colector."
  },
  {
   "id": 98,
@@ -3477,7 +3502,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Para confiar en la CA se despliega un perfil de configuración con plantilla de certificado de confianza (trusted certificate)."
  },
  {
   "id": 100,
@@ -3516,7 +3542,8 @@
      "correct": 0
     }
    ]
-  }
+  },
+  "explicacion": "Un dispositivo pertenece al primer grupo de Defender cuyo filtro coincide, siguiendo el orden de prioridad de los grupos."
  },
  {
   "id": 101,
@@ -3648,7 +3675,8 @@
      "correct": 3
     }
    ]
-  }
+  },
+  "explicacion": "Las restricciones del dispositivo controlan las opciones del sistema, y Protección de identidad es la plantilla para Windows Hello para empresas."
  },
  {
   "id": 105,
@@ -3685,7 +3713,8 @@
      "correct": 2
     }
    ]
-  }
+  },
+  "explicacion": "Los equipos gestionados con Configuration Manager pasan a Intune mediante cogestión, y en iOS personales se usa la inscripción de usuario (user enrollment) para respetar la privacidad."
  },
  {
   "id": 106,
