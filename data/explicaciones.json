@@ -189,5 +189,20 @@
  "365": "Un conjunto de políticas no admite políticas de acceso condicional; solo recursos compatibles como perfiles de configuración y políticas de cumplimiento.",
  "366": "La puntuación segura de Microsoft (Secure Score) compara tu configuración con la línea base recomendada por Microsoft y señala las diferencias.",
  "367": "La conexión servicio a servicio entre Intune y Defender for Endpoint se activa en Administración de inquilinos → Conectores y tokens.",
- "369": "Para segmentar por versión de sistema operativo se crean grupos con reglas de membresía DINÁMICA en Entra basadas en la propiedad de la versión del SO."
+ "369": "Para segmentar por versión de sistema operativo se crean grupos con reglas de membresía DINÁMICA en Entra basadas en la propiedad de la versión del SO.",
+ "25": "Imagen personalizada, Autopilot y paquetes de aprovisionamiento permiten instalar Enterprise, añadir el MSI y el certificado y unir a Entra. La activación por suscripción y la actualización in-place no instalan apps ni certificados.",
+ "32": "En el Portal de empresa el usuario solo ve la URL de privacidad y la URL de información de la aplicación; el desarrollador y el propietario no se muestran.",
+ "66": "Para desplegar una app en Android Enterprise hay que aprobarla en Managed Google Play y luego sincronizarla con Intune.",
+ "82": "Para la administración remota hacen falta tres piezas: habilitar la administración remota de servidor por WinRM, poner el servicio WinRM en inicio automático y abrir la excepción del firewall.",
+ "124": "Tanto Microsoft Defender Antivirus como el Firewall de Defender se configuran desde Intune con perfiles de configuración del dispositivo (protección de endpoints), no con GPO.",
+ "142": "Hacen falta la inscripción automática en MDM y un perfil de Autopilot en modo controlado por el usuario (user-driven), que es el que pide inicio de sesión.",
+ "143": "Se crea un grupo dinámico de Entra cuyo filtro usa la etiqueta ZTDID (propia de Autopilot) y se le asigna el perfil de implementación.",
+ "164": "Una política de configuración de aplicaciones de Android Enterprise solo admite apps de Managed Google Play y apps del sistema de Android Enterprise.",
+ "168": "Log Analytics recopila contadores de rendimiento (uso de CPU), eventos de los registros de Windows y registros de texto personalizados de terceros.",
+ "190": "Para bloquear un método de inscripción concreto se usan las restricciones de inscripción por plataforma, configurando por separado Android Enterprise y administrador de dispositivos Android.",
+ "191": "Las políticas de actualización para macOS en Intune permiten instalar actualizaciones del propio macOS y de las aplicaciones integradas.",
+ "282": "Las notificaciones de inscripción de Intune admiten dos vías: correo electrónico y notificación push.",
+ "319": "Ayuda remota necesita tres cosas: desplegar la app en el dispositivo, dar al usuario un rol con permiso (Operador de mesa de ayuda) y asignarle la licencia del complemento.",
+ "355": "El canal de Windows Insider se fija con un perfil de configuración personalizado (OMA-URI) y con un anillo de actualización que permita las compilaciones Insider.",
+ "360": "Para controlar las actualizaciones de iOS y bloquear las manuales los dispositivos deben estar supervisados (inscritos vía Apple Business Manager) y aplicarles un perfil de configuración."
 }
