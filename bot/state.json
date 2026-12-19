@@ -2255,87 +2255,27 @@
    "c": 3,
    "tema": "Aplicaciones y protección de endpoints",
    "x": null
-  },
-  "4983506203440054546": {
-   "q": 198,
-   "c": 0,
-   "tema": "Aplicaciones y protección de endpoints",
-   "x": null
-  },
-  "4983506203440054547": {
-   "q": 283,
-   "c": 1,
-   "tema": "Identidad y cumplimiento normativo",
-   "x": null
-  },
-  "4983506203440054548": {
-   "q": 283,
-   "c": 0,
-   "tema": "Identidad y cumplimiento normativo",
-   "x": null
-  },
-  "4983506203440054549": {
-   "q": 283,
-   "c": 1,
-   "tema": "Identidad y cumplimiento normativo",
-   "x": null
-  },
-  "4983506203440054550": {
-   "q": 289,
-   "c": 1,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4983506203440054551": {
-   "q": 289,
-   "c": 3,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4988029014456140112": {
-   "q": 45,
-   "c": 1,
-   "tema": "Implementación de Windows",
-   "x": null
-  },
-  "4988029014456140113": {
-   "q": 45,
-   "c": 2,
-   "tema": "Implementación de Windows",
-   "x": null
-  },
-  "4988029014456140114": {
-   "q": 322,
-   "c": 1,
-   "tema": "Implementación de Windows",
-   "x": null
-  },
-  "4988029014456140115": {
-   "q": 90,
-   "c": 4,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
   }
  },
  "stats": {
-  "total": 85,
-  "correct": 32,
+  "total": 95,
+  "correct": 38,
   "tema": {
    "Administración de dispositivos con Intune": {
-    "n": 54,
-    "ok": 21
+    "n": 57,
+    "ok": 24
    },
    "Aplicaciones y protección de endpoints": {
-    "n": 13,
+    "n": 14,
     "ok": 5
    },
    "Implementación de Windows": {
-    "n": 11,
-    "ok": 3
+    "n": 14,
+    "ok": 5
    },
    "Identidad y cumplimiento normativo": {
-    "n": 7,
-    "ok": 3
+    "n": 10,
+    "ok": 4
    }
   },
   "q": {
@@ -2456,28 +2396,28 @@
     "ok": 1
    },
    "198": {
-    "n": 1,
+    "n": 2,
     "ok": 0
    },
    "283": {
-    "n": 3,
-    "ok": 1
+    "n": 6,
+    "ok": 2
    },
    "289": {
-    "n": 2,
-    "ok": 0
+    "n": 4,
+    "ok": 2
    },
    "45": {
-    "n": 2,
-    "ok": 0
+    "n": 4,
+    "ok": 2
    },
    "322": {
-    "n": 1,
+    "n": 2,
     "ok": 1
    },
    "90": {
-    "n": 1,
-    "ok": 1
+    "n": 2,
+    "ok": 2
    },
    "286": {
     "n": 1,
