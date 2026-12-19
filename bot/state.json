@@ -2291,6 +2291,30 @@
    "c": 3,
    "tema": "Administración de dispositivos con Intune",
    "x": null
+  },
+  "4988029014456140112": {
+   "q": 45,
+   "c": 1,
+   "tema": "Implementación de Windows",
+   "x": null
+  },
+  "4988029014456140113": {
+   "q": 45,
+   "c": 2,
+   "tema": "Implementación de Windows",
+   "x": null
+  },
+  "4988029014456140114": {
+   "q": 322,
+   "c": 1,
+   "tema": "Implementación de Windows",
+   "x": null
+  },
+  "4988029014456140115": {
+   "q": 90,
+   "c": 4,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
   }
  },
  "stats": {
@@ -2495,8 +2519,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 9,
-  "last": "2026-12-18"
+  "count": 10,
+  "last": "2026-12-19"
  },
  "daily": 3
 }
