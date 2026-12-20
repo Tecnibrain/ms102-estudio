@@ -2255,37 +2255,19 @@
    "c": 3,
    "tema": "Aplicaciones y protección de endpoints",
    "x": null
-  },
-  "4990264136911815106": {
-   "q": 278,
-   "c": 4,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4990264136911815107": {
-   "q": 295,
-   "c": 2,
-   "tema": "Aplicaciones y protección de endpoints",
-   "x": null
-  },
-  "4990264136911815108": {
-   "q": 295,
-   "c": 2,
-   "tema": "Aplicaciones y protección de endpoints",
-   "x": null
   }
  },
  "stats": {
-  "total": 98,
-  "correct": 39,
+  "total": 101,
+  "correct": 40,
   "tema": {
    "Administración de dispositivos con Intune": {
-    "n": 60,
+    "n": 61,
     "ok": 25
    },
    "Aplicaciones y protección de endpoints": {
-    "n": 14,
-    "ok": 5
+    "n": 16,
+    "ok": 6
    },
    "Implementación de Windows": {
     "n": 14,
@@ -2442,12 +2424,12 @@
     "ok": 0
    },
    "278": {
-    "n": 5,
+    "n": 6,
     "ok": 1
    },
    "295": {
-    "n": 2,
-    "ok": 2
+    "n": 4,
+    "ok": 3
    },
    "274": {
     "n": 1,
