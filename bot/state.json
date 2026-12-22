@@ -2255,60 +2255,15 @@
    "c": 3,
    "tema": "Aplicaciones y protección de endpoints",
    "x": null
-  },
-  "4994544862096261356": {
-   "q": 185,
-   "c": [
-    1,
-    4
-   ],
-   "tema": "Administración de dispositivos con Intune",
-   "m": true
-  },
-  "4994544862096261357": {
-   "q": 274,
-   "c": 1,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4994544862096261358": {
-   "q": 240,
-   "c": 0,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4994544862096261359": {
-   "q": 240,
-   "c": 1,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4994544862096261360": {
-   "q": 240,
-   "c": 1,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
-  },
-  "4996796661909946740": {
-   "q": 91,
-   "c": 3,
-   "tema": "Identidad y cumplimiento normativo",
-   "x": null
-  },
-  "4996796661909946741": {
-   "q": 279,
-   "c": 0,
-   "tema": "Administración de dispositivos con Intune",
-   "x": null
   }
  },
  "stats": {
-  "total": 101,
-  "correct": 40,
+  "total": 108,
+  "correct": 42,
   "tema": {
    "Administración de dispositivos con Intune": {
-    "n": 61,
-    "ok": 25
+    "n": 67,
+    "ok": 27
    },
    "Aplicaciones y protección de endpoints": {
     "n": 16,
@@ -2319,7 +2274,7 @@
     "ok": 5
    },
    "Identidad y cumplimiento normativo": {
-    "n": 10,
+    "n": 11,
     "ok": 4
    }
   },
@@ -2477,19 +2432,19 @@
     "ok": 3
    },
    "274": {
-    "n": 1,
+    "n": 2,
     "ok": 0
    },
    "240": {
-    "n": 3,
-    "ok": 2
+    "n": 6,
+    "ok": 4
    },
    "91": {
-    "n": 1,
+    "n": 2,
     "ok": 0
    },
    "279": {
-    "n": 1,
+    "n": 2,
     "ok": 1
    },
    "281": {
@@ -2498,6 +2453,10 @@
    },
    "301": {
     "n": 3,
+    "ok": 0
+   },
+   "185": {
+    "n": 1,
     "ok": 0
    }
   }
