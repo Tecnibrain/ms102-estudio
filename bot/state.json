@@ -2300,6 +2300,30 @@
    "c": 3,
    "tema": "Implementación de Windows",
    "x": null
+  },
+  "5010803765737948011": {
+   "q": 356,
+   "c": 1,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "5010803765737948012": {
+   "q": 292,
+   "c": 2,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "5010803765737948013": {
+   "q": 292,
+   "c": 0,
+   "tema": "Identidad y cumplimiento normativo",
+   "x": null
+  },
+  "5010803765737948014": {
+   "q": 359,
+   "c": 3,
+   "tema": "Aplicaciones y protección de endpoints",
+   "x": null
   }
  },
  "stats": {
@@ -2528,8 +2552,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 17,
-  "last": "2026-12-26"
+  "count": 18,
+  "last": "2026-12-27"
  },
  "daily": 3
 }
