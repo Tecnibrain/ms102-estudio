@@ -2372,6 +2372,30 @@
    "c": 0,
    "tema": "Administración de dispositivos con Intune",
    "x": null
+  },
+  "5019493004268798540": {
+   "q": 100,
+   "c": 0,
+   "tema": "Aplicaciones y protección de endpoints",
+   "x": null
+  },
+  "5019493004268798541": {
+   "q": 100,
+   "c": 0,
+   "tema": "Aplicaciones y protección de endpoints",
+   "x": null
+  },
+  "5019493004268798542": {
+   "q": 5,
+   "c": 0,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
+  },
+  "5019493004268798543": {
+   "q": 297,
+   "c": 2,
+   "tema": "Administración de dispositivos con Intune",
+   "x": null
   }
  },
  "stats": {
@@ -2600,8 +2624,8 @@
  },
  "exam": null,
  "streak": {
-  "count": 20,
-  "last": "2026-12-29"
+  "count": 21,
+  "last": "2026-12-30"
  },
  "daily": 3
 }
